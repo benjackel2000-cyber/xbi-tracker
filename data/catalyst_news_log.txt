@@ -1,22 +1,32 @@
-Crumb fetch rate-limited (HTTP 429), continuing without crumb
 Watching 194 tickers, 244 catalyst rows.
-Broad 'FDA approves': 79 items, 6 kept
-Broad 'FDA approval biotech': 30 items, 4 kept
-Broad 'complete response letter FDA': 36 items, 3 kept
-Broad 'Phase 3 topline results': 13 items, 3 kept
-Broad 'Phase 3 trial met primary endpoint': 22 items, 3 kept
-Broad 'Phase 3 did not meet primary endpoint': 37 items, 5 kept
-Broad 'pivotal trial results biotech': 17 items, 1 kept
-Broad 'Phase 2 topline data': 22 items, 5 kept
-Broad 'Phase 2 trial results biotech': 39 items, 3 kept
-Broad 'Phase 2b results primary endpoint': 16 items, 3 kept
-Broad 'site:globenewswire.com topline results': 20 items, 3 kept
-Broad 'site:businesswire.com topline results': 6 items, 0 kept
-Broad 'site:prnewswire.com topline results': 6 items, 1 kept
+Broad 'FDA approves': 70 items, 5 kept
+Broad 'FDA approval biotech': 46 items, 1 kept
+Broad 'complete response letter FDA': 35 items, 2 kept
+Broad 'Phase 3 topline results': 33 items, 5 kept
+Broad 'Phase 3 trial met primary endpoint': 27 items, 7 kept
+Broad 'Phase 3 did not meet primary endpoint': 47 items, 7 kept
+Broad 'pivotal trial results biotech': 21 items, 0 kept
+Broad 'Phase 2 topline data': 10 items, 4 kept
+Broad 'Phase 2 trial results biotech': 24 items, 0 kept
+Broad 'Phase 2b results primary endpoint': 40 items, 4 kept
+Broad 'site:globenewswire.com topline results': 33 items, 4 kept
+Broad 'site:businesswire.com topline results': 4 items, 0 kept
+Broad 'site:prnewswire.com topline results': 12 items, 1 kept
 Broad 'site:biospace.com Phase 3 results': 100 items, 5 kept
-Broad 'site:fiercebiotech.com phase data': 9 items, 0 kept
+Broad 'site:fiercebiotech.com phase data': 11 items, 0 kept
 Broad 'site:endpts.com data': 0 items, 0 kept
-51 trials due or overdue; checking 30 this run.
+52 trials due or overdue; checking 30 this run.
+Check NCT06239220-2026-12-31 (IBRX): nothing yet
+Check NCT04255849-2026-12-31 (MRK): nothing yet
+Check NCT02320435-2026-12-31 (RHHBY): nothing yet
+Check NCT05894239-2026-12-31 (RHHBY): nothing yet
+Check NCT03804944-2026-12-31 (UTHR): nothing yet
+Check NCT07654296-2026-12-31 (VRTX): nothing yet
+Check NCT05672576-2026-12-31 (VTRS): nothing yet
+Check NCT07505004-2027-01-01 (PRAX): nothing yet
+Check NCT05239728-2026-10-28 (MRK): nothing yet
+Check NCT05115110-2026-10-28 (RHHBY): nothing yet
+Check NCT06588855-2026-10-29 (RHHBY): nothing yet
 Check NCT04657991-2026-10-30 (MRK): nothing yet
 Check NCT05444257-2026-10-30 (VRTX): nothing yet
 Check NCT06136585-2026-10-31 (MRK): nothing yet
@@ -32,19 +42,8 @@ Check NCT04634877-2026-11-20 (MRK): nothing yet
 Check NCT06585787-2026-11-24 (BMY): nothing yet
 Check NCT03815643-2026-11-24 (MRK): nothing yet
 Check NCT07103148-2026-11-28 (SNY): nothing yet
-Check NCT05438407-2026-11-30 (PHAR): possible results -> Pharming Reports Positive Phase Ii Topline Data For Leniolisib In Common Variable Immunode
+Check NCT05438407-2026-11-30 (PHAR): possible results -> Pharming Touts Positive Data from Leniolisib Study in Rare Immune Deficiency
 Check NCT03148418-2026-11-30 (RHHBY): nothing yet
 Check NCT07216079-2026-11-30 (SNY): nothing yet
 Check NCT06170970-2026-12-01 (AXSM): nothing yet
-Check NCT06413433-2026-12-01 (AXSM): nothing yet
-Check NCT06568367-2026-12-01 (AXSM): nothing yet
-Check NCT03604198-2026-12-01 (CORT): nothing yet
-Check NCT05263050-2026-12-01 (EXEL): nothing yet
-Check NCT05425004-2026-12-01 (EXEL): nothing yet
-Check NCT06568562-2026-12-01 (EXEL): nothing yet
-Check NCT04639986-2026-12-01 (GILD): nothing yet
-Check NCT05392114-2026-12-01 (IONS): nothing yet
-Check NCT07010471-2026-12-01 (PRAX): nothing yet
-Check NCT07019922-2026-12-01 (PRAX): nothing yet
-Check NCT07070466-2026-12-01 (SMMT): possible results -> Summit Therapeutics Shares Surge 80.6% After Ivonescimab Meets Primary Endpoint in Global 
-Saved 31 catalyst stories. (news searches: 46 via Google, 0 via Bing, 0 failed)
+Saved 30 catalyst stories. (news searches: 46 via Google, 0 via Bing, 0 failed)
