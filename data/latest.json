@@ -1,10 +1,10 @@
 {
  "date": "2026-12-03",
  "holdings_as_of": "02-dec-2026",
- "generated_at": "2026-12-03T21:06:24+00:00",
- "xbi_close": 164.6,
- "xbi_return_pct": 0.19,
- "sum_contribution_bps": 21.9,
+ "generated_at": "2026-12-04T10:45:23+00:00",
+ "xbi_close": 164.62,
+ "xbi_return_pct": 0.2,
+ "sum_contribution_bps": 22.0,
  "holdings_count": 157,
  "priced_count": 157,
  "missing_tickers": [],
@@ -21,10 +21,16 @@
    "contribution_bps": 31.75,
    "headlines": [
     {
-     "title": "Biogen shares gain as buyer support lifts stock toward $305.14 resistance",
-     "publisher": "Traders Union",
-     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQV2M5SW5kYjRHV1gtd1AzN3ZfN2lKSWNmRlAtdUxoYVYzM2YxTFJ2VzVxalpldEhwZC1NXzRlUzdGODNKVlI5NFFOcjJHaUc3NFpORXRrX28zTjJPUU01OG1zSnpmbnNlVkpva3NMc0k3VmstRTlzYzA1amlybS1tTHBVMmNXakJJdVZnZkpoT0ZPa3du?oc=5",
-     "published": "2026-12-03T19:57:38+00:00"
+     "title": "Biogen rises as litifilimab delivers mixed phase III lupus results",
+     "publisher": "BioWorld News",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQamxHdDdoWENkUWw0Q2ZBSWctT1RYdU5vZXRxR055NWgyaFJ0Y2tudVRXaTE5cl9vNlVjZDltaURlc1V5ZldGZTB0TWJYVEgzN0IzYnBXMjU4VkRYUHdjNGRWakwxbGE0RFB5bjdXdy0tNHZnY05KdDc0VDh5TVJOem8yaE5OZUpfa0pGVGpzQjhPQ0tMMHltd29BZVpBU1pWTFhZNkJLanoyU1k?oc=5",
+     "published": "2026-12-03T22:06:11+00:00"
+    },
+    {
+     "title": "Inside the Litifilimab Cutaneous Lupus Late-Stage Readout: Biogen (NASDAQ:BIIB) Stock Sees Unusual Volume",
+     "publisher": "kalkine.com",
+     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNdlRnMDJhWWlIbDZjeV85QWZqTkZCejBZZjA0MTFodi1lVnJ4TW8tYjB5YVZJVDIxTi1TS2pOTUtoTmlsU2ZGUFp0d0VTaHNkdnhvbjNiMEhHRnJsWjZZOGVKUDJVX3FqQlVqaHR5UHltMVZJNUdRY0N5OHhGZS0wWDhrRUFpd2c4NGRhSVQ1WlY1V0VfdF9ZQjFWSUI2LWcyT3NhSWxLVU5YVmlLQmFJeDNvRkpDaFBRekEzRXQteC1hVkJmUF9oTDJLZ0xoelBzZFhR?oc=5",
+     "published": "2026-12-03T20:26:00+00:00"
     },
     {
      "title": "Biogen (NASDAQ:BIIB) Rallies 15% as Litifilimab Wins in Phase 3 AMETHYST Skin Lupus Study",
@@ -43,12 +49,6 @@
      "publisher": "Kalkine",
      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNZnd6VE5uSWZ6c2duZzhJdVNEOEZFdHN2STN2YTFFdW5WS0lHMG5HUVhBUDEzQnhKQ0tqSkQzMEo4YmNUTHBEbzRKRnhpM2VQc0ZBM29BaWFKR1NzczR2ZUZPOGJTdUZkNUU3NkhPNHRtTUw0eE9feC1wWVVMeGFPaFZHanZuYi1rcmkxRnBESlRIMW92NmhlTEgtcTg2ZzJ2X2xyVFJHcWwwcjJhTEZURWxSWFVFM2w2ZmdmRQ?oc=5",
      "published": "2026-12-03T19:19:00+00:00"
-    },
-    {
-     "title": "Biogen (BIIB) Surges 13.4% to $294.38",
-     "publisher": "AlphaStreet",
-     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5YaXhxOVhpcXlMV3NIQVQwb29NSzducGd3M0c0SGZ6LTFGamhLNUF0VS13c0ZHT2VFWXh0bUhUbUN1ektWMlJ5ZndPNHMwQS1LUjBuMmN1WDNpdHhVVVpTYjJSbGN1TjNMclFFRDlyVEfSAXBBVV95cUxOWGl4cTlYaXF5TFdzSEFUMG9vTUs3bnBndzNHNEhmei0xRmpoSzVBdFUtd3NGR09lRVl4dG1IVG1DdXpLVjJSeWZ3TzRzMEEtS1IwbjJjdVgzaXR4VVVaU2IyUmxjdU4zTHJRRUQ5clRH?oc=5",
-     "published": "2026-12-03T19:08:31+00:00"
     }
    ]
   },
@@ -58,6 +58,24 @@
    "return_pct": 17.65,
    "contribution_bps": 0.55,
    "headlines": [
+    {
+     "title": "CAPR Stock Climbs On FDA\u2019s Three-Month Deramiocel Extension \u2014 HC Wainwright Sticks To Neutral, Flags High Rejection Risk",
+     "publisher": "Stocktwits",
+     "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOemVrcjhNQmRaSkhVRHFpYjZsS2xUa09MMW94emhrRGFpVzRqNW9mTnY2X3ZES1JiaUlkNk44T3Q4eVFrWFhkWEF3Mm9fdFgzYTcwYVZ5QjlHbEtZeUdWRkQ0WkhoYmNSUTBrLVFQRU1sV1N6YTBtS0RJWkFhVExCVmVyQ3NHRHRaQmJZYTFSS2EzamNsdngxMk5tM2dHQjVVM0JaS1FiYS1WTnZKY2dBWEVrbThxMFVXUXo2dzFWeF85YTJ5azdNUk5oVG9CZXV0Sk9UMjlVS2dhZFF3SlNwWU0ySjZiM0lSdS1YMWRWZnhlMWw0LXFLdU1ld2h4a25vWXRHa3R6bXhoMEh1dWc?oc=5",
+     "published": "2026-12-04T01:02:52+00:00"
+    },
+    {
+     "title": "CAPR Stock Sinks As Investors Brace For Imminent FDA Call On Deramiocel",
+     "publisher": "Stocktwits",
+     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPR2tIbzFZVVVJM0pYak9sSm9HbkJqX1hGcE1UOHJkUld2X3Z1UV9kR1JFTWhyd2U0NEVteWt6ZW9OTkNKMkVwOC1YeDhiTndOTjVuX2RhcUF2Z0ZBRHk1Yll4amNYZXUwR25kcHlaMnFSTUFJSDNiNW5DVzRVT1VsSjdyRzFPZlVwU0ZjV3hyUEZvR0h0WS1WZHNzSVk1UF9LQXFWYVh3UkxKejN0QzE4Tjkyc1h4MFhOMzllOTVEVTF6MTAtZTVQTk1pa3k1ZDBF?oc=5",
+     "published": "2026-12-04T00:23:02+00:00"
+    },
+    {
+     "title": "Capricor Therapeutics, Inc. (4LN2.DE) options chain",
+     "publisher": "Yahoo Finance UK",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9EUXBhc0hTaEo5a0tLa3BMOWM4WnQyZkNUODh5YVVucmNkcGxSNFoyaE1CUmJiLU9wZHkwUEt6bFNFTW1wWW9sMnhiQjIxNmZoeVdJVWNUcWdKdUJQOVZ6VA?oc=5",
+     "published": "2026-12-03T09:10:19+00:00"
+    },
     {
      "title": "Why Is CAPR Stock Rising Today?",
      "publisher": "Stocktwits",
@@ -79,6 +97,12 @@
    "contribution_bps": 0.69,
    "headlines": [
     {
+     "title": "Candel Therapeutics (CADL) Investors Face Deeper Losses After FDA Deems Planned Prostate Cancer Filing Insufficient",
+     "publisher": "Hagens Berman",
+     "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNRE8weHh2TVV3WVNyZWI0T0dRWjZiWS11N1RDR2pMMXJwRGN3SElrQ1ZkM2s0b0JZOUJZTDNLWXNSSk9pUV9LNkZRckM2ZldoTml0TG5GTzhtZFdnbjhwV2g4Tkxrbk41WUIzakE5cE5KQWZ1d0wxc3dLLW9JMktRMXpOR2FFbFl6d1pMTEhONXhHb2pTM2VYcUtLMGtWOFFISmNIY1JPcW9oWnBDUnRWVHlhNmNFZkFITGl6N2xRakppcV9DVnN1LV9YNjhhU1V3ZFhZLVpNTFZFUXRCZmpZZ3NSZWxIbnpieHBERHkzdllhUWpHX21jX0dmZmVNU09FamFMcjZSQjduVXZyeVh2WDBVdV8?oc=5",
+     "published": "2026-12-03T19:18:30+00:00"
+    },
+    {
      "title": "Wolf Popper LLP Announces Investigation on Behalf of Candel Therapeutics, Inc. Investors",
      "publisher": "NewMediaWire",
      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPMG9oNmgxTWZsNzNEdDhqQ2NvSVpVelg2YUcxdFRJb256UE8wQXE0emo2a0lBc3R5VTJNMkJJdG1XUzktdkVxUUo5Y1BRMy1FYnJNUkpYeVhVa1UzYjZtZ1FyQzhzT1lDQXBBOEJWRnRtUUZNcGZISGdveWxWM0JJVHdMMmpHa0tSUnQzN0Y5REdjdGVtYVprRkUzbUxsdm9zSVNRZXA2dTJuNUlVNlhnMVpnNmFlTV9vQ2R1d3VjdTRLMGdqX2Yw?oc=5",
@@ -87,7 +111,7 @@
     {
      "title": "Candel Therapeutics Announces Inducement Grants Under Nasdaq Listing Rule 5635(c)(4)",
      "publisher": "The Manila Times",
-     "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQQjhsR3RxQ2gtamI1c1ZYODZINTBtWW1hTDRYbG5jNjdHS3FCcll0Y1RtSXFNREU5VUJ1SEZPbFBVeVFTa3NvSENkQ3ctU3hINGtEQWxsRlh5eUV6UHZBTHNuMmlPdjM5enZBeS1vZlJvSDlXcDlqYXczY1JNSDhFU0NmdVRiV3FHMXluT0l3Qnd6cTcxZE1PWU12N1ZYU0lta0x2ejJYeUpLbHRRa0M3cmh1WGNZckkyRWdiOGJEaWtwX3U2eUVmTWFDZ1BNWWpUSHdvWE5oTjlHOEhmd2NVMWtabk9nWHZHb253WU1jZ9IB7wFBVV95cUxQQjhsR3RxQ2gtamI1c1ZYODZINTBtWW1hTDRYbG5jNjdHS3FCcll0Y1RtSXFNREU5VUJ1SEZPbFBVeVFTa3NvSENkQ3ctU3hINGtEQWxsRlh5eUV6UHZBTHNuMmlPdjM5enZBeS1vZlJvSDlXcDlqYXczY1JNSDhFU0NmdVRiV3FHMXluT0l3Qnd6cTcxZE1PWU12N1ZYU0lta0x2ejJYeUpLbHRRa0M3cmh1WGNZckkyRWdiOGJEaWtwX3U2eUVmTWFDZ1BNWWpUSHdvWE5oTjlHOEhmd2NVMWtabk9nWHZHb253WU1jZw?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxONm1QLXlXTVY2RlpUX0lkeEdRWHU4T3dDOTJTdEF2Y1htem9oUnJyb1Nja1BZRXJRNlVYNklSQnNDbGd6MURwQlNTZDV2ZU5pcWU4bEYwc3M0eFgxSDA5YWdPeldLMjZIX0hld0I2NjhwUWFZYlhfUXpVTnZBaHBHWTJQMWZ4MmdteTV0Tmh6WXNfSmk4VS1oZkotSzJjSUdtb044cldkV3lqS2tma0JoeEpOenFkU3BzRko5WGp0R2hhQzlqNXpuYjFKbHZSeFdndnhxYWZLeFk4NzdBVnF5ZEZlNW8tLXI5RHfSAe8BQVVfeXFMUEI4bEd0cUNoLWpiNXNWWDg2SDUwbVltYUw0WGxuYzY3R0txQnJZdGNUbUlxTURFOVVCdUhGT2xQVXlRU2tzb0hDZEN3LVN4SDRrREFsbEZYeXlFelB2QUxzbjJpT3YzOXp2QXktb2ZSb0g5V3A5amF3M2NSTUg4RVNDZnVUYldxRzF5bk9Jd0J3enE3MWRNT1lNdjdWWFNJbWtMdnoyWHlKS2x0UWtDN3JodVhjWXJJMkVnYjhiRGlrcF91NnlFZk1hQ2dQTVlqVEh3b1hOaE45RzhIZndjVTFrWm5PZ1h2R29ud1lNY2c?oc=5",
      "published": "2026-12-01T21:17:55+00:00"
     },
     {
@@ -104,6 +128,12 @@
    "return_pct": -12.12,
    "contribution_bps": -1.0,
    "headlines": [
+    {
+     "title": "Public Share Offering, Extended Cash Runway and Third Quarter Results: Crescent Biopharma (NASDAQ:CBIO) Stock in the Volume Spotlight",
+     "publisher": "kalkine.com",
+     "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNV0NBXy1Eb0tjMXd2QWNJU3ZaenphYWJOVVVCUUhBNWkyclE1VVRsWHczSTlRaGtMMjliRW5PT3VyRXVnSkp2eTNTbV84aUVPODQ5UEFkYVlXVTJhRU10NGM5ZjFoUDZNSnJROXlJVjYxd3hxWGFEWmxuaVRCTXlHbk9FcHd3VTduX3NZVGwwbEotS1JYLUdzSXJjRGZNNUVTX21SUkQ3SUF0bHoxenQweDV1SFJkSnZyRXBUZUVQNk15LXkxTzdVRWM4ZUFaOTBzcFVnMHJyd2VHZ1JqMmNqMmFYai1DRHFNZmRmeUJQRHVCMllHQzVz?oc=5",
+     "published": "2026-12-03T20:26:00+00:00"
+    },
     {
      "title": "Crescent Biopharma: A Buy On CR-001\u2019s NSCLC Potential And More (NASDAQ:CBIO)",
      "publisher": "Seeking Alpha",
@@ -127,12 +157,6 @@
      "publisher": "Kalkine",
      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNWTZvalpSblc2VGxoWTVfR0JzUW9YaWtNMWU3R2dnRVZXc0tKRGI3bnNIYmUxMVQwYU1iME51dkRPUTltRWRYdzVSdWtuRFFHd09vaXd3VlRaakc3clBySVozTktmR3JOTnM1MWFBRnJJWWhLVVJROFJYSXlGVnJVbUpCOEtpbk5lUFJTcWtfdTQ4TTdkZ2k3Q2dCTm1JbG5waVNVRktRUjhhbGVGMFYxZ0NneFhkUjI5RjV6dl8wejk?oc=5",
      "published": "2026-12-03T19:19:00+00:00"
-    },
-    {
-     "title": "How Summit's Lung-Cancer Trial Win Sparked a Sympathy Surge in Crescent Biopharma (NASDAQ:CBIO)",
-     "publisher": "kalkine.com",
-     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOQmxlWGtXVTFSWTdleTFKZjNCbkRjTFJ0V2JSYUhxeWxKcENqc1lQdXA0QnFwZl9PZXlmSGpDZEI0TU4xWWhpUEg1WGxnYmF3RlVFc3JOODV4aGliMjY3QjBmM1cwZGo2ZDdaVUppRUM3cGRNWXE3V2RIU05JMHVBZGJNSnJsWk5nVlJFQk5GSEEybUMyVmU3S3pmQjVkWUtqMndSVy10Y0xuSnlTVDN6OTZWbkRsWk9POVFxWFdCTXR3WmtyS3c?oc=5",
-     "published": "2026-12-03T11:58:00+00:00"
     }
    ]
   },
@@ -143,22 +167,16 @@
    "contribution_bps": 2.38,
    "headlines": [
     {
+     "title": "Inside the Strategic Reorganization and Workforce Reduction: Ardelyx (NASDAQ:ARDX) Stock Actively Traded Today",
+     "publisher": "kalkine.com",
+     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOalhFajJUWnBvZVBubHp1clFwYktVVGdyOEFzQWdFenl5SnN1RUVZQW1Obi03dV9OQS1fWEtLak1Sc0hyUW01TlppTE80MXhYXzRSVkFVTk1sQTdQeF9pVjQ5eXZwWWlsS1lWV0FZMU1xcVczYzdQOE1XUUZ1Sy15eDNrS3FqcFU5dGVSUFJYNndhNkdaWUJqYXBiMGwzbEpxWGZ6NF85dGtkR2dGcEk4YnJ0M28wNmdUSE55UV83M253bW92V01ValFFT3pkUEt3UEJZSU9GdzA1QQ?oc=5",
+     "published": "2026-12-03T20:26:00+00:00"
+    },
+    {
      "title": "Ardelyx (ARDX) Stock Is Up 9.1% Today: Restructuring Plan With $50M-$60M Savings",
      "publisher": "GuruFocus",
      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNampRcHd4Ui1DU3B0WmpoRzhpaWVjZGlQSnI1dS16NTFSZjFhRnY5dzdzbk5HRU9QdFpfVVFzX0c1MHJ3ekFkZXQ0Mi01YWZ1YndKVkxBYWVwTW1CcXFuaDRBZTdBSTBucGJqdVI1eG5tY0tERUFNSlRKMy1rdTc1b3hPU1d6Nzg3S2tkYkZTTk5pU3RaTXY3dFVrdXBqREV1NVF1NzRxSzV1UHVoWC1rdg?oc=5",
      "published": "2026-12-03T15:22:55+00:00"
-    },
-    {
-     "title": "Ardelyx cuts 20% of workforce for savings; stock climbs By Investing.com",
-     "publisher": "Investing.com Australia",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdFNsUWFSRW5nb2QxOHRNbTVkZlJuQzQ5T3gzMF9fdkNBYUtEOVI2ekkxNTNNMEJIYVhiNkM0bWRMMHR6YWk2ZWUwS3M0aG5fTTNuanUtazhHNHpjbnRtSjN0TnNYVm1LUG56U1Q4ZnQzU2t0dDZmWnFuR0ppNTZWcVRILU5qUVZnWWZlNmRiVTFRMG1xaE5wVTNLMkp0a1BNVmx0LWR3THdkLVY3Y3c?oc=5",
-     "published": "2026-12-03T14:13:55+00:00"
-    },
-    {
-     "title": "Ardelyx cuts 20% of workforce for savings; stock climbs By Investing.com",
-     "publisher": "Investing.com Nigeria",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNc3lOdEZvQ051SlBCQnNUZ1V2RkI3NlpicWpOU1J2TVlROHV6dHBkNGttdGdUQXFSQjVZNkI3WkY5VVJreXlYb2o5ZnBfYjRZMElGR1pyb0I2dWYxWlFJOFJJVXl2NmZpaDV1WlMwSU0wZmRlSGhtRERsclhyakNKSXExNngtREQxTlctS2UwMGVpUTViOFJickFhVGJ0aXNDdHFDNWJrTHlGRXpucWc?oc=5",
-     "published": "2026-12-03T14:13:47+00:00"
     },
     {
      "title": "Ardelyx cuts 20% of workforce for savings; stock climbs",
@@ -169,15 +187,21 @@
     {
      "title": "Ardelyx (ARDX) Stock May Be Below Fair Value On Sales Growth",
      "publisher": "Simply Wall St",
-     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPcVQ5YktwU0F1akNaSWNsUEZXcy1QeGNXWk1KMUd5NXRsemJLS1BaZlAxS2NTYWFwNEJKcXh4T1gyNFpmTzRZYU14ZXVJaWhwck5WRERrYXVhREgtUDBSYnFsRmZqdUN4UVhoRFNFLW03ZlRmRU8zeE9PWkxqT0MxblhwSEZ3OHo3aHZfQ2EtZGx0VVNyS0xyZEpnNHJxLTdxVGE4SDcyRG5oNm1tdFBHQjNxbHk4V1FGVmZXSDF1eHk2ZGF3SUZVdDE1NFRQdnAzSGFaSjB30gHbAUFVX3lxTE8wbmhTUEdPdjhNRXd6Nzh2YXZhZ2xDbU5CbmVhRlpNSnhRMHI1QmhROEdPUlI2VGFSTFZDdXNUanZCUk4zZXU4SThPTDdVZHlMTnBLcVNzTHlUTV9mLWc4TlN4aUZPTkhnWTlZcmZRZVU5WUdhaU9WVFctYndyQl9zQUpDR3NhSF91emFBSFZXUWZCbXhYQS1vVHZ0dFNlaVJmWV9pNkFPSUpMX2kxNGszc0djS0pQbGIxZG11OFVMQnpxZzZuVVdMT0NSV3RwTmVpSkMzbE9pU1A5cw?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPMG5oU1BHT3Y4TUV3ejc4dmF2YWdsQ21OQm5lYUZaTUp4UTByNUJoUThHT1JSNlRhUkxWQ3VzVGp2QlJOM2V1OEk4T0w3VWR5TE5wS3FTc0x5VE1fZi1nOE5TeGlGT05IZ1k5WXJmUWVVOVlHYWlPVlRXLWJ3ckJfc0FKQ0dzYUhfdXphQUhWV1FmQm14WEEtb1R2dHRTZWlSZllfaTZBT0lKTF9pMTRrM3NHY0tKUGxiMWRtdThVTEJ6cWc2blVXTE9DUld0cE5laUpDM2xPaVNQOXPSAdsBQVVfeXFMTzBuaFNQR092OE1Fd3o3OHZhdmFnbENtTkJuZWFGWk1KeFEwcjVCaFE4R09SUjZUYVJMVkN1c1RqdkJSTjNldThJOE9MN1VkeUxOcEtxU3NMeVRNX2YtZzhOU3hpRk9OSGdZOVlyZlFlVTlZR2FpT1ZUVy1id3JCX3NBSkNHc2FIX3V6YUFIVldRZkJteFhBLW9UdnR0U2VpUmZZX2k2QU9JSkxfaTE0azNzR2NLSlBsYjFkbXU4VUxCenFnNm5VV0xPQ1JXdHBOZWlKQzNsT2lTUDlz?oc=5",
      "published": "2026-12-03T13:10:12+00:00"
+    },
+    {
+     "title": "Ardelyx Announces Strategic Reorganization and Workforce Reduction",
+     "publisher": "TipRanks",
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPOTNScHlvVDA2RHNCNU9LMnRydmJoYnlsSW9fX1M3NW5GZWhpeUpCWDBsQTFQM0M3czdHelQ4VE5kaDc5eWlLUTR1b0NqWkh0NVduSUdVbnpMZzdNbDRhb3ZmaFBfUmJOdGFtYXFEcjFZUjdVVWlreEo5dWI5Tk5SbUNsd2FFb0NMZFdmUUhoMUlhUkpPWmtxcWpqYnV3QUlCWjNKdlRmd0xBX2FQN3JFenpyOHpycHVwYWc?oc=5",
+     "published": "2026-12-03T13:05:41+00:00"
     }
    ]
   },
   {
    "ticker": "OCGN",
    "name": "Ocugen Inc",
-   "return_pct": 10.01,
+   "return_pct": 10.0,
    "contribution_bps": 0.89,
    "headlines": [
     {
@@ -193,6 +217,12 @@
      "published": "2026-12-03T12:13:08+00:00"
     },
     {
+     "title": "Ocugen Eyes Key 2027 Gene Therapy Data as It Prepares for Potential Launch",
+     "publisher": "TradingView",
+     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQZU5KU0dNMHU2eTJHMXJ6UU5uT0U3UThkenBuT3o4TmJSOGdCeXh2R0JrYjdiZzBOQW0ydVd1ckZuQmNfM1VnNE11a3l1SkJyVGgweWpJY2dvTU45QzVRVXpRQTFVakcwUVVDeldwSFFnVjNnQ25JMWxTQVN6VmRjNkVLYmF5bDg5TTJoSXJwaUtnMjluQmdPbXAtZjNlRmxTNkVRbnlLbkRfSXZyMnY1VWh0VjY2ejdYcl9GcFNFZThEb2JFVFlWQ0NxWk1IVVVs?oc=5",
+     "published": "2026-12-03T12:13:08+00:00"
+    },
+    {
      "title": "Ocugen's 18% Rally Masks a Three-Front 2027 Countdown",
      "publisher": "AD HOC NEWS",
      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVTRjZlNNdDVYQXpQZE5kZGpnc2E4T3B6WGhMellGVDNQdHA5MjgxcnU0YWNJbjVXWEQ2NzZYQzlHYTY0Y1h0ZmJpT0tDMnlfUjNRMEh3N09Pc011SHh5UTFZUDBoY1ZXci1hbjBpbWhOaElxMUEyMDRfRERjZDFoQ2RqckU2ZzduSTVMcFZWUmN2TWI1MXhLVDlCdm5IVmpqcmNFRVhtR0ZVUFVjZDY1RFRJbjlhVVJnRlY4NUluWkNRUQ?oc=5",
@@ -203,12 +233,6 @@
      "publisher": "GuruFocus",
      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQQ2NEWVpqVzFqajVZbFAxazRHcGxHTnBhdklpUm9rb3h0NDlDYmNvSTNjSlZTY2FLZWh0Sl9Wb0p6TkV2eWgyQkxDWlQ2M1VpbVd5cXY4Qll1Zmg0eGV0VGNhUnNHZzk3QkxtTmRxeVlyb040enc1TlVXV3FNaVk1YTlFWlJWWk5TR3MzTDNFYUZxTUs3Q25SZA?oc=5",
      "published": "2026-12-02T19:27:10+00:00"
-    },
-    {
-     "title": "Ocugen Eyes 2027 Gene Therapy Readout and Potential $2 Million Price Tag",
-     "publisher": "Nasdaq",
-     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNWmh2M09VTjJvaHdiUENVREIzT2JncktyUVNRWGZFQXRUVG15ZjcwSWpHY093Q3NScmR6dWt2QnRrZnVMT0c3UjZfY2VyS0gybEF4V3VlQ0tHQS1yTWtXVGF1Mk1rVmRvNS1VUGxIMGw1NmFmY2FiRlYwRlptQmJzVlYtWTVDZV8ybG1oNjZqNGdmSFRzM01lOFFkX3hqZkM3SzZ6dk1n?oc=5",
-     "published": "2026-12-02T14:12:00+00:00"
     }
    ]
   },
@@ -231,22 +255,22 @@
      "published": "2026-12-03T18:50:46+00:00"
     },
     {
+     "title": "Form 4 Tyra Biosciences Inc: Yuliya Rueb (Vice President, Finance (PAO)) For: 30 November",
+     "publisher": "Investing.com Canada",
+     "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQVlo0dGRwVC1BLVFNMS1fa1RheDhua1FuSHZlYkZiNkVBWGFhV2Fzd000QmFnbGwtd1k5Ml9Da3FuYzctZ1pWOXE4RVRXam9BVzRYT2pBd1RTNTltS3RHci1nWEEzdFpvVktqc2NSNEF6aFk3VFhseGtfVkZUM0xJc0pMRktfQ2ZWNU5SZDB5ZGh5TTd5N21VekhZTHhxUUtUYkJEWTdob2ZQb2p3U1lUYVpTdWU0b0ZDYUFIUWFfMmpBOEpVQUZhaTRqdkVsZ0szbXJOSm85YUl0MEk?oc=5",
+     "published": "2026-12-03T02:13:51+00:00"
+    },
+    {
      "title": "Tyra Biosciences (NASDAQ:TYRA) Stock: Insider Yuliya Rueb Sells 27,735 Shares",
      "publisher": "MarketBeat",
      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxObHlZLWNnX2kyb2NZbVNFUlhUZHNISFZwMW1EdzFkbVB3NGR0azNuaWtmSnpHei1qMVl3WDdPOV92MTVzd0E2WUtCM3hiTXdBcXZfYkF5RUVGTGxFTzlYUFl0MDVvQXM0WmhqUWxPZHhiVVRVTFBkc3d3emZ2VHBKa1R5Y1pNenlqWjRIbjA2alVQUzR4Uk9wVktndElJQk9BTHdIdldmWDJ1SHFoYURoWXF1Njh2V04wYW9vSVVUNTlqa1hHbzNJNXRSRGZEV0RF?oc=5",
      "published": "2026-12-03T02:13:04+00:00"
     },
     {
-     "title": "Form 4 Tyra Biosciences Inc: Yuliya Rueb (Vice President, Finance (PAO)) For: 30 November",
-     "publisher": "Investing.com UK",
-     "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQMTlsc3MtdzcxSllMT2tLUkZhX3RJVDJ6YkhiWjBKMU16U0NMR0Z6TklkU25KTF9vWk1RU2lkUFhMU2oyLUE3YVA4U0dKc0dsMFc4YW83dkVxb3NtV3g3VDNhaEdIYnplNkcwc2daMTVVV1NGTGtCc0ZvSGVxNXhEMi1hVUlBS1NYUGktZEY3d2R3X3JYQ0FyenRFMnNCRFVVTGZXbDlMWDFTMzdwMVFmdWMwRkUyMkktSjBLQUF4RnA4YzhfZzdDZ29fNDVLUGZwa2ZLR0hhU1JIenc?oc=5",
-     "published": "2026-12-03T01:54:01+00:00"
-    },
-    {
-     "title": "Tyra Biosciences: The Market Graded Dabogratinib On The Wrong Exam (NASDAQ:TYRA)",
-     "publisher": "Seeking Alpha",
-     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOVURITmNIa0ZsZTNWUkQwRi1KOXZGOGxxZTJMMGNDbTVOQUZMbEMwY2RoV05EdVdtVTBZUXdPTF82V281LTY1bXVlRFpkYVltQW40TEtrTTFkX3NKdG0xRVR1U3A4WWJfemk0UEhFU01ob2JTSnNLbVdsZkM1M3ZnczNma18zYnZNWlByRzhrUEpKMUgzUm9kR3VKQjNzQWdsZDFiQ01fbDBDUQ?oc=5",
-     "published": "2026-12-02T17:32:40+00:00"
+     "title": "Tyra Biosciences vp of finance sells $618,490 in stock",
+     "publisher": "Investing.com",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPX1VYRWc0clFtbWp5NV9jVjdJT1BuVXhOUzl1TzNGYUhlbnN3WktjTEpJTjJIQzZKcUtveFd2YkFyZWpvNm5vSkhVZU00dDM2YVdRM1VVaHhKYVM4ckl2QlhvUkFENHlyYjlza2FraHc5bXNjMjVna3Z5dFZfR2NOUVFiNGdEbUVvekxJOGNkZ2Q4ZWp1aXNHWnFXejRzSGphajNCc1VWWkJSN3lxZ0dLbzlNR0NSVTNM?oc=5",
+     "published": "2026-12-03T01:39:35+00:00"
     }
    ]
   },
@@ -257,10 +281,16 @@
    "contribution_bps": 1.35,
    "headlines": [
     {
+     "title": "Kailera Therapeutics: If GLP-1 Potential Meets Reality, There's Great Upside (NASDAQ:KLRA)",
+     "publisher": "Seeking Alpha",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPbnhyZk80SWh2c1lET1pTVVdOUERKWUtKSmd2TGlSWVBoVkxnNlZyQzVNdVZXQzJZM054RU5kcm5XalN4MDk4Y2JBQm9icWJuaDY4R3NSUlR6MWdaYUlfeFJpSzRxR1BDM1VxUWFHLUhxOGw1bjB3QUJaZjNfWmlTMkhKUmk1UmxPUkY1a1cwQkZuTlVsMFN1OWxIMkJDc1UwdV9pWURYWGZONlRqYlNXbVlnY1M?oc=5",
+     "published": "2026-12-03T23:11:06+00:00"
+    },
+    {
      "title": "Top Kailera Therapeutics (KLRA) Competitors 2026",
      "publisher": "MarketBeat",
      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQaGFVU2FGcG0wTDhueG5uZUMwZjl5ZFJBSlp6UlRNS2JYSzlsblRqQW1rR2J0b2dkWTlVTWdlNDNRWUMzb003Ml92dFZ3NFI1R1dyN2RXRnF1TlNSV1lfTEFTLTcybTYteFhBanRIcm5iaF9qSGJSWDFuOTJBYzk4NA?oc=5",
-     "published": "2026-12-02T15:19:17+00:00"
+     "published": "2026-12-03T21:07:51+00:00"
     }
    ]
   },
@@ -270,6 +300,18 @@
    "return_pct": 7.46,
    "contribution_bps": 6.57,
    "headlines": [
+    {
+     "title": "Inside the Chief Commercialization Officer Appointment and Third Quarter Results: Alnylam (NASDAQ:ALNY) Stock In Play Today",
+     "publisher": "kalkine.com",
+     "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPeWd3VV91WmJhcUlmWURlZGpRcXRMbzVDMTcxd0NpMEVEZDNIRFU5bXFlb3pfdjBRNjk4ZGluLXNtOUh0LUQwQ2F3UUlfcGtSeFBxdXc1d3lLQUFKOXNtVTg3bHBRY0Rtam1uU0xmcmhLRmJ5clFNd0xfNDRJOG9BTzhNZ3lrZ0VxWFotZHlsMEJjWWV3dVJPQVdkYWItTWYzUnVRbjNXUUZ6RzNwNC1HTk00VnE0aTlDUS1XY3dYeEd4T3gzNWhLelVoN09RTGRiWWlXbUtKY2xleDBFYW43NkpwODFIaGpCUzZR?oc=5",
+     "published": "2026-12-03T20:30:00+00:00"
+    },
+    {
+     "title": "Alnylam Pharmaceuticals and Structure Therapeutics shares are soaring, what you need to know",
+     "publisher": "StockStory",
+     "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNR2liNUdNUzJDYldiTWtGeDNuVzFvVDY5UWdEV0ltdkE5VkE3N2lPaE1ZeTNZSm5CSjFxakJOR3dxRENtSFg0aEp5UWhPNEd3UXhlY2lzYUsyMDAzVk8tU3dicmtvekYtTkJBUWJmMm5ORG9Pby1XSUE0WmRvM3VaOEtyWEt0SmljNUh0WTJwcnVJRGJDM2NVTVJDS3lfUnVIRk5TWGc3eVJyY1hRY3VFekVaR3NMekt2cGRyYlJjcGZOQ2RDblowMnNVenNJNUNZdGZ3S0ZvWmpIdEdKdFFSQ25icGRfa1ZP?oc=5",
+     "published": "2026-12-03T18:33:55+00:00"
+    },
     {
      "title": "Alnylam (ALNY) Stock Is Up 7.1% Today Without Clear Company News",
      "publisher": "GuruFocus",
@@ -297,28 +339,34 @@
    "contribution_bps": 5.24,
    "headlines": [
     {
-     "title": "SLS Stock Snaps 4-Day Slide As Retail Eyes ASH Abstracts \u2014 Fresh Filings Reveal Bigger Swiss, Arizona Pension Bets",
+     "title": "SLS Stock Pops Big After Hours On Imminent Leukemia Trial Data Readout Optimism",
      "publisher": "Stocktwits",
-     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPUmJFZzZDa1BBQnZUWHI0eUM2aW56MEZack5aSFZTNHRrN2lZTENaMkFwY24tX2RLSTJka1dfcVFIRG8xWTN3QUR4dFRFOXJUWDNxSGVQcFNlZFI2SEV2bWRmTjFrWm5WblRENkhTYzhXT0c2eFFjX0V5VG9RUEtKazdONHJVVTJhQXdnbXFxbTh3M1NwTnpWRm9HT1JrV3Q0ZFQwTGEzVVZHUXNqd0dRbHNrTjFsbVhCak50TGVTQ2ZxUU1KSGlNT3FHaE9KSDVFb0puaG0tSkpMZw?oc=5",
-     "published": "2026-12-03T00:02:21+00:00"
+     "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPNFYzVVhkUm9idlFvTUF5bkpTY2VOVUFreXRqa25VZ01vY3hZcGd2OFBKMFJRT2tTTVVBYkxlUUd6QmRJNXhyMWdBQUFEam13VklKdzJjb3lNQlF3bVBHZlBNbzRkZWJKRW1kbTg3eEZlNlBIS2tKSXplUENaZjkwRHIzMkRnV2p2X3FOVEhhZlZaaHZPZkxCZWExOGtvQ1RVMnRxYUlUNENOS1pnRkUyc0dRVF92Tnh4RUh4TXMySnRWTW9ZMjVnU3ZHa2xyUnloRzl3aFE2Q0M2bEE?oc=5",
+     "published": "2026-12-04T01:09:14+00:00"
+    },
+    {
+     "title": "To cover tax withholding, SELLAS (SLS) director Van Nostrand plans to sell shares valued at $208,125.",
+     "publisher": "Stock Titan",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdGxoLVlyQmlBQWN0V3o4QXQ3SlNFZDlsd2FGcDg1N3l4YkJiWDJueW54MExZNHhRcmlSdlNoMHIwUXBYUUZoV3Z3RzJxejlnX1QxbmV3Z05pTVBVTTBoaUpYY29vbkFXa19PVjRVUF82bm14cTVMTi1XcHJHZ2pCUEktWDd0SjlLeURqc3BLQjJwODAyZW4tamVNbExMUVFSQUM3em5vRGtEZw?oc=5",
+     "published": "2026-12-04T00:01:00+00:00"
+    },
+    {
+     "title": "To cover tax withholding, a director of SELLAS Life Sciences (SLS) plans to sell shares valued at $333,000.",
+     "publisher": "Stock Titan",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcGRhUUtEb3N0ZHhyMkU0QVM2TXZzOUkwZnczMmEtQi1zcDJacHpwTUxpaEVNblZKVXBRQmhjMFprckYyR0xMRlhrWnVxODlMUFRlSGtlTE1MZ0dwMmxmT1FRd2tMY2hQTzZteGotQ2tvMU9ZZnVib3RkUmpHdWJBc2lRdkRfOUtpcWFhYThJQVNlejg1WmhjUjVwTDR6SkVBdzVBUTVhSjV6dw?oc=5",
+     "published": "2026-12-04T00:01:00+00:00"
+    },
+    {
+     "title": "SLS: SEC Form 144 filed by SELLAS Life Sciences Group Inc.",
+     "publisher": "Quantisnow",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNcHRwc0ZMV1RvU2pBYkY1ZGEtQUFqbDBFemU2dGp2SzJXSHZNcDF6ZzFPQzFiSzdxbDU2YzZaQ1FjMlI0Yml1RDl2QnNfWWxiek5VNlYwUk9GbE9xenVZLWxid0tXV0x5NGRZYnlSa3plSlpmMkZnZUlzbDZleW9aUzNObjZWbDZWMU44cUt2UG00ZGt3bWoySUh1UQ?oc=5",
+     "published": "2026-12-04T00:00:43+00:00"
     },
     {
      "title": "Sellas Life Sciences (SLS) Climbs 14% Ahead of a Big Moment",
      "publisher": "Insider Monkey",
      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMWlkVHlrMk1TbTJHWjBRMUEwbnRXdzhLTzNjZjlWekZrRmZhNzZtMlY5WE1URThkWi1hZHQ5enF6WXI0UlFUTG43Z1dvUzRLQXpBRjVjSnhqYlp0ZW40RW1WODJZem5LVUZIZUJ4dzdjNEEtbzk5SDFhaVJkaW1oS01aRFVMd2RnSEVLZmd5dWlHb0VKRm84RFcxb2R0X1dOaXfSAaoBQVVfeXFMT1gyTlMzVFpEdHlIa0R4TXVGVklRdnBsUURHdWhnc3BLYzZJLUFwWk44eVd0VHJZNS1fcHN4bThWSXpNYklVODdjUjRKT3dDV3Vab0luaXhWWVJET09McFo0dEthX3FRRkN1dHgwdWt6UnFlWDE0T2RsYUE3QzdqX0V5RFJsY3NEUTltN0w5VF9XM2w3MVpQRlUyR21Wb25kQTYwV2JpUmg0cUE?oc=5",
      "published": "2026-12-02T02:02:05+00:00"
-    },
-    {
-     "title": "SELLAS Life Sciences Group (SLS) Stock Looks Pricey After A Very Large Run Up",
-     "publisher": "Yahoo Finance",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPTnI5ZG1XTjJ6NHRmWGJKUUNzWHVRYkowaVZEdWJNeEttNTkyZE1BeTUtNzViNW9RR0dvbUE5SjhJdkgyZXE0a20ybXctZWxzOTNoU1poaG1oREpoUmg5bUhUR1FQYzJXd0liUjNLTmJ4d1lma0lMY1NhZ3U0S3NLa29xSmNPbDVVY1ZVbjYwd0VCSVJyNEVOOWVBVQ?oc=5",
-     "published": "2026-12-02T01:12:00+00:00"
-    },
-    {
-     "title": "SLS Stock Extends Rally Overnight: CEO Says \u2018Bullish\u2019 Leukemia Data Could Drive NCCN Recognition For GPS",
-     "publisher": "Stocktwits",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQa3FnT2FYX2FnMU5HR2I5TWJuWUZjaHY3aFJCZHY5TVlmd1d6LUxCX3dUcFppV3FpOTRyelA4Ui1HUXRLUjE5R0JCanBjZlFVVnZ1LVByUVhFNmJHNXVYTEZrMlpXN19wQ1o5TnJBUW5jWjAzWXdRZ0E5bnNOUEJVWjVwdjFFNnlWbDBNMENBRFotaFlCZkdtV185UDNRQ2NfdFVybUIteDREMUJOZDh3amZDWUY?oc=5",
-     "published": "2026-12-02T00:45:04+00:00"
     }
    ]
   },
@@ -328,6 +376,18 @@
    "return_pct": -8.55,
    "contribution_bps": -11.53,
    "headlines": [
+    {
+     "title": "CG Oncology (NASDAQ:CGON) Stock Sees Elevated Volume: A Look at Full Late-Stage Bladder Cancer Trial Data and Third Quarter 2026 Results",
+     "publisher": "kalkine.com",
+     "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOazEyM1FUSDN4VV93M1NYeTY1MVJndTltb3pqY0ZFdS1MRmU4Z0M3SDBVOXlUeXgwMF9HZkROczVzTUZpRWZRM09OQjN0YTRzdlhQVFQzVXpnTnJLTndXX0FGUHFIRkpiMEJoZ2NoN2xFY2NyMXdSTTFmWWl4XzdlTnM3Nzc2ZXVvSEI4aW1PeVp3aEJjcHp4cUlwdXU4Q0dQSXNSSnpMQ2tuY29Kdlg3OTVNSjRCN1BtS2VJZWZSaFVuWWhrY1NaOEI2SjlVYUNJVElaLTJacWdkX0FCTlRvQkE0Tk1RQXp4NFU1YmE5Wm5nd3ZWLTJjSHpwOGc?oc=5",
+     "published": "2026-12-03T20:30:00+00:00"
+    },
+    {
+     "title": "PIVOT-006 Late-Breaker Leaves CG Oncology (NASDAQ:CGON) Down 8% With $984.5 Million in Cash",
+     "publisher": "Kalkine",
+     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPM2tzelU4cTJUaHZ0WlJFdG8xTzN1ZGxqaXBKOWMtb1VfVmlsbmpXNWh5bEFCVmNkd2VtUHFGYXlkS1BoSmRiU0FFcnpZdFc3cDZsNDBEd1p6MlRXSkRqaWI0a1VyWWw4a1pzREZ1SXlsWTRuc2ZkNkpVaFNKdjVqZ3o3YmEzLXh0aFRERmU5NkVEWnMzb3JTa0F2UWMzV1piRU1nTkJzZzBBLU1xRTdzS19HeFhiMzZCME9ERktSTkpxdw?oc=5",
+     "published": "2026-12-03T19:19:00+00:00"
+    },
     {
      "title": "CG Oncology (CGON) Stock Is Down 9.3% Today Without Company News",
      "publisher": "GuruFocus",
@@ -355,6 +415,18 @@
    "contribution_bps": -8.23,
    "headlines": [
     {
+     "title": "A Look at Natera Inc (NTRA) After 6.1% Decline -- GF Value $236.34 vs Price $304.78",
+     "publisher": "GuruFocus",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNaEdPT3B0eHk1UlRFaktrQUZtbFRYUnd2akJfLWJIcGZQNDlJbDNtcGRxSjZhRTlfZHlPd3pMYVNxamYyRGNVbjdIOVhEX3lMYklaQ3oxdmxKZUFZMkR3RGpyLTlHMld2cEpLYjBUcnNvRndTU3EwOUtKa3paR2dERkRCR2dZY0dVSl9LUDQwWGp4N29Qa0k1M0VNX3BRQmdVajNpT3NIOFhEQmtJblBGZA?oc=5",
+     "published": "2026-12-03T23:02:02+00:00"
+    },
+    {
+     "title": "Why Natera (NTRA) Stock Is Down Today",
+     "publisher": "Quiver Quantitative",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAzaVhXQVJqUndJcFB0aXNUaXd1MzBEVUV6akF6X0pmR0V4M19qZU1KWWRydi1uNDVDb1dpbFdPVlM3S2NEMGNxMnJXSzZxbE5QdkNXekNBMmFKUXZwVm0wcWVJNXlXSjlQVXA1eXhueGZ6QVBTOE4tMW8zTkRxX0E?oc=5",
+     "published": "2026-12-03T18:33:00+00:00"
+    },
+    {
      "title": "Natera Stock Rides A 7-Day Winning Streak To A 19% Gain",
      "publisher": "Trefis",
      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNeGxXR1F2YkhnZTRxTUtZYXVBY1diRWgtV21Pb2tTMUxuemY1eTRkcWU1VUR2X21POHdubHk5dTdidGFsaGdBa29EaF85WlBqdlN0VjFhMWI0aU8wZGpoTHVpRFRwRlBrUW85ZGpjOE1DUzE1ZDZmUmFZNGxXWTNSOFd0Y0ZxYmZ0WF9XRmJWeGROcmJMdmFIQXZQWEVBRjJ1TU42a2IzLWZzU2xfSVdnUmI4SU02SmRwUXA2SDRHcUw2SzhVMWhYTnk2aThNQ3BpVVpHTA?oc=5",
@@ -371,18 +443,6 @@
      "publisher": "Stock Titan",
      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNeXVwX2dwN19qRUotekcxZkxyV2pjQlBFYUVmWndIY1hjUGM0WVd1aDZSZXJ1QmM3RXdRUTdZYXdBQTZuaHJubXZJUC1XaUxfYnFaWU9OX3JmOGZkSV84MkVUSlNFbTZ0RVV0YzhnSE02RUVKNlVIcmJmTThZa3N6QzZReG1EcHdqWWNVX2VXVTVjaFFfVTJ2OUxTX1c3UEdCS3hzQ0NLUQ?oc=5",
      "published": "2026-12-02T02:05:00+00:00"
-    },
-    {
-     "title": "A Natera (NTRA) officer proposes selling shares valued at $3.61M that he acquired through vesting.",
-     "publisher": "Stock Titan",
-     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPd1RYT28tS3lnbVR2OHoySnlILWJ6UUV4cHd0bDlmZWR3bERGOFpfWWdoUXpGQk5SRC1NYTF0UnhuR0VXNC1jSzJQQTFYTl9UcmhHX2tRcWpBM2s2bGtkM0tqbTk1eWxvY3dCNlhLQlB5MlcxNTM1ajJVbE44S1JiQXh5ZHNuQWltVGxkakhuaUI?oc=5",
-     "published": "2026-12-01T21:22:17+00:00"
-    },
-    {
-     "title": "$100 Invested In Natera 5 Years Ago Would Be Worth This Much Today",
-     "publisher": "Benzinga",
-     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPeFRmd3k3cEw0QkR3UjVlZ3lLZXRiMnFjMG9nbzk1clV4bHdmMkdvWTZXZTQ5LXNxOGtKcXV4WEFSU19KTTRkOGNqSVVTUWVjYVR5R1N4bGhkM1ZfS2VqaHlkNkhIY21WX0RydUFFZWMwdDgtYTBDMkh0WHdtaGZKX2pVb05qNVBsZjd0RDVGbWtYNGVLX0puTDZ4RlBSWThvUTgxWQ?oc=5",
-     "published": "2026-12-01T20:00:18+00:00"
     }
    ]
   },
@@ -393,34 +453,34 @@
    "contribution_bps": -6.82,
    "headlines": [
     {
-     "title": "Moderna Stock Went From $29 to $252 in 11 Months. Should You Sell?",
-     "publisher": "24/7 Wall St.",
-     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdldSc2xjVnpCYUdHV3NMdUxwM1p2blN0SF91N1k3UUY2OVh4bkFtWkVfN1VOU0dYSnhzemN6UXV5eEhfVjg4M0dzVmwzaEg2SEFGeW1lNmc4cXZ5ZG1PLXNDNkZ4MThZMTNaYXJWMkw1SEU3THhfUk1TOEVucy1ZbG9tOHdJUHZWNllCM2NleFBCeVBfS2Fqd2J0bU1vSEtyaTB3QjRSVFlDQQ?oc=5",
-     "published": "2026-12-03T21:02:00+00:00"
+     "title": "Deutsche Bank Downgrades Moderna to Sell, Lifts Target to $175",
+     "publisher": "Financial-News.co.uk",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPYzZadGUtQ0VZcnNLZEN2bDJxZ3dPY2NjRkh0UlJScWs2Rk9CYUlMTm5SbDJlaUNsZUwycGJQV0ZBU0ZsaS1GZUZBeGJtaTNfQ2luRjBDWWVLbDJiZGpNTXF4Y1pxTjlzQUhNTUlnTTl5TnkwRlZ6YWVWbk16LUtGMnprSExrN3FOa3dCRTFRNUtsMEhsQ3VSWUt3?oc=5",
+     "published": "2026-12-04T00:14:49+00:00"
     },
     {
-     "title": "Moderna (NASDAQ:MRNA) Tumbles 7% Even With mFLUSIVA Flu Shot on the Market and $8.0 Billion in Cash",
-     "publisher": "kalkine.ca",
-     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQbHVMc3o2S01tSWRzNDJGVzlLRUtjeDZleGxHSXdKUGo0dTJtYUlkci10N3dCNFpFS0N2OXVFOC1vWE5QSWdRdWstWUc0OTFqVVNTUXA2UnJFWXpIRXVYcl9NLWVWNk1LRjA5V0x1MTluMVhLejlKNHppQ29wUTNrQnVEOTRYZWV3emlxRmVXbDRzWHRZQkJNV1Jtand4QWZLZ2FzTFBiX29LeXZQYXZoOE9saHZPdUx1dDJtRFpoVzhOb0d5Zmhr?oc=5",
-     "published": "2026-12-03T19:32:00+00:00"
+     "title": "Moderna Has Ripped 734% in 2026. Is It Too Late to Buy Before Its Kidney Cancer Data?",
+     "publisher": "TIKR.com",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNYmE5M3JBdXpVeDNocHJuNzJNRk1sOWUtMFJPRGhLdDJGV1MzczJOaTMzQ1MwTVU5eDZSNnF2c29tMVhjNng3NlRMXzUxaGxkei1sNGRKa0NEc0g1bGhUUElGRHYxVXBycWxQbWJXYXlGOERFLTJTaF95MUFDSGtFeHdQdFZxekVSWHJTWWNtZVhsbkc4SXNYZ2FPVmNhT1pscTh5eWY2VGFvelNFNE9OWXNFN3E4NVN4d1VXQTZR?oc=5",
+     "published": "2026-12-03T23:47:18+00:00"
     },
     {
-     "title": "Moderna (NASDAQ:MRNA) Stock: Shares Fall 7% Though Q3 Revenue Rose 29% and Cash Stands at $8.0 Billion",
-     "publisher": "Kalkine",
-     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOYjEwSEhCdEZkUXdwNnNpaEVLVElGcC0tR1lHbHdMZEpPSDZLbDFWMmZZM0ExYWZCLV9ZSHNlVEFycnhOcUdiS3o2eVE5QVNYSlNLM3dLRDBFWGFwUnUwX0NIQVVMUVBuSUJoLW5hYUhhOGEyTkpwdXJNS3BDSkV6OUZ3c3k2b1d4VmRJUGRveGVkYkNLMEdXbGVuanFuVTl3cUxUcGZXT2ZhQXYtSmhpOTJLVmhyRmhFR25mQk1qelFYWXpTb2syTC1CckFJdw?oc=5",
-     "published": "2026-12-03T19:21:00+00:00"
-    },
-    {
-     "title": "Moderna (NASDAQ:MRNA) Stock Price Down 6.6% Following Analyst Downgrade",
+     "title": "Moderna (NASDAQ:MRNA) Stock Price Down 2.7% Following Analyst Downgrade",
      "publisher": "MarketBeat",
-     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQR3FRVHpPaUJ0dnNCYzVXd2tZckNBU0JIdlVGNE94cjFVVGhMbnhyZkY5WTdBbGp0QXljamFFUlFmelFVdTYxZllwSXY5MEJweVhMZEo4XzFHR09CYS05UE9mOVBVWkoyZ3JaZnpSdHVLamhndXA0REtIcVAxU2IxR1VyVjcyX29IRi1XMXhTVWp6VGd0YlpjWkU4V2ZLdVNSbDFTRXFyemFIYjB5Q21ya25yYk9DOW1pbEJwMExaa0J5cnF3TlE?oc=5",
-     "published": "2026-12-03T15:30:08+00:00"
+     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOckg3dzNzaTVibFhwNURnNDQtTm5ZNHJBS091ZmtycFVYdXFIM0FuVUJaN3NwMnpkbko5cGFJWmVHNXB6UzI5cnBIbktEWkpNUVFyZkxOQlNmc0lMSGo0RUxRY0xGbmUtZnlrQnNKX0pKazRXeFNmd0lacm45a3BkRkNsNGVkRE5PR1c3N0lON2xqaEsyUzdEYmJkTVRST2NBSUYxMzAtNFpIR0RUalFvMkpIY3lrLTVNTllTVzZnVGc2WVZtWVE?oc=5",
+     "published": "2026-12-03T22:03:25+00:00"
     },
     {
-     "title": "MRNA Stock In Spotlight: Deutsche Bank Downgrades Moderna To Sell, Sees Limited Upside At Current Valuation",
+     "title": "Moderna Sinks 6% as Deutsche Bank Cuts to Sell, Sees No \u201cRealistic Scenario\u201d for Upside",
+     "publisher": "TIKR.com",
+     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOUjVjeFlFYjgtUG5qVV84Q0tMQ1BzcENuOWdLRk9nV2Rma3FGbk5ZQTFEbld2WEV1ZFNDVUQ0dTdJRWd4QzJGMEFILXZlXzBleXVlMExMX09VWlhzekYtVjNkZWlGeUNUbXZ2TEYtSFBHc2FOQmpjQ1c4TEZQOEtyclpjX0ZVdmljNkJwdzBhSzh4STdHVmZEV1hKbmF4MUJPOUVMYmgzVHhHOVVtQXFCUFU0eEh4XzBURUxkUDduNA?oc=5",
+     "published": "2026-12-03T21:22:30+00:00"
+    },
+    {
+     "title": "Moderna Stock Went From $29 to $252 in 11 Months. Should You Sell?",
      "publisher": "Yahoo Finance",
-     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOWFNReU5aVXZZM3V4X282ZWdhSWNiWmgtaldMVDIycmtCX1NwdXlfMkp2UU1nUkc5LWFMOGhNSGxOazVFS09OQ3ZaRHZhV1hqUDlleDZ3Mm1QTFZVdEhldnV2NlVFZXJRRThKaFp1c3ZDZTdQVFdJaFVEU200QlhpNmdNWFpmLXVfNzRUcTg2MFpxSTdKZnhoV0E0MmJHR2xo?oc=5",
-     "published": "2026-12-03T15:20:41+00:00"
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPZGNoVURlZEd5MlZrLUhUQWhDR25rS1I0RTMtNHBCdzVtV3FoUzM4a2JLMnBSdHNldERNZzFibjFlTVU3NGV3dTFaYlZBaVNiUm04OXNxRHdGX3cwamhPNkRtRkJWQThhNXAtdnFDdGR2aVlESHVSQWlRRGo4QUczNk5SWGgyeWFFWks5dDJSSllMbDhI?oc=5",
+     "published": "2026-12-03T21:02:47+00:00"
     }
    ]
   }
@@ -733,7 +793,7 @@
    "name": "Ocugen Inc",
    "weight_pct": 0.089,
    "close": 0.97,
-   "return_pct": 10.01,
+   "return_pct": 10.0,
    "contribution_bps": 0.89
   },
   {
@@ -1333,7 +1393,7 @@
    "name": "Compass Therapeutics Inc",
    "weight_pct": 0.0402,
    "close": 0.87,
-   "return_pct": -2.41,
+   "return_pct": -2.46,
    "contribution_bps": -0.1
   },
   {
@@ -1417,16 +1477,6 @@
    "contribution_bps": -0.21
   },
   {
-   "id": "EBS-2026-12-03",
-   "date": "2026-12-03",
-   "ticker": "EBS",
-   "name": "Emergent Biosolutions Inc",
-   "weight_pct": 0.0816,
-   "close": 5.27,
-   "return_pct": -2.59,
-   "contribution_bps": -0.21
-  },
-  {
    "id": "IRWD-2026-12-03",
    "date": "2026-12-03",
    "ticker": "IRWD",
@@ -1435,6 +1485,16 @@
    "close": 6.08,
    "return_pct": -1.14,
    "contribution_bps": -0.22
+  },
+  {
+   "id": "EBS-2026-12-03",
+   "date": "2026-12-03",
+   "ticker": "EBS",
+   "name": "Emergent Biosolutions Inc",
+   "weight_pct": 0.0816,
+   "close": 5.26,
+   "return_pct": -2.77,
+   "contribution_bps": -0.23
   },
   {
    "id": "VCEL-2026-12-03",
@@ -1477,6 +1537,16 @@
    "contribution_bps": -0.26
   },
   {
+   "id": "RIGL-2026-12-03",
+   "date": "2026-12-03",
+   "ticker": "RIGL",
+   "name": "Rigel Pharmaceuticals Inc",
+   "weight_pct": 0.1909,
+   "close": 42.56,
+   "return_pct": -1.39,
+   "contribution_bps": -0.27
+  },
+  {
    "id": "QURE-2026-12-03",
    "date": "2026-12-03",
    "ticker": "QURE",
@@ -1484,16 +1554,6 @@
    "weight_pct": 0.4632,
    "close": 24.28,
    "return_pct": -0.57,
-   "contribution_bps": -0.27
-  },
-  {
-   "id": "RIGL-2026-12-03",
-   "date": "2026-12-03",
-   "ticker": "RIGL",
-   "name": "Rigel Pharmaceuticals Inc",
-   "weight_pct": 0.1909,
-   "close": 42.56,
-   "return_pct": -1.4,
    "contribution_bps": -0.27
   },
   {
@@ -1515,16 +1575,6 @@
    "close": 4.84,
    "return_pct": -1.83,
    "contribution_bps": -0.3
-  },
-  {
-   "id": "ALLO-2026-12-03",
-   "date": "2026-12-03",
-   "ticker": "ALLO",
-   "name": "Allogene Therapeutics Inc",
-   "weight_pct": 0.0651,
-   "close": 0.71,
-   "return_pct": -4.84,
-   "contribution_bps": -0.32
   },
   {
    "id": "EDIT-2026-12-03",
@@ -1552,9 +1602,19 @@
    "ticker": "ABBV",
    "name": "Abbvie Inc",
    "weight_pct": 1.5712,
-   "close": 285.58,
-   "return_pct": -0.22,
-   "contribution_bps": -0.34
+   "close": 285.6,
+   "return_pct": -0.21,
+   "contribution_bps": -0.33
+  },
+  {
+   "id": "ALLO-2026-12-03",
+   "date": "2026-12-03",
+   "ticker": "ALLO",
+   "name": "Allogene Therapeutics Inc",
+   "weight_pct": 0.0651,
+   "close": 0.71,
+   "return_pct": -5.33,
+   "contribution_bps": -0.35
   },
   {
    "id": "VRDN-2026-12-03",
@@ -1723,8 +1783,8 @@
    "name": "Geron Corp",
    "weight_pct": 0.177,
    "close": 1.0,
-   "return_pct": -4.85,
-   "contribution_bps": -0.86
+   "return_pct": -4.76,
+   "contribution_bps": -0.84
   },
   {
    "id": "MYGN-2026-12-03",
@@ -1942,9 +2002,9 @@
    "ticker": "BHVN",
    "name": "Biohaven Ltd",
    "weight_pct": 0.5351,
-   "close": 14.41,
-   "return_pct": -6.95,
-   "contribution_bps": -3.72
+   "close": 14.44,
+   "return_pct": -6.78,
+   "contribution_bps": -3.63
   },
   {
    "id": "SYRE-2026-12-03",

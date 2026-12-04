@@ -1,3 +1,6 @@
+
+1 Failed download:
+['OVID']: OperationalError('database is locked')
 Holdings download: HTTP 200, application/vnd.openxmlformats-officedocument.spreadsheetml.sheet, 29712 bytes
 First rows of holdings sheet:
                          0                                     1           2        3         4       5            6               7
@@ -10,5 +13,6 @@ First rows of holdings sheet:
 6               INSMED INC                                  INSM   457669307  2614487  1.827359       -      1208431             USD
 7  KYMERA THERAPEUTICS INC                                  KYMR   501575104  BMPRZV5  1.780598       -      1127099             USD
 Parsed 157 holdings; weights sum to 99.9%
+Retrying prices for: OVID
 Movers with headlines: 13/13 (news searches: 13 via Google, 0 via Bing, 0 failed)
-2026-12-03: 157/157 holdings priced; sum of contributions 21.9 bps vs XBI 0.19%
+2026-12-03: 157/157 holdings priced; sum of contributions 22.0 bps vs XBI 0.2%

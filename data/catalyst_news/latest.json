@@ -1,7 +1,29 @@
 {
- "generated_at": "2026-12-03T21:06:29+00:00",
- "covers_since": "2026-12-01T21:06:29+00:00",
+ "generated_at": "2026-12-04T10:45:29+00:00",
+ "covers_since": "2026-12-02T10:45:29+00:00",
  "trials_checked": [
+  "NCT05239728-2026-10-28",
+  "NCT05115110-2026-10-28",
+  "NCT06588855-2026-10-29",
+  "NCT04657991-2026-10-30",
+  "NCT05444257-2026-10-30",
+  "NCT06136585-2026-10-31",
+  "NCT03992430-2026-10-31",
+  "NCT06951698-2026-11-01",
+  "NCT05066217-2026-11-01",
+  "NCT06829823-2026-11-01",
+  "NCT05834777-2026-11-01",
+  "NCT06951711-2026-11-02",
+  "NCT05646862-2026-11-13",
+  "NCT05946941-2026-11-18",
+  "NCT04634877-2026-11-20",
+  "NCT06585787-2026-11-24",
+  "NCT03815643-2026-11-24",
+  "NCT07103148-2026-11-28",
+  "NCT05438407-2026-11-30",
+  "NCT03148418-2026-11-30",
+  "NCT07216079-2026-11-30",
+  "NCT06170970-2026-12-01",
   "NCT06413433-2026-12-01",
   "NCT06568367-2026-12-01",
   "NCT03604198-2026-12-01",
@@ -9,61 +31,39 @@
   "NCT05425004-2026-12-01",
   "NCT06568562-2026-12-01",
   "NCT04639986-2026-12-01",
-  "NCT05392114-2026-12-01",
-  "NCT07010471-2026-12-01",
-  "NCT07019922-2026-12-01",
-  "NCT07070466-2026-12-01",
-  "NCT06838000-2026-12-01",
-  "NCT03683186-2026-12-01",
-  "NCT07221578-2026-12-01",
-  "NCT07446439-2026-12-01",
-  "NCT05757869-2026-12-08",
-  "NCT06126224-2026-12-09",
-  "NCT05678673-2026-12-15",
-  "NCT03595592-2026-12-15",
-  "NCT05503264-2026-12-16",
-  "NCT04413123-2026-12-20",
-  "NCT06698250-2026-12-31",
-  "NCT06239220-2026-12-31",
-  "NCT04255849-2026-12-31",
-  "NCT02320435-2026-12-31",
-  "NCT05894239-2026-12-31",
-  "NCT03804944-2026-12-31",
-  "NCT07654296-2026-12-31",
-  "NCT05672576-2026-12-31",
-  "NCT07505004-2027-01-01"
+  "NCT05392114-2026-12-01"
  ],
- "count": 29,
+ "count": 22,
  "items": [
   {
-   "ticker": "SMMT",
-   "title": "Biopharma Stock Summit Therapeutics (NASDAQ: SMMT) Lands Top Gainer List on Positive Results for Ivonescimab",
-   "publisher": "Investorideas.com",
-   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPQm1iZ1lnbjlNaktFZTdtcDZxNzdPLUJWaEprQ3pCVXdoYzQ4SzNkblhTUVhkVDJMWlRFY0xHR2J3emY3QzVNVGI3T2Y3QThmZkhhdzR6Z3plMjlvdVpIOHgxM290cWNncUZvd08tTk41YVZPYXI4Tk0zSDZQX1lteWowUlpYZWVBVTVrS3dSWktMUy1ET1ZPVjFVQlZKMmc3bGVDYnNzS3pJY0ZVSi02c0x2ZUJBU29oNjVYM2E3WHZUSUxCNVh3Zkg3UWNIRmJVb1V4cGFqQnk1R2lWWHQtYkVUeVBNMEJpTlRGUk1PeE80Q0RUeHc?oc=5",
-   "published": "2026-11-30T16:20:00+00:00",
-   "news_date": "2026-11-30",
+   "ticker": "BIIB",
+   "title": "Inside the Litifilimab Cutaneous Lupus Late-Stage Readout: Biogen (NASDAQ:BIIB) Stock Sees Unusual Volume",
+   "publisher": "kalkine.com",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNdlRnMDJhWWlIbDZjeV85QWZqTkZCejBZZjA0MTFodi1lVnJ4TW8tYjB5YVZJVDIxTi1TS2pOTUtoTmlsU2ZGUFp0d0VTaHNkdnhvbjNiMEhHRnJsWjZZOGVKUDJVX3FqQlVqaHR5UHltMVZJNUdRY0N5OHhGZS0wWDhrRUFpd2c4NGRhSVQ1WlY1V0VfdF9ZQjFWSUI2LWcyT3NhSWxLVU5YVmlLQmFJeDNvRkpDaFBRekEzRXQteC1hVkJmUF9oTDJLZ0xoelBzZFhR?oc=5",
+   "published": "2026-12-03T20:26:00+00:00",
+   "news_date": "2026-12-03",
    "type_guess": "Trial readout",
-   "result_guess": "positive",
-   "catalyst_id": "NCT07070466-2026-12-01",
-   "found_by": "trial check",
-   "move_date": "2026-11-30",
-   "move_pct": 92.0,
-   "close": 28.32
+   "result_guess": "mixed",
+   "catalyst_id": null,
+   "found_by": "search: Phase 3 did not meet primary endpoint",
+   "move_date": "2026-12-03",
+   "move_pct": 18.71,
+   "close": 308.25
   },
   {
-   "ticker": "VNDA",
-   "title": "Vanda Pharmaceuticals (VNDA) Phase III Trial for VQW-765 Misses Primary Endpoint in Social Anxiety Disorder",
-   "publisher": "GuruFocus",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOQW5UbUVsNk9wRzNpaU5SY2NlLXhFRWUwbVgxclhjSjgtMXJYUk5IcUt0UG83QjVmVHhiRlMtaWxOSzZ5RjR4b2RGZ003RzVENU9EOFN5S2hIOUtRYnpVay1UWDI3aUY4MUNycDVoVEdhYzJrU3ByZk5mZVdveXFfUHNPVFBJZWVSX0tJd0Rhc0hZOFFGa3BHd1VXVVJpNEdCYTFELUhFR2ZTRnRHUy1Ka3gxclR6MndwSE1SNVZIdEprTzNmeEVITFBlTThpenQ5WkE5M1J5X2tMUnM?oc=5",
-   "published": "2026-10-14T07:00:00+00:00",
-   "news_date": "2026-10-14",
+   "ticker": "BIIB",
+   "title": "Biogen (NASDAQ:BIIB) Stock Jumps 15% After Litifilimab Meets Primary Endpoint in Phase 3 Cutaneous Lupus Trial",
+   "publisher": "kalkine.com",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNbzhXbl9IWWpTTkJ2UmpNVUJPa2x5WHN5QXhjNFFzcU5XdHBpTjdwODNBUzVwcWN1YklZTkRKMkNJZzVYUDV6V1oyZHdDYzVTQWRKSTdPLTB1M3JBZGxZTWJSM1NlRGtsakRWZTdXYXYwaGNERE5KUkNxLVV4MDBVUzJ5SURRaUpXajd5RHB2clNhZFVDRDBJQmwxV3YxMC1sT25tczRJR0k4dkc4WkxZVlpnQ2VMNzRKXzljRW9NV1lBWHIzVkdGN0JaWHRQUGJRczhucGJVNmU2dw?oc=5",
+   "published": "2026-12-03T18:48:00+00:00",
+   "news_date": "2026-12-03",
    "type_guess": "Phase 3 readout",
-   "result_guess": "mixed",
-   "catalyst_id": "NCT07221578-2026-12-01",
-   "found_by": "trial check",
-   "move_date": "2026-11-13",
-   "move_pct": 1.01,
-   "close": 4.23
+   "result_guess": "positive",
+   "catalyst_id": null,
+   "found_by": "search: Phase 3 trial met primary endpoint",
+   "move_date": "2026-12-03",
+   "move_pct": 18.71,
+   "close": 308.25
   },
   {
    "ticker": "NVO",
@@ -77,8 +77,8 @@
    "catalyst_id": null,
    "found_by": "search: FDA approves",
    "move_date": "2026-12-03",
-   "move_pct": 0.93,
-   "close": 41.59
+   "move_pct": 0.9,
+   "close": 41.58
   },
   {
    "ticker": "NVO",
@@ -92,8 +92,23 @@
    "catalyst_id": null,
    "found_by": "search: FDA approves",
    "move_date": "2026-12-03",
-   "move_pct": 0.93,
-   "close": 41.59
+   "move_pct": 0.9,
+   "close": 41.58
+  },
+  {
+   "ticker": "JNJ",
+   "title": "Johnson & Johnson reports statistically significant improvement in...",
+   "publisher": "Quantisnow",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPWWNGU29fNV9rcEFrazNOQVNrY0U4Sm5YVWNpZmNJODF6bWg4M2xfRnlKN29nQWJ6UkhtZDFCYXBlV1ZSd29lcDVwemlDRFdaal9hZFZkckpOUEVDRmh4bkJrVU44LXh3dmNvZTdCRGQ4aE9salhWV2NXalpkelRjb0lnQlZvd1Qtd3VBMG01LUx6eXloemZxUW9FUmtQYk40MFRDMkZ6RnBTVlVvam1EZDNMeWRxeDUyX3FFcW1McVhLMzNXcm5LZUdsWS05VU0?oc=5",
+   "published": "2026-12-03T14:41:45+00:00",
+   "news_date": "2026-12-03",
+   "type_guess": "Trial readout",
+   "result_guess": "positive",
+   "catalyst_id": null,
+   "found_by": "search: Phase 3 trial met primary endpoint",
+   "move_date": "2026-12-03",
+   "move_pct": -1.18,
+   "close": 264.38
   },
   {
    "ticker": "JNJ",
@@ -107,8 +122,8 @@
    "catalyst_id": null,
    "found_by": "search: site:biospace.com Phase 3 results",
    "move_date": "2026-12-03",
-   "move_pct": -1.21,
-   "close": 264.3
+   "move_pct": -1.18,
+   "close": 264.38
   },
   {
    "ticker": "INCY",
@@ -126,19 +141,19 @@
    "close": 117.36
   },
   {
-   "ticker": "NVO",
-   "title": "Novo Nordisk FDA Approves 25 mg Ozempic Pill Dose for Type 2 Diabetes",
-   "publisher": "Minichart",
-   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPUUgxWmhWVUExLUFOMlVab3VkbXJwUWM3NWN0V3BNa1BoX2RwY3pVZW5NbU92UUpjV0p2dzloWW5XRzJCc24xMUJCODFSUTZEOWFwZXNkVlZwMlRqSDN5LTBLeHFtMjNnQVY4UnlWWl9wLUFINW12Q1JZMl9RdGVlbzgxX1oxRW9DS0Y4WU94S2F1RDJfdGFtNUswc0E4Nk5DQi1ELXJwWHRNSHlwR1llclptcGt1TTJLbXFqNFZHckJfVnJnSE1rQUdJbGs3SGU0ZF8tWGFwS3hSanpCTENLdVdNNTlJdw?oc=5",
-   "published": "2026-12-03T13:56:00+00:00",
+   "ticker": "BIIB",
+   "title": "Pharmalittle: We're reading about a Biogen drug's mixed results, FDA approval of higher-dose Ozempic, and more",
+   "publisher": "STAT",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQbmVlRWFvWFNjYWZOdGt0a05jVUVUR0dCcVp6aHk0UHBtWVotVVRGV09JUVJDU0xraUd2WTZFQVNJWndNeE1raS1hNUlzZUVXOUpNMnZWdW5LczdPUllfSEx0b1U2MG1kbUZZZDVfVWRpa2F2VWNyc2Z1X2tfQ3dXN25lMXBsRDB4SlVPVTg4Z0l0cXNxYmVOYktIQ1hIemxDNkkzZHdSS0I?oc=5",
+   "published": "2026-12-03T14:20:48+00:00",
    "news_date": "2026-12-03",
    "type_guess": "FDA approval",
    "result_guess": "positive",
    "catalyst_id": null,
    "found_by": "search: FDA approves",
    "move_date": "2026-12-03",
-   "move_pct": 0.93,
-   "close": 41.59
+   "move_pct": 18.71,
+   "close": 308.25
   },
   {
    "ticker": "BIIB",
@@ -227,23 +242,8 @@
    "catalyst_id": null,
    "found_by": "search: FDA approves",
    "move_date": "2026-12-03",
-   "move_pct": 0.93,
-   "close": 41.59
-  },
-  {
-   "ticker": "NVO",
-   "title": "Novo Nordisk A/S Announces FDA Approval of Ozempic Pill 25 mg Dose",
-   "publisher": "Nasdaq",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQZXJ0Qm54R3NnRXFYbUNWemRIRmpMU19sYkhEVXAwSC1OQlZKYy1Od0FBd0F1bVRma2ZKMGFpTTF4TVFSY0JXaVItUFlHUVZ1ZWYzNXBPSExQYkRRZXZ2MXp5WnBhSGNUaWlHN3IwaThKWFN0MzYyUlJVdGl5aE1FNnhmOVhWZlNuLWgzTHhUcThUNXBGNjd3cA?oc=5",
-   "published": "2026-12-03T11:10:00+00:00",
-   "news_date": "2026-12-03",
-   "type_guess": "FDA approval",
-   "result_guess": "positive",
-   "catalyst_id": null,
-   "found_by": "search: FDA approves",
-   "move_date": "2026-12-03",
-   "move_pct": 0.93,
-   "close": 41.59
+   "move_pct": 0.9,
+   "close": 41.58
   },
   {
    "ticker": "NVO",
@@ -257,23 +257,8 @@
    "catalyst_id": null,
    "found_by": "search: FDA approves",
    "move_date": "2026-12-03",
-   "move_pct": 0.93,
-   "close": 41.59
-  },
-  {
-   "ticker": "ARGX",
-   "title": "argenx Announces Positive Topline Results from Phase 3 EMPASSION Study of ... - GlobeNewswire",
-   "publisher": "GlobeNewswire",
-   "link": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxPLUNsZThJWjBPSi03bkNoUnZXMnNfWVFuMEZlU1VJZ216T0hnaFVfZTV6VTQybWVVN2RTVEVCSzVSMHBZYkprY2s5cXVUZ0lqZV96bjN0cHE1Q3pvRTdBWmo0ZFlwaEs5YlBsaVZ5dkdJMkZTckNCN1hVNGhxQ1VHSC1sLVNkUTBLUHQydGhpWFdsSEVNOWRGM3V3T1lVWkhEeGZ4TTFKS3lhaHZXOF9EeHJkWEtBdWhxUWR5NUtLekNRUFAwWk1Nb01RUkRxcTlQTW5aUldxQTJxcG1jaV9xd0tGZDEzVUZmc2xKLXhMenVQZ3hIMWJSNFBRYTYwQ3lxanpBZ0U2VFhRWUx0N0FGNk1WMHRMcXBUbzJMWldwbTRPYm5tak1qaU9GZjl4cWp3M0Q3YkN2ZF9iS0MyZ2x5ZXlB?oc=5",
-   "published": "2026-12-03T07:04:56+00:00",
-   "news_date": "2026-12-03",
-   "type_guess": "Phase 3 readout",
-   "result_guess": "positive",
-   "catalyst_id": null,
-   "found_by": "search: site:globenewswire.com topline results",
-   "move_date": "2026-12-03",
-   "move_pct": 4.33,
-   "close": 1195.23
+   "move_pct": 0.9,
+   "close": 41.58
   },
   {
    "ticker": "NVO",
@@ -287,8 +272,8 @@
    "catalyst_id": null,
    "found_by": "search: FDA approves",
    "move_date": "2026-12-03",
-   "move_pct": 0.93,
-   "close": 41.59
+   "move_pct": 0.9,
+   "close": 41.58
   },
   {
    "ticker": "NVO",
@@ -302,8 +287,8 @@
    "catalyst_id": null,
    "found_by": "search: FDA approves",
    "move_date": "2026-12-03",
-   "move_pct": 0.93,
-   "close": 41.59
+   "move_pct": 0.9,
+   "close": 41.58
   },
   {
    "ticker": "QURE",
@@ -333,7 +318,7 @@
    "found_by": "search: FDA approval biotech",
    "move_date": "2026-12-02",
    "move_pct": 0.65,
-   "close": 264.3
+   "close": 264.38
   },
   {
    "ticker": "LLY",
@@ -348,22 +333,7 @@
    "found_by": "search: FDA approves",
    "move_date": "2026-12-02",
    "move_pct": 2.44,
-   "close": 1390.82
-  },
-  {
-   "ticker": "MRNA",
-   "title": "FDA approves Moderna's mRNA seasonal flu vaccine",
-   "publisher": "ABC News - Breaking News, Latest News and Videos",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOU1BQaW1BVDVnZmczM0Z2LVJBR0RuZEFxc25uSW10QTIzSlhBX0VGQ282YU5EMWI2M3FoTnJmTGU0WGY2RVdFXzNoanREejdsUHVDWUZXMWdJUldzUHB0R1ZWYjUydHU1YTRfYnVqdnlZU0VsTXNjS203TG8zWDI4OHgtOFBqcXgxYUIzanBDU1h3WjFmdlhiUtIBngFBVV95cUxQbVdvZXgyUFJhSlVYU2c2UzlnTzJGY25ubnBHSlVLTGNWcnBzZm1rbktweEpjTURzRGIyQURmd2p4Q3V6eUthX3FBZnFRYmc0Mjk0NUlKaUZhRld1aVIyS01fNmJ1VVN3eE1PeS0wQmQtUnZ5LUJoMF9YZGt5TmV3MGc5UFJDQmRuRE42MkJ0TnhRUmZVYjJqbW5tM3RUdw?oc=5",
-   "published": "2026-12-02T12:32:40+00:00",
-   "news_date": "2026-12-02",
-   "type_guess": "FDA approval",
-   "result_guess": "positive",
-   "catalyst_id": null,
-   "found_by": "search: FDA approves",
-   "move_date": "2026-12-02",
-   "move_pct": 5.93,
-   "close": 245.96
+   "close": 1390.95
   },
   {
    "ticker": "RYTM",
@@ -394,81 +364,6 @@
    "move_date": "2026-12-02",
    "move_pct": 1.76,
    "close": 52.87
-  },
-  {
-   "ticker": "ARGX",
-   "title": "argenx Drug Meets Primary Endpoint in MMN Trial",
-   "publisher": "Wisevoter",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQdW0yR2ZmQ19HOW5fYTN3alJzZUZuOVZMalVkMEY4YTh1dXZkVWpCYkh2UzB4V2JhTTkxcHF4UmpkZ0pWNnhjVEhuemphLUZhdmpiWHJmdktjQnRUUGZuOUxDSmMyOWdFNHdLcmwyTkNBU3I4QjFVOGVCSjRNVC1aVWpfdVlZdGZuMU1PZQ?oc=5",
-   "published": "2026-12-02T07:34:23+00:00",
-   "news_date": "2026-12-02",
-   "type_guess": "Trial readout",
-   "result_guess": "mixed",
-   "catalyst_id": null,
-   "found_by": "search: Phase 3 trial met primary endpoint",
-   "move_date": "2026-12-02",
-   "move_pct": 16.1,
-   "close": 1195.23
-  },
-  {
-   "ticker": "ARGX",
-   "title": "argenx Announces Positive Topline Results from Phase 3 EMPASSION...",
-   "publisher": "Quantisnow",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNYzg3WFpRc0x1Tm9kWUZnVEcxTmQyZGtTY0tyZzVqWktOVGJrbU1wYnpUOTc2UHN4ZmlpdFRvNXhKT1FTdXJMMWk2UENJdm8ySnI3a3hLTFJvWWgxbWhORl9LN1FIYS1US0YtRGZ6TWFUNGZfQTIwQ0JVTE1zQmtNenY2eVNiRVBFZkdER2kwWmxBT18wQUxQNUlqUTIyRThZSHl2bm80dVp5eWpsdGc?oc=5",
-   "published": "2026-12-02T06:06:45+00:00",
-   "news_date": "2026-12-02",
-   "type_guess": "Phase 3 readout",
-   "result_guess": "positive",
-   "catalyst_id": null,
-   "found_by": "search: Phase 3 topline results",
-   "move_date": "2026-12-02",
-   "move_pct": 16.1,
-   "close": 1195.23
-  },
-  {
-   "ticker": "ARGX",
-   "title": "argenx Announces Positive Topline Results from Phase 3",
-   "publisher": "GlobeNewswire",
-   "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxOanhSVDVZcmpDaWdfdE1qc3IzTFhiblB4eW9MYm1uX0hWeEFoTUY0UUhZR2laOG9aM0ltSF8xblplMVlUMk1JZ0Y3Sm9DTmNZZjFIOHlVbHhIQTJOY1pZV19GWTV2M3RqcnI1MWhKY3dlSkZJdjNhdUttWjluMEp6YmtTVGI3ZC14c244NEkxUDZEWU1qcmZFUnZmYmNqSVBXb2JNUzl6S0ItZ1lyT1hWM0Z4TUhPRmI0ZExVRTBHTmxCY3RIcG9taEpUZ19rdmxRSmpTQVZ1MTVmbk13UV9JdmhleDFGTG1XV2VzaE9uX3pwdTJjYVNObEREaU5vUTRrdGE4cVduX1dkX0E2NUVMOENycDBhdENHeEE?oc=5",
-   "published": "2026-12-02T06:00:00+00:00",
-   "news_date": "2026-12-02",
-   "type_guess": "Phase 3 readout",
-   "result_guess": "positive",
-   "catalyst_id": null,
-   "found_by": "search: site:globenewswire.com topline results",
-   "move_date": "2026-12-02",
-   "move_pct": 16.1,
-   "close": 1195.23
-  },
-  {
-   "ticker": "PTGX",
-   "title": "Protagonist Therapeutics Announces Positive Topline Results from Phase 2b ICONIC-CD Study of ICOTYDE (icotrokinra) in Crohn\u2019s Disease",
-   "publisher": "Rutland Herald",
-   "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxOR05SVU9JcHNHVzZBbVRDUWcxRmRHWlpxbG4tT2lhNkMwdjZyeVcwdmQ0eFQyWElJTEV6aHBYUy03NnltM2N6ODVnUUw4RlB2NEE3WlBfQVVFaHZPTjJyWHNXRUFNMGZvVk5mUzBqdlFzc3RVbGx5OUtCSVVZeWF1dENkRlZ4cWN6RXJad1hFMWQxX2N5ZjVJOWFwOGxNb1prQlVWdk5jNHlkRHhrVzA1Rk0tYnQ2bi1XMTVNcHpSdmtDSXpPVDM5UDFvTnNXLWhwek1KTWZ3OVVKOWNyRzVWRHBrc3c0VVF5dUFsOXRIdWlIVjRFbzBfaW1UYnV1UTlvQ1Q0alRqamVzMG1vMDVPZXExSGY0Sko5YzFwMWQwV1dkUUk2UGZiag?oc=5",
-   "published": "2026-12-01T23:41:58+00:00",
-   "news_date": "2026-12-01",
-   "type_guess": "Phase 2 readout",
-   "result_guess": "positive",
-   "catalyst_id": null,
-   "found_by": "search: Phase 3 topline results",
-   "move_date": "2026-12-02",
-   "move_pct": 4.93,
-   "close": 143.08
-  },
-  {
-   "ticker": "ABBV",
-   "title": "AbbVie Reports Positive Results for Bretisilocin, UBRELVY",
-   "publisher": "Wisevoter",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNcFFLdzdIcXV0TDV3NUNPWjJTV2ljZVZZNnRKaEJSY3g4SmQyYVhUaDh6aWtqYmFhMkVTN0FiWF9wVjhNWnRjeHFNQnpQY19xbGpKdUlRaUdWZnJ5dDlNM21IZVprTUlySDc4V1RfemEwYS15V3ZEblU2bWdOWFo4ZmtlU2M5X0s2djBj?oc=5",
-   "published": "2026-12-01T21:40:24+00:00",
-   "news_date": "2026-12-01",
-   "type_guess": "Trial readout",
-   "result_guess": "positive",
-   "catalyst_id": null,
-   "found_by": "search: Phase 3 topline results",
-   "move_date": "2026-12-02",
-   "move_pct": 0.48,
-   "close": 285.58
   }
  ]
 }
