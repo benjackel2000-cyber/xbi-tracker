@@ -1,7 +1,13 @@
 {
- "generated_at": "2026-12-04T10:45:29+00:00",
- "covers_since": "2026-12-02T10:45:29+00:00",
+ "generated_at": "2026-12-05T02:59:52+00:00",
+ "covers_since": "2026-12-03T02:59:52+00:00",
  "trials_checked": [
+  "NCT05894239-2026-12-31",
+  "NCT03804944-2026-12-31",
+  "NCT07654296-2026-12-31",
+  "NCT05672576-2026-12-31",
+  "NCT07505004-2027-01-01",
+  "NCT06059118-2027-01-04",
   "NCT05239728-2026-10-28",
   "NCT05115110-2026-10-28",
   "NCT06588855-2026-10-29",
@@ -25,16 +31,160 @@
   "NCT07216079-2026-11-30",
   "NCT06170970-2026-12-01",
   "NCT06413433-2026-12-01",
-  "NCT06568367-2026-12-01",
-  "NCT03604198-2026-12-01",
-  "NCT05263050-2026-12-01",
-  "NCT05425004-2026-12-01",
-  "NCT06568562-2026-12-01",
-  "NCT04639986-2026-12-01",
-  "NCT05392114-2026-12-01"
+  "NCT06568367-2026-12-01"
  ],
- "count": 22,
+ "count": 26,
  "items": [
+  {
+   "ticker": "PHAR",
+   "title": "Pharming announces topline results from leniolisib trial",
+   "publisher": "TipRanks",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQeFhGNVlFNE1WVlNTYnU0X0NKZUhjOXFyM2JSVnQ4R3BoSlNyMHY0b1BPdjdZdVlQV1duTW5xbnlCLVZ6WUZWOHJoc0hNUzVUTFJ3QndHQmNEWnM4ZmMybmEtUjMzaDZ1TVgyZjN4QWV4aHlpdU9lZFNXMmhiVTJmMXR4V2RyRFlockIyWWR0X0xOT0VBNnZRaHY1X2dpMkp4VjR4VVRZQnVfUQ?oc=5",
+   "published": "2026-11-30T21:11:29+00:00",
+   "news_date": "2026-11-30",
+   "type_guess": "Trial readout",
+   "result_guess": "mixed",
+   "catalyst_id": "NCT05438407-2026-11-30",
+   "found_by": "trial check",
+   "move_date": "2026-12-01",
+   "move_pct": 3.73,
+   "close": 12.26
+  },
+  {
+   "ticker": "NVO",
+   "title": "FDA approves larger dose of Novo Nordisk\u2019s semaglutide pill",
+   "publisher": "Cardiovascular Business",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOblpaanQzekZPd1l4RDNuN2xRYTZia2tPQ1ZmVnc2SVpEUEItTjJWU3ZnT3V2YnREWUtiNlpIeGJpVDdCTDZjYTlkbkhneGZwM1FYczNEMkxMOHpaeUlTU3FsVE15YlhSLU1pd1FDTlNwdmcwalhUMXRPTjNJci16cHk3aXVWYlhUWElkT0ljNjhnUEJwU3dpRXNxVEtIbXA5ZXNKdTlKTzNQUy1LWmlweThveVh3UFRzWmVYSTA2SFIzc1hmQ0tibzVvWQ?oc=5",
+   "published": "2026-12-04T21:44:57+00:00",
+   "news_date": "2026-12-04",
+   "type_guess": "FDA approval",
+   "result_guess": "positive",
+   "catalyst_id": null,
+   "found_by": "search: FDA approves",
+   "move_date": "pending",
+   "move_pct": null,
+   "close": 41.23
+  },
+  {
+   "ticker": "RHHBY",
+   "title": "Roche\u2019s Gazyva expands autoimmune reach with FDA approval in systemic lupus",
+   "publisher": "Fierce Pharma",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPUEwtSGdpVDFvT250M3VCekIyaUo4a1F5NlMwbmFrYW1qZ3hsQ3VwSjc1MWttQWk1ZWpMNlZ2V2NVY2t0UU8zZm9JOVhVZjNXWHhMUWZKYUo4Zi1tMjY2UkRuYU9BUFVQcm1OWFVyb2xQODZRc2Q3YzREZTdKVjQxRFZYd2t6UGhmZUtXb1l2SFhwYVNjTm9scFI2aV9UME9CZDdR?oc=5",
+   "published": "2026-12-04T21:35:00+00:00",
+   "news_date": "2026-12-04",
+   "type_guess": "FDA approval",
+   "result_guess": "positive",
+   "catalyst_id": null,
+   "found_by": "search: FDA approves",
+   "move_date": "pending",
+   "move_pct": null,
+   "close": 59.75
+  },
+  {
+   "ticker": "RHHBY",
+   "title": "FDA approves Roche's Gazyva for the most common form of lupus",
+   "publisher": "MLQ.ai",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPazJPN1NqcnBZMHlUYU9hY1FJZm0yWWdHYTNuZ2lMVUtQY1pabHU5RDliWXNCT1B2eFFRRzd5M3lIWUFRYUdvRFpPN3ZxSWYzcjBTbktaLUUwQ3I1YVZscFlFMF9SYU9TWEFYQkZQbjZvWmNVU19Vay1QVkxZcEdFcWNWMXh4YkR3?oc=5",
+   "published": "2026-12-04T19:01:59+00:00",
+   "news_date": "2026-12-04",
+   "type_guess": "FDA approval",
+   "result_guess": "positive",
+   "catalyst_id": null,
+   "found_by": "search: FDA approves",
+   "move_date": "2026-12-04",
+   "move_pct": -0.57,
+   "close": 59.75
+  },
+  {
+   "ticker": "NVO",
+   "title": "FDA approves 25 mg Ozempic pill for Novo Nordisk, with US launch set for January 2027",
+   "publisher": "Quantisnow",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOWHNsdWxVUmx1QnBrTExsczZSV3dmZEdYeUh5X0JBeGYteHV4aVdOaXBYS29VLUhKSGRBekdwTXl6T3pYSklsZkFKNDFyZjA5Sk5NdGI2RGwtdmZIT0hGcVZZR3Z4TDhjNVpDYThFSWQ4bXdENTNCZjBFSENXOE55UXhUaUU0WHJ4aUd1RUFpdk5jZy1IZGtjeHN0amk1SzhDb1RUSG1B?oc=5",
+   "published": "2026-12-04T17:50:59+00:00",
+   "news_date": "2026-12-04",
+   "type_guess": "FDA approval",
+   "result_guess": "positive",
+   "catalyst_id": null,
+   "found_by": "search: FDA approves",
+   "move_date": "2026-12-04",
+   "move_pct": -0.84,
+   "close": 41.23
+  },
+  {
+   "ticker": "RHHBY",
+   "title": "FDA approves Roche\u2019s Gazyva for treating systemic lupus erythematosus \u2014 STAT News",
+   "publisher": "UA.NEWS",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPWWtzeFkyT2lHaGFCX2E5bVVpTC1BT1IyR3FRNXRTQjNnRzVBaHVYUTh1UlZWY3h1bU5GaVN6UWJERGM4c2h1NHM3V09tczJZLXY0SnBwaHhzdFNEV2pIVmNaRXNIM3RuM0JyUUM2alp4VjA2VzB0QWwzTDRpRTY5Tk0yMFpkNXVDR0tYcmZKU2NiYzdWRGVzZkxjckxDek1YcWVTcXZoZmwxV1MwdTM4VXV6Zm1rRl9ZRUh3QjZ2RW1CQQ?oc=5",
+   "published": "2026-12-04T17:30:14+00:00",
+   "news_date": "2026-12-04",
+   "type_guess": "FDA approval",
+   "result_guess": "positive",
+   "catalyst_id": null,
+   "found_by": "search: FDA approves",
+   "move_date": "2026-12-04",
+   "move_pct": -0.57,
+   "close": 59.75
+  },
+  {
+   "ticker": "RHHBY",
+   "title": "Roche wins FDA approval for Gazyva in systemic lupus erythematosus",
+   "publisher": "Mugglehead Investment Magazine",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOMkVLcjBoaWZQdHJ0cG5veUNnUl9WNkg5bWxUUjNMNnd0OW1fOTdzQXgwU0g4YzFrZTE1WThuREZPRGhhN1g1dVBVWWVyWWt1bVdDRG5nSG1uMXhCZkwwalRRbEFMckxmS3RGM1NEVktjU0trRkhuSGs4d2ktNlE1Z29BZnc?oc=5",
+   "published": "2026-12-04T17:22:06+00:00",
+   "news_date": "2026-12-04",
+   "type_guess": "FDA approval",
+   "result_guess": "positive",
+   "catalyst_id": null,
+   "found_by": "search: Phase 3 trial met primary endpoint",
+   "move_date": "2026-12-04",
+   "move_pct": -0.57,
+   "close": 59.75
+  },
+  {
+   "ticker": "RHHBY",
+   "title": "Roche wins FDA approval for Gazyva to treat the most common form of lupus",
+   "publisher": "STAT",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPWkFDZWszOUZLQnFERmIxU0w1eURjUE5xb1RFaEtLbUVLM0dhYkdCQ2NwbUFmRnNJRnluLXpzeTlFLWo4TlhJdS1SV0tPeFh4azMxVDYxWTY5bTdkUGxfZXltRmF0OGdRWnE5V2U2Q2JTdC1LTnBRSXFYb1BCWFRKSi1kWGRTSWRmTEx4YlBsNA?oc=5",
+   "published": "2026-12-04T17:15:09+00:00",
+   "news_date": "2026-12-04",
+   "type_guess": "FDA approval",
+   "result_guess": "positive",
+   "catalyst_id": null,
+   "found_by": "search: FDA approves",
+   "move_date": "2026-12-04",
+   "move_pct": -0.57,
+   "close": 59.75
+  },
+  {
+   "ticker": "RHHBY",
+   "title": "FDA approves Roche\u2019s Gazyva/Gazyvaro for systemic lupus erythematosus, the most common form of lupus",
+   "publisher": "The Manila Times",
+   "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPWFJMRS1TVl81UlhlVnNkUUFQLUY1OVVqcUdFTVRrd2NzQktpNDlVVGx4cEJvZURaTmFubURFVnZ5b2ZqM0x5REstcVl5T0RoZGNpeUNLaHktMHRTRDN0clRLNzljNHNVNW5MNTFRM2RvZUFKSWZ4MWZyMGNYR2k3TlZDMjNCNE5KWlNLR3BSR3ppUFlvM3gySzc4WnBFVU5aNEh3R1pxYi1TdUp4Wkg3M2t6dGY3d1JDWUdrY2kyU0g1aHpHWHEwR3p5alJxUXREYXFwWXJzS1cyckJTUTM4X0ctMHNuWkt3aGxXcHp0MzY4dTRfVWxTTngxbER0QTdpZ1o0ZEVn0gGGAkFVX3lxTE9YUkxFLVNWXzVSWGVWc2RRQVAtRjU5VWpxR0VNVGt3Y3NCS2k0OVVUbHhwQm9lRFpOYW5tREVWdnlvZmozTHlESy1xWXlPRGhkY2l5Q0toeS0wdFNEM3RyVEs3OWM0c1U1bkw1MVEzZG9lQUpJZngxZnIwY1hHaTdOVkMyM0I0TkpaU0tHcFJHemlQWW8zeDJLNzhacEVVTlo0SHdHWnFiLVN1SnhaSDcza3p0Zjd3UkNZR2tjaTJTSDVoekdYcTBHenlqUnFRdERhcXBZcnNLVzJyQlNRMzhfRy0wc25aS3dobFdwenQzNjh1NF9VbFNOeDFsRHRBN2lnWjRkRWc?oc=5",
+   "published": "2026-12-04T17:07:11+00:00",
+   "news_date": "2026-12-04",
+   "type_guess": "FDA approval",
+   "result_guess": "positive",
+   "catalyst_id": null,
+   "found_by": "search: FDA approves",
+   "move_date": "2026-12-04",
+   "move_pct": -0.57,
+   "close": 59.75
+  },
+  {
+   "ticker": "MRNA",
+   "title": "FDA approves Moderna's mRNA seasonal flu vaccine",
+   "publisher": "ABC News - Breaking News, Latest News and Videos",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOU1BQaW1BVDVnZmczM0Z2LVJBR0RuZEFxc25uSW10QTIzSlhBX0VGQ282YU5EMWI2M3FoTnJmTGU0WGY2RVdFXzNoanREejdsUHVDWUZXMWdJUldzUHB0R1ZWYjUydHU1YTRfYnVqdnlZU0VsTXNjS203TG8zWDI4OHgtOFBqcXgxYUIzanBDU1h3WjFmdlhiUtIBngFBVV95cUxQbVdvZXgyUFJhSlVYU2c2UzlnTzJGY25ubnBHSlVLTGNWcnBzZm1rbktweEpjTURzRGIyQURmd2p4Q3V6eUthX3FBZnFRYmc0Mjk0NUlKaUZhRld1aVIyS01fNmJ1VVN3eE1PeS0wQmQtUnZ5LUJoMF9YZGt5TmV3MGc5UFJDQmRuRE42MkJ0TnhRUmZVYjJqbW5tM3RUdw?oc=5",
+   "published": "2026-12-04T01:39:39+00:00",
+   "news_date": "2026-12-03",
+   "type_guess": "FDA approval",
+   "result_guess": "positive",
+   "catalyst_id": null,
+   "found_by": "search: FDA approves",
+   "move_date": "2026-12-04",
+   "move_pct": 3.0,
+   "close": 253.34
+  },
   {
    "ticker": "BIIB",
    "title": "Inside the Litifilimab Cutaneous Lupus Late-Stage Readout: Biogen (NASDAQ:BIIB) Stock Sees Unusual Volume",
@@ -48,7 +198,37 @@
    "found_by": "search: Phase 3 did not meet primary endpoint",
    "move_date": "2026-12-03",
    "move_pct": 18.71,
-   "close": 308.25
+   "close": 301.54
+  },
+  {
+   "ticker": "CBIO",
+   "title": "Crescent Biopharma (NASDAQ:CBIO) Dips 6% With First CR-001 Monotherapy Readout Slated for 2027",
+   "publisher": "kalkine.ca",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQdFBHanVYYWNaNld5MDh2dnJUYlZlSXgwbmVxeEdaRWF3LUQ2d2VnX1JpY3FBQlRmTFp5Q3MyVTVqVGMybTl4MFNFb25PMGNoSW5BSHdJZFA5YXg5ajJZLTBRSDRmTVdKVzdQNTkxRkM0bjBKSG1FeHJiNllza3dHRVM1VHllaG9CREdDQS1zeElDZVNtakprNTFLcTF1OVYyXy0zYmU2Qm50ZFItdk9BazdrM1BFVkVsOElHVUM4RlNjUk0?oc=5",
+   "published": "2026-12-03T19:31:00+00:00",
+   "news_date": "2026-12-03",
+   "type_guess": "Trial readout",
+   "result_guess": "mixed",
+   "catalyst_id": null,
+   "found_by": "search: Phase 2 trial results biotech",
+   "move_date": "2026-12-03",
+   "move_pct": -12.12,
+   "close": 23.88
+  },
+  {
+   "ticker": "CBIO",
+   "title": "Early 2027 CR-001 Monotherapy Readout Looms as Crescent Biopharma (NASDAQ:CBIO) Eases 6%",
+   "publisher": "Kalkine",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNWTZvalpSblc2VGxoWTVfR0JzUW9YaWtNMWU3R2dnRVZXc0tKRGI3bnNIYmUxMVQwYU1iME51dkRPUTltRWRYdzVSdWtuRFFHd09vaXd3VlRaakc3clBySVozTktmR3JOTnM1MWFBRnJJWWhLVVJROFJYSXlGVnJVbUpCOEtpbk5lUFJTcWtfdTQ4TTdkZ2k3Q2dCTm1JbG5waVNVRktRUjhhbGVGMFYxZ0NneFhkUjI5RjV6dl8wejk?oc=5",
+   "published": "2026-12-03T19:19:00+00:00",
+   "news_date": "2026-12-03",
+   "type_guess": "Trial readout",
+   "result_guess": "mixed",
+   "catalyst_id": null,
+   "found_by": "search: Phase 2 trial results biotech",
+   "move_date": "2026-12-03",
+   "move_pct": -12.12,
+   "close": 23.88
   },
   {
    "ticker": "BIIB",
@@ -63,37 +243,7 @@
    "found_by": "search: Phase 3 trial met primary endpoint",
    "move_date": "2026-12-03",
    "move_pct": 18.71,
-   "close": 308.25
-  },
-  {
-   "ticker": "NVO",
-   "title": "FDA approves Novo Nordisk\u2019s 25 mg Ozempic pill; U.S. launch is expected in January 2027.",
-   "publisher": "Pluang",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOamRkTXVkOTFjUWZnWjNYbzJXSkxGUFl2cUVNZ1cwQmpnUUNVc3NkeXAyb2ZaTzRUb1pGYjdZUUVES2FyWHRUTDF5dVY1S3JnQ1NPYUk5RVRxUEw5ZV9LTzNjd1NsSVZHeElHVTYwcHZTNFZVRWtzWEl6YkEtdGhxMjVxbF9rX1RVRGZnN24ySQ?oc=5",
-   "published": "2026-12-03T17:35:17+00:00",
-   "news_date": "2026-12-03",
-   "type_guess": "FDA approval",
-   "result_guess": "positive",
-   "catalyst_id": null,
-   "found_by": "search: FDA approves",
-   "move_date": "2026-12-03",
-   "move_pct": 0.9,
-   "close": 41.58
-  },
-  {
-   "ticker": "NVO",
-   "title": "Novo Nordisk wins FDA approval for higher 25 mg dose of Ozempic pill",
-   "publisher": "Mugglehead Investment Magazine",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBZblk1eU8xVXR1SGxwdVVSVnBOemtnSVlNVmpyZlRaa2JtRDlqZGt3UENNb0pJNGtYQXFqX25LSEo4MDROQmV5WUFTa2h6V1llaDk5cHBmUHZxRTRuMU91VmxxUUxIcFgwVmhmRzNkZkdTTUg3QzMw?oc=5",
-   "published": "2026-12-03T15:52:07+00:00",
-   "news_date": "2026-12-03",
-   "type_guess": "FDA approval",
-   "result_guess": "positive",
-   "catalyst_id": null,
-   "found_by": "search: FDA approves",
-   "move_date": "2026-12-03",
-   "move_pct": 0.9,
-   "close": 41.58
+   "close": 301.54
   },
   {
    "ticker": "JNJ",
@@ -108,7 +258,7 @@
    "found_by": "search: Phase 3 trial met primary endpoint",
    "move_date": "2026-12-03",
    "move_pct": -1.18,
-   "close": 264.38
+   "close": 268.29
   },
   {
    "ticker": "JNJ",
@@ -123,7 +273,7 @@
    "found_by": "search: site:biospace.com Phase 3 results",
    "move_date": "2026-12-03",
    "move_pct": -1.18,
-   "close": 264.38
+   "close": 268.29
   },
   {
    "ticker": "INCY",
@@ -138,7 +288,7 @@
    "found_by": "search: Phase 3 topline results",
    "move_date": "2026-12-03",
    "move_pct": 0.82,
-   "close": 117.36
+   "close": 120.37
   },
   {
    "ticker": "BIIB",
@@ -153,7 +303,22 @@
    "found_by": "search: FDA approves",
    "move_date": "2026-12-03",
    "move_pct": 18.71,
-   "close": 308.25
+   "close": 301.54
+  },
+  {
+   "ticker": "JNJ",
+   "title": "Johnson & Johnson reports \u2018positive\u2019 results from Phase 3 MoonRISe-1 study",
+   "publisher": "TipRanks",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPbS1mSF90MzVSUi03T3dnYVk2SGp2c25sMmR6T3k0bnRmeE9sdzNoYUVuMzZScEIxel82OTBVVUdwT3VVa2RuT2lwVm9rR2lIcS0tNVptR2hZMzY4X0ZwdzMyTWxuMTVRZjdvZUlLR0FxTEhQQkNxV2tKcWhrbDJzQUpmT09SRG8xLVZqVk5pblpfUEVZZ0thOVZINjYyX3dfTF94WW1YdVg2VENhXy1sY2kxdm4teVpaRGNLNA?oc=5",
+   "published": "2026-12-03T13:36:56+00:00",
+   "news_date": "2026-12-03",
+   "type_guess": "Phase 3 readout",
+   "result_guess": "positive",
+   "catalyst_id": null,
+   "found_by": "search: Phase 3 topline results",
+   "move_date": "2026-12-03",
+   "move_pct": -1.18,
+   "close": 268.29
   },
   {
    "ticker": "BIIB",
@@ -168,7 +333,7 @@
    "found_by": "search: site:biospace.com Phase 3 results",
    "move_date": "2026-12-03",
    "move_pct": 18.71,
-   "close": 308.25
+   "close": 301.54
   },
   {
    "ticker": "BIIB",
@@ -183,7 +348,7 @@
    "found_by": "search: Phase 3 topline results",
    "move_date": "2026-12-03",
    "move_pct": 18.71,
-   "close": 308.25
+   "close": 301.54
   },
   {
    "ticker": "BIIB",
@@ -198,7 +363,7 @@
    "found_by": "search: Phase 3 trial met primary endpoint",
    "move_date": "2026-12-03",
    "move_pct": 18.71,
-   "close": 308.25
+   "close": 301.54
   },
   {
    "ticker": "BIIB",
@@ -213,7 +378,22 @@
    "found_by": "search: Phase 3 topline results",
    "move_date": "2026-12-03",
    "move_pct": 18.71,
-   "close": 308.25
+   "close": 301.54
+  },
+  {
+   "ticker": "BIIB",
+   "title": "Biogen Announces Positive Phase 3 Results for Litifilimab in Cutaneous Lupus Erythematosus; SLE Studies Miss Primary Endpoints",
+   "publisher": "Quiver Quantitative",
+   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQVHowdGxZWHJneFlpLVFRV1BMRjM3bFVPdnZUQWZDcDNGY1Y4d3YtLUg4bGZPRVd0WEpxcUpVVkJLa0dPVUpHZFFJSlVSMmtzVnppQnJ2cjRKeWhBZXpFa1hlQlJHb1JabEp4c3NsR0FOdWwzelRHSEp5dW1jTDkzQURzS0VvUG5Xcl9BQjF0UXBhbk5FTV9zZVVKbm9uYzc1ekxmdjRHRjBSVmZidWZHMFExLVM0WHVQOC1TVFlkYmR4ZWVKNVlfcTN4a1Ywbkhzd3AxSXVPNG81aHlOVENIZnhSbUNQcEtOcWZSV0pRMjBLZWM?oc=5",
+   "published": "2026-12-03T12:00:00+00:00",
+   "news_date": "2026-12-03",
+   "type_guess": "Phase 3 readout",
+   "result_guess": "positive",
+   "catalyst_id": null,
+   "found_by": "search: Phase 3 did not meet primary endpoint",
+   "move_date": "2026-12-03",
+   "move_pct": 18.71,
+   "close": 301.54
   },
   {
    "ticker": "BIIB",
@@ -228,22 +408,7 @@
    "found_by": "search: Phase 3 topline results",
    "move_date": "2026-12-03",
    "move_pct": 18.71,
-   "close": 308.25
-  },
-  {
-   "ticker": "NVO",
-   "title": "Novo Nordisk Secures FDA Approval for Higher-Dose 25 mg Ozempic Tablet",
-   "publisher": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOLS1WNTR4QU80QnBSa1hRNGotbUVwbmFsc240MW9FcFl4UGdhS0Y1cUNoa1ZWTENkYUFub3F5YzNIZHdmeXMyWVBCWWI5SEtfZzNWd0lGRDZaOV9qYkpzTHVMYUF2dm9IbFJaNGpaYTBvLWw5eHlYM0Zfd3pZLXF4TzBIdDNVakU5clpoTzlCVVpFY0tHRjBvRklB?oc=5",
-   "published": "2026-12-03T11:11:58+00:00",
-   "news_date": "2026-12-03",
-   "type_guess": "FDA approval",
-   "result_guess": "positive",
-   "catalyst_id": null,
-   "found_by": "search: FDA approves",
-   "move_date": "2026-12-03",
-   "move_pct": 0.9,
-   "close": 41.58
+   "close": 301.54
   },
   {
    "ticker": "NVO",
@@ -258,112 +423,7 @@
    "found_by": "search: FDA approves",
    "move_date": "2026-12-03",
    "move_pct": 0.9,
-   "close": 41.58
-  },
-  {
-   "ticker": "NVO",
-   "title": "Novo Nordisk wins FDA approval for higher 25 mg Ozempic pill dose",
-   "publisher": "Investing.com",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQSFUtUkFGb2VBUC1rODBqTEFma1BSR0pHTTFnOWMxaG4tMHRONXBJRmIxXy16UlAxSW5mVGNGcTJuRERBU1Byd0dHOXFRYXNfLVJtY2xrUVdTWVZmVkFsdmczRVg0c0Z1aXlFOUE0dmxJMnNvZHhvMzBwaWdUeS1xb2RwVE85WkdZbXBVX01KV0pSclJfZl9XcE9mS053LW5Tc0NOUHZYM2NCOVY5SllxV005N2pYUkpncTVzalFWejlvclBTWmc?oc=5",
-   "published": "2026-12-03T06:04:05+00:00",
-   "news_date": "2026-12-03",
-   "type_guess": "FDA approval",
-   "result_guess": "positive",
-   "catalyst_id": null,
-   "found_by": "search: FDA approves",
-   "move_date": "2026-12-03",
-   "move_pct": 0.9,
-   "close": 41.58
-  },
-  {
-   "ticker": "NVO",
-   "title": "Novo Nordisk Secures FDA Approval for 25 Mg Ozempic Pill",
-   "publisher": "Securities.io",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxORG82VEhQSUNadk5BbFdnZTJPZFJvanhTcmd3ckJWZEpfUS1pZVRlenk2c0dyeVQ1UU1udG9wTExwU0NQMFNaZ2YwdUQza1RKYjFQTW5qSkFYSEloeUNJcFQ4Ym5obXFjZmFHcF9Kak1rQmJFRkJQOGM5LVVVWGhqdDZEM1lXT25CU1dR?oc=5",
-   "published": "2026-12-02T23:39:33+00:00",
-   "news_date": "2026-12-02",
-   "type_guess": "FDA approval",
-   "result_guess": "positive",
-   "catalyst_id": null,
-   "found_by": "search: FDA approves",
-   "move_date": "2026-12-03",
-   "move_pct": 0.9,
-   "close": 41.58
-  },
-  {
-   "ticker": "QURE",
-   "title": "Biotech Stocks Eye FDA Dates and Trial Readouts as uniQure (NASDAQ:QURE) and Apnimed (NASDAQ:APMD) Climb",
-   "publisher": "kalkine.ca",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQZkFiLTUtcU1UZXJHREwzT2oyT01nUHBDNmhzSV9lRXozOUoyTlJGQ2hXYWhLWHhscjVQelpTd0NzdzFQOXBPb2UzWXBreUM4YXhrbDlfd2VHcVBaVktJSnpPczNXcjZBaEVnSUhKU2xfc0FUbE5SQTJHRWhaUDV2dUNEUVpIMHhoVkVVYm1mOW5TWGtiLUt1czYwOEYyRnY3NXVXV2doVjREZkZnZV9wZTc1cDhLNVZqNVV6bUNTU3NQUG1MclFyNWpINURSMTZE?oc=5",
-   "published": "2026-12-02T19:32:00+00:00",
-   "news_date": "2026-12-02",
-   "type_guess": "Trial readout",
-   "result_guess": "mixed",
-   "catalyst_id": null,
-   "found_by": "search: FDA approval biotech",
-   "move_date": "2026-12-02",
-   "move_pct": 12.12,
-   "close": 24.28
-  },
-  {
-   "ticker": "JNJ",
-   "title": "Johnson & Johnson (JNJ) Wins FDA Approval And Trial Progress, Is The Stock Fully Valued?",
-   "publisher": "Simply Wall St",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPbzFJUG1SZ1Y4N05ONmxiVDdtMzhzbWFQWnlZQ19UelVPYmF4Z1NKOUdvQTZoaTJZTi14ekFUdmUtS3FQcjFxSDNSdWlkZlN4Nm9IX1FneVNzU2twNzBYLUI1cWQ2cEdkQ0xheU92T09wczk1TFNERUtTSC1MU0paM2lwNTNhM2xMY0ZVNUhQdzIwazhHMDJjRWhNZWdETGlBOHkyOV91RTJGWG11Vnl0SlJLSkh5RF9mZ2lEdTFpUGp5RFdwVmRpeVQwR1ZGZWd1Y0o2eTlNYlRwX0xwVlHSAeMBQVVfeXFMTjNCWEx4NWVNZGl3S2tLM242ZVpwZkh6Tl9DSUpFRGV5Y1NhdGpESHF5QlZwU1RNZXdTRDdGejRFWi1NbjhpYkNHUU5qdFZVMHhscC04UkJ2dFgzanBQV0w1TTAweWVTVEpIWWtzeVczaVJ2RVJyeEVVSVNuWDJfYWgxSm5PQzd4RjRQX29paEU4LVF1VG83S0tZRHY2QjdfV0oxQ2d0SmhFWXAxNEJma0pWZU42TlJCcG1GeVdReWlic1VBZUVhS1NDcGFJS1pHSnNhaXdGX2czMU0zMThya25VSnM?oc=5",
-   "published": "2026-12-02T18:09:23+00:00",
-   "news_date": "2026-12-02",
-   "type_guess": "FDA approval",
-   "result_guess": "positive",
-   "catalyst_id": null,
-   "found_by": "search: FDA approval biotech",
-   "move_date": "2026-12-02",
-   "move_pct": 0.65,
-   "close": 264.38
-  },
-  {
-   "ticker": "LLY",
-   "title": "Illumina\u2019s TruSight Nabs FDA Approval as CDx for Eli Lilly\u2019s Retevmo",
-   "publisher": "GenomeWeb",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOb2pXQXhpZWhNQlR6MFlmaGdoVkt5Q1JIV3FRc2hHRFNsS1lOS3VRblY3ejJXc2FxSGRrTjFqWlZxUVgxS0g1U3otRmN2Vi00M0RibThidTd6UHM2MWN6QTVZYV9uQkpkLV9ld1ZWQm5nQ1Z2UnBTRGFxYjBMblNvSzFTVlBHajVvVVI3akxIYm1sa1lVMHdKRDNxbjJHUWlmSktMa2N3R1R0M0pBYVd5Rk45SDAwMzZMU1JjX193?oc=5",
-   "published": "2026-12-02T15:23:00+00:00",
-   "news_date": "2026-12-02",
-   "type_guess": "FDA approval",
-   "result_guess": "positive",
-   "catalyst_id": null,
-   "found_by": "search: FDA approves",
-   "move_date": "2026-12-02",
-   "move_pct": 2.44,
-   "close": 1390.95
-  },
-  {
-   "ticker": "RYTM",
-   "title": "Amulet 360 LAA closure device gains US FDA approval",
-   "publisher": "Cardiac Rhythm News",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPaVNTNXcxaEU4ZXRvb0xkMENkUlFOZ05hSmcwWm1McGZwVHNlZnY0RU5lMkMyQ2hSckMzNGtMTU1ybGhVaEhLSVpVRUNRY3pwNmxsX2ZuNExON3hnWmNvZEVPTDVLTzJubm9MUV9kdi03d3pkWDhnMnE2WXJUY1Fza3gtcG5DODQ2MlE?oc=5",
-   "published": "2026-12-02T11:42:23+00:00",
-   "news_date": "2026-12-02",
-   "type_guess": "FDA approval",
-   "result_guess": "positive",
-   "catalyst_id": null,
-   "found_by": "search: FDA approves",
-   "move_date": "2026-12-02",
-   "move_pct": 0.76,
-   "close": 120.39
-  },
-  {
-   "ticker": "PCVX",
-   "title": "What Did Topline Phase 2 Infant Data Show for the VAX-31 Vaccine at Vaxcyte (NASDAQ:PCVX)?",
-   "publisher": "Kalkine",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPN3l0azNOZjhmT0t1bFpDdDVxcGlDWllCSFMyb2lXa0t3MUNVc1RSTWxNLU0wTnFGZWlYTG5BOWJTSm9GT2NhOXRZTFJRSFZqNWZjN0xuVkM1bGFFVVlsa0dMaVBjQk56dWUzSkx3MTU3MnFpSFI2RU96Z21RV1JfajZsX0x0Y1NzUVJwY1d6ekZLeEtWa3BpVU05ZV9XSTY4bFhmMmpEcl9CdkRHQzVMQ1NpN3JMbFQzTzFNajRDb3RPSW8?oc=5",
-   "published": "2026-12-02T11:05:00+00:00",
-   "news_date": "2026-12-02",
-   "type_guess": "Phase 2 readout",
-   "result_guess": "mixed",
-   "catalyst_id": null,
-   "found_by": "search: Phase 2 topline data",
-   "move_date": "2026-12-02",
-   "move_pct": 1.76,
-   "close": 52.87
+   "close": 41.23
   }
  ]
 }
