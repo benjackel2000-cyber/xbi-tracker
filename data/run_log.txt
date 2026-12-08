@@ -1,16 +1,15 @@
-Holdings download: HTTP 200, application/vnd.openxmlformats-officedocument.spreadsheetml.sheet, 29732 bytes
+Holdings download: HTTP 200, application/vnd.openxmlformats-officedocument.spreadsheetml.sheet, 29746 bytes
 First rows of holdings sheet:
-                0                                     1           2        3        4       5            6               7
-0      Fund Name:  State Street® SPDR® S&P® Biotech ETF         NaN      NaN      NaN     NaN          NaN             NaN
-1  Ticker Symbol:                                   XBI         NaN      NaN      NaN     NaN          NaN             NaN
-2       Holdings:                     As of 03-Dec-2026         NaN      NaN      NaN     NaN          NaN             NaN
-3             NaN                                   NaN         NaN      NaN      NaN     NaN          NaN             NaN
-4            Name                                Ticker  Identifier    SEDOL   Weight  Sector  Shares Held  Local Currency
-5     MODERNA INC                                  MRNA   60770K107  BGSXTS3  2.49304       -      1143513             USD
-6      BIOGEN INC                                  BIIB   09062X103  2455965  2.01037       -       735782             USD
-7      INSMED INC                                  INSM   457669307  2614487  1.82231       -      1205797             USD
+                0                                     1           2        3         4       5            6               7
+0      Fund Name:  State Street® SPDR® S&P® Biotech ETF         NaN      NaN       NaN     NaN          NaN             NaN
+1  Ticker Symbol:                                   XBI         NaN      NaN       NaN     NaN          NaN             NaN
+2       Holdings:                     As of 04-Dec-2026         NaN      NaN       NaN     NaN          NaN             NaN
+3             NaN                                   NaN         NaN      NaN       NaN     NaN          NaN             NaN
+4            Name                                Ticker  Identifier    SEDOL    Weight  Sector  Shares Held  Local Currency
+5     MODERNA INC                                  MRNA   60770K107  BGSXTS3  2.568299       -      1140594             USD
+6      BIOGEN INC                                  BIIB   09062X103  2455965  1.966944       -       733899             USD
+7      INSMED INC                                  INSM   457669307  2614487  1.822641       -      1202724             USD
 Parsed 157 holdings; weights sum to 99.9%
-  RXRX: 4 search results, none recent and naming 'Recursion Pharmaceuticals' (e.g. 'Why Is Recursion Pharmaceuticals (RXRX) Down 9.5% Since Last Earnings ')
-  SPRY: 1 search results, none recent and naming 'Ars Pharmaceuticals' (e.g. 'Form 4 ARS Pharmaceuticals Inc: Brian Dorsey (COO) For: 1 December')
-Movers with headlines: 11/13 (news searches: 13 via Google, 0 via Bing, 0 failed)
-2026-12-04: 157/157 holdings priced; sum of contributions -1.4 bps vs XBI -0.08%
+  FDMT: 0 search results, none recent and naming '4D Molecular Therapeutics In'
+Movers with headlines: 13/14 (news searches: 14 via Google, 0 via Bing, 0 failed)
+2026-12-07: 157/157 holdings priced; sum of contributions -178.6 bps vs XBI -1.76%
