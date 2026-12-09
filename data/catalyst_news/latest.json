@@ -1,69 +1,114 @@
 {
- "generated_at": "2026-12-08T07:13:55+00:00",
- "covers_since": "2026-12-06T07:13:55+00:00",
+ "generated_at": "2026-12-09T06:00:23+00:00",
+ "covers_since": "2026-12-07T06:00:23+00:00",
  "trials_checked": [
+  "NCT07010471-2026-12-01",
+  "NCT07019922-2026-12-01",
+  "NCT07070466-2026-12-01",
+  "NCT06838000-2026-12-01",
+  "NCT03683186-2026-12-01",
+  "NCT07221578-2026-12-01",
+  "NCT07446439-2026-12-01",
+  "NCT05757869-2026-12-08",
+  "NCT06126224-2026-12-09",
+  "NCT05678673-2026-12-15",
+  "NCT03595592-2026-12-15",
+  "NCT05503264-2026-12-16",
+  "NCT04413123-2026-12-20",
+  "NCT06698250-2026-12-31",
+  "NCT06239220-2026-12-31",
+  "NCT04255849-2026-12-31",
+  "NCT02320435-2026-12-31",
+  "NCT05894239-2026-12-31",
+  "NCT03804944-2026-12-31",
+  "NCT07654296-2026-12-31",
+  "NCT05672576-2026-12-31",
+  "NCT07505004-2027-01-01",
+  "NCT06059118-2027-01-04",
+  "NCT07247188-2027-01-07",
   "NCT05239728-2026-10-28",
   "NCT05115110-2026-10-28",
   "NCT06588855-2026-10-29",
   "NCT04657991-2026-10-30",
   "NCT05444257-2026-10-30",
-  "NCT06136585-2026-10-31",
-  "NCT03992430-2026-10-31",
-  "NCT06951698-2026-11-01",
-  "NCT05066217-2026-11-01",
-  "NCT06829823-2026-11-01",
-  "NCT05834777-2026-11-01",
-  "NCT06951711-2026-11-02",
-  "NCT05646862-2026-11-13",
-  "NCT05946941-2026-11-18",
-  "NCT04634877-2026-11-20",
-  "NCT06585787-2026-11-24",
-  "NCT03815643-2026-11-24",
-  "NCT07103148-2026-11-28",
-  "NCT05438407-2026-11-30",
-  "NCT03148418-2026-11-30",
-  "NCT07216079-2026-11-30",
-  "NCT06170970-2026-12-01",
-  "NCT06413433-2026-12-01",
-  "NCT06568367-2026-12-01",
-  "NCT03604198-2026-12-01",
-  "NCT05263050-2026-12-01",
-  "NCT05425004-2026-12-01",
-  "NCT06568562-2026-12-01",
-  "NCT04639986-2026-12-01",
-  "NCT05392114-2026-12-01"
+  "NCT06136585-2026-10-31"
  ],
- "count": 17,
+ "count": 18,
  "items": [
   {
-   "ticker": "AMGN",
-   "title": "Amgen (NASDAQ:AMGN) Delivers Positive Results From Late-Stage Clinical Trial",
-   "publisher": "Kalkine Media",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQcml0NHVxSDJJeHFRbVVyX2dURWdJQ29Ka0xnRGR4amp4ZUdfNmU5M2Qwenl5anhENVVIVWlzMjJDUU1FWEhRLWhNYWpkVThxc3Z0cnZVM3pGX1EzWkI3VzAyOXFGYnJfWVBtOW1BVVVjNU8xbEM5Vkw2eHh1OUNiX2QwMU5RTDRzOGpGcUFBczdRbElUdWJxSFk3SUZxRXlud0J3anFYUHBrZHdQU0kxSGFhZTROU3o1LU1v?oc=5",
-   "published": "2026-12-07T21:48:00+00:00",
-   "news_date": "2026-12-07",
-   "type_guess": "Trial readout",
+   "ticker": "SMMT",
+   "title": "Summit Therapeutics Inc. Announces Positive Topline Results for Ivonescimab from the Squamous Cohort of the Global Phase III HARMONi-3 Clinical Trial",
+   "publisher": "Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOY093VnVlRkoxYlBxcWxJRlhieU9rVk96a0VEcjVUUHdWekU4d3lZY2ZGT0pzTXNucmwwTjF2Tkt0UjJabTlWZmQ4VlV0U3BFcUo0MEVKdmZFNGJ4ZWN1eUNUNzBTdjhMT0tOWklKWW5ISjY4dmZuVjYyVExjdFFWQUdDcFNOUF9zSlViSDl5RXJGbkJCb21jM1k1eU53U2FHdnJRWkhJQnBRcXhHeWItODdZdUVMU0twaHc?oc=5",
+   "published": "2026-12-01T16:58:00+00:00",
+   "news_date": "2026-12-01",
+   "type_guess": "Phase 3 readout",
    "result_guess": "positive",
-   "catalyst_id": null,
-   "found_by": "search: pivotal trial results biotech",
-   "move_date": "pending",
-   "move_pct": null,
-   "close": 481.26
+   "catalyst_id": "NCT07070466-2026-12-01",
+   "found_by": "trial check",
+   "move_date": "2026-12-01",
+   "move_pct": 15.04,
+   "close": 25.54
   },
   {
-   "ticker": "DSGN",
-   "title": "Phase 1/2 Design and the Efficacy, Durability, and Safety Results for Sonrotoclax",
-   "publisher": "CancerNetwork",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPajNfOUdIVVJGb0t6NzFheHVhdzFHQzNGNWwwWGlzTGZhYlZtUmlkdzI1ckJPbTBJVzI1dGYyUi1OeHpWRkdIUFhQNTN6SGdjU1ZfZFczc3VDNUN0TUVrYmtpNS1NMUx4NDVQWFNRdkxuV2xPMGRfRjBlTDRlNTBoTXdJQjVab3dzUlRsNHItelpaWks0NGJWajdfbW16djZBbDRpUlJGUm9XaXB1NmxWQkJoVHA?oc=5",
-   "published": "2026-12-07T18:57:44+00:00",
-   "news_date": "2026-12-07",
+   "ticker": "BMY",
+   "title": "Bristol Myers Squibb Falls as Investors Weigh Mixed Lupus Trial Readout",
+   "publisher": "Quiver Quantitative",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZExtYndJdkNPbWo5MTRQU200bG9jU2ZiVGxDc01HdlZjeDkxNWhqVDlyM0tjSXJmSXd2TXhVNnBLUFlmWUNnMXdpcWxMMUJHdWl6QzVmWUdZR3NScDZsV1YyaTF1aTA2dC1QZkd3MzRtNXJBbFM0LTVPUDB0eXJ1Z0ZabjlZdHVjTFFtbFYyUUdkSElPSW5ZVlhfZFNQS1lWTVVJeXhDYw?oc=5",
+   "published": "2026-12-08T21:21:00+00:00",
+   "news_date": "2026-12-08",
    "type_guess": "Trial readout",
    "result_guess": "mixed",
    "catalyst_id": null,
-   "found_by": "search: Phase 2b results primary endpoint",
-   "move_date": "2026-12-07",
-   "move_pct": -10.06,
-   "close": 8.85
+   "found_by": "search: Phase 3 trial met primary endpoint",
+   "move_date": "pending",
+   "move_pct": null,
+   "close": 62.08
+  },
+  {
+   "ticker": "ABBV",
+   "title": "AbbVie Announces Five-Year SELECT-PsA 1 Study Results Demonstrating Sustained Efficacy of RINVOQ\u00ae (upadacitinib) Across Multiple Domains in Psoriatic Arthritis",
+   "publisher": "BioSpace",
+   "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxQNnRJRENJcVZ0MVFUMTZOTjR2RmdyUk91eVZhVmVwai05dC1lMFh3WnlicjRycG43Tko2Ry16NWkxRWZDcmdtSkJuUFNGUWJZd0syWUdzaDQ2aWEteEVta2pUMmcxT3FkU3FsTGZCaVVEQVp6RFhNaU9YNmlINHJxMXcxN1U0S1ZyaS02dTBIcWdYTERxNURSc1RHV0t5NGRxVHVHSDNhRUo4Qlo4UDE4ZTF1bTFDcjA0U1p4Zk9aMFVfei1KN3hNVGdxVkJ2YnJoNDI4X2E5QnZ0dWQ2bjUxeGZyN05pTFVHZ1k3WlMyRkxHZEJMSWNUY2JucVBfaUxLZlcwTTJDU0d0Z3MtbUZOMTBtT1d6Y0lqUWVZbFV1LTIwZw?oc=5",
+   "published": "2026-12-08T13:50:29+00:00",
+   "news_date": "2026-12-08",
+   "type_guess": "Trial readout",
+   "result_guess": "mixed",
+   "catalyst_id": null,
+   "found_by": "search: site:biospace.com Phase 3 results",
+   "move_date": "2026-12-08",
+   "move_pct": 0.53,
+   "close": 290.91
+  },
+  {
+   "ticker": "ARQT",
+   "title": "Arcutis Announces Positive Results from Proof-of-Concept Study of ZORYVE\u00ae (roflumilast) Foam 0.3% in Vitiligo and Decision to Advance into Registrational Program",
+   "publisher": "BioSpace",
+   "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxOWmtoMjF0OUlMX2ZGdDF3MTBnSzVtTXI4Q2FWQlVuOXNiSWprMkJheVU3b090cGdCaEZmd0RLVk9Ndm1rVnEyTDd3dlp4cEtEQzRYRkhrcldudUJ2b0pCc2pMWVFSTXYtWWl1RVZiV3FKNHZWWS1ZeVFrUTMtUzNOYk5GNGpieFF0WTBpbm5BOHJYN0hzczFVYzBxWUptU3VUMjJPN1puT3BERGtyc3FTRkNwX21Sb2FZREE4a2ZrRzRUYjJZTG9LS0hxYTJSdmhPZFJhMFZPMmp3aW5lRmU2Y1dWbWNKaUF3OFdDZFE5eW9vWTJFUTVXY2w5VG1vVFRqM2NiaWZtUHhFWkZhUXIzZGZ5bVNhbVpDOFZzM2JDbTlkcjQ?oc=5",
+   "published": "2026-12-08T13:50:29+00:00",
+   "news_date": "2026-12-08",
+   "type_guess": "Phase 3 readout",
+   "result_guess": "positive",
+   "catalyst_id": null,
+   "found_by": "search: site:biospace.com Phase 3 results",
+   "move_date": "2026-12-08",
+   "move_pct": 0.94,
+   "close": 30.22
+  },
+  {
+   "ticker": "VTRS",
+   "title": "Viatris stock: FDA approves Revatio labeling supplement",
+   "publisher": "ad-hoc-news.de",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQ2p2ZDdjdWZmR1FGTEs4Zkc0VUtuLXBTcU1Zb1diUEVRZktJeFBqT0xFRWRwT3ZnNHJRMHFMeFd0TUtHNkNzX1psRF8xRmF3eC1hOFVaQmNvT0Q5eHhlWmpqT1NzUlZyYzBibUVlc1VkMjhaMEtOaWhaaXFPaG9XM0JzaVRIYXplZnozdWJ5TjlHTzRhZjh0bWFzVmhwT05ibWRCNjBJR1l0ZUJEQlJLSFJSbFVFbG1I?oc=5",
+   "published": "2026-12-08T12:30:40+00:00",
+   "news_date": "2026-12-08",
+   "type_guess": "FDA approval",
+   "result_guess": "positive",
+   "catalyst_id": null,
+   "found_by": "search: FDA approves",
+   "move_date": "2026-12-08",
+   "move_pct": -1.41,
+   "close": 20.21
   },
   {
    "ticker": "RHHBY",
@@ -78,7 +123,22 @@
    "found_by": "search: FDA approves",
    "move_date": "2026-12-07",
    "move_pct": -0.03,
-   "close": 59.73
+   "close": 59.4
+  },
+  {
+   "ticker": "DNLI",
+   "title": "Denali Therapeutics Inc. Announces Positive Topline Results from Pivotal Phase 1/2 Study of Zafinofusp Alfa (DNL126) in Sanfilippo Syndrome Type A (MPS IIIA)",
+   "publisher": "Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQOFpBeTdHMU5WZWE1YnE1cEZadFVpYnAwTEwtanZETTVFenR5V3JvUEdCV3M1b01FRVRQSWlZcmhLVUFHNlota0h2eWc1SnVhT1oxRFlGVmVZSGVvcUx2ZWczMWQ0c0JZSi1LT29GQUhjWWJSR0ZKeXg0SmJCOVZrTklROFN0QVBUdXpkYzJ0LXZ2Nk0wT3dpVTRTVy16bmhhbEdjOVFkMlQ2ci1Bek9hSnJGa3g?oc=5",
+   "published": "2026-12-07T14:48:00+00:00",
+   "news_date": "2026-12-07",
+   "type_guess": "Phase 3 readout",
+   "result_guess": "positive",
+   "catalyst_id": null,
+   "found_by": "search: Phase 3 topline results",
+   "move_date": "2026-12-07",
+   "move_pct": -1.56,
+   "close": 22.21
   },
   {
    "ticker": "HRMY",
@@ -93,7 +153,7 @@
    "found_by": "search: site:biospace.com Phase 3 results",
    "move_date": "2026-12-07",
    "move_pct": -4.48,
-   "close": 34.74
+   "close": 34.79
   },
   {
    "ticker": "DNLI",
@@ -108,7 +168,7 @@
    "found_by": "search: site:biospace.com Phase 3 results",
    "move_date": "2026-12-07",
    "move_pct": -1.56,
-   "close": 22.72
+   "close": 22.21
   },
   {
    "ticker": "NVO",
@@ -123,22 +183,22 @@
    "found_by": "search: FDA approves",
    "move_date": "2026-12-07",
    "move_pct": -0.78,
-   "close": 40.91
+   "close": 40.74
   },
   {
-   "ticker": "DNLI",
-   "title": "Denali\u2019s MPS IIIA drug hits primary endpoint in Phase 1/2 study",
-   "publisher": "Investing.com",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPajFZUzVQLUZDNGt2TUtqS05aVGtwS3ZaV2J6M1RBTDA1RkNibVlrMTBXTzJJU0o0SkdOTHV5Sm5lTjR3cFN0TXRPZmVWbjhQWE9QRkR5My1xejRyMjFPSU1xS2U3enJKZGZPUU1neHBHYlhhLWVra0w5QklFRzhRMGxtY1p5OGdQRXZCa2hWVDBEN3pQNFI4UllUTl9MWGptSzUtUFpMUVcweWNyclh0VWNPX0xiMHE1TWc?oc=5",
-   "published": "2026-12-07T13:15:35+00:00",
+   "ticker": "CORT",
+   "title": "Corcept Therapeutics Gains EU Approval For Lifyorli Combination Therapy",
+   "publisher": "Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPY19SSHl3YjRSMjFtNWtrM0tHRmhjdGQ1OHlra012eEp0RGliTmhqNjdkU1pvWlNzWnZKZm4tdWdOV01ua0lIWmdmNkZ1OUVfdTg0aHd4VVBURlpNNUhmQmZNRnN4WF93cWJ6a1lPWjFraUd4NmZBM3dDY3k3b3dGUGhPUHNHQnVrQnNRXzE3bWEySW5QQlpQSTVrWk9YSm9F?oc=5",
+   "published": "2026-12-07T13:52:00+00:00",
    "news_date": "2026-12-07",
-   "type_guess": "Trial readout",
-   "result_guess": "mixed",
+   "type_guess": "FDA approval",
+   "result_guess": "positive",
    "catalyst_id": null,
-   "found_by": "search: Phase 2b results primary endpoint",
+   "found_by": "search: FDA approval biotech",
    "move_date": "2026-12-07",
-   "move_pct": -1.56,
-   "close": 22.72
+   "move_pct": -3.28,
+   "close": 70.07
   },
   {
    "ticker": "DNLI",
@@ -153,7 +213,7 @@
    "found_by": "search: site:globenewswire.com topline results",
    "move_date": "2026-12-07",
    "move_pct": -1.56,
-   "close": 22.72
+   "close": 22.21
   },
   {
    "ticker": "RHHBY",
@@ -168,7 +228,7 @@
    "found_by": "search: FDA approves",
    "move_date": "2026-12-07",
    "move_pct": -0.03,
-   "close": 59.73
+   "close": 59.4
   },
   {
    "ticker": "NVO",
@@ -183,7 +243,7 @@
    "found_by": "search: FDA approves",
    "move_date": "2026-12-07",
    "move_pct": -0.78,
-   "close": 40.91
+   "close": 40.74
   },
   {
    "ticker": "LLY",
@@ -198,7 +258,7 @@
    "found_by": "search: Phase 3 trial met primary endpoint",
    "move_date": "2026-12-07",
    "move_pct": 0.31,
-   "close": 1428.54
+   "close": 1424.1
   },
   {
    "ticker": "RHHBY",
@@ -213,7 +273,7 @@
    "found_by": "search: FDA approves",
    "move_date": "2026-12-07",
    "move_pct": -0.03,
-   "close": 59.73
+   "close": 59.4
   },
   {
    "ticker": "RHHBY",
@@ -228,7 +288,7 @@
    "found_by": "search: FDA approves",
    "move_date": "2026-12-07",
    "move_pct": -0.03,
-   "close": 59.73
+   "close": 59.4
   },
   {
    "ticker": "RHHBY",
@@ -243,52 +303,7 @@
    "found_by": "search: FDA approves",
    "move_date": "2026-12-07",
    "move_pct": -0.03,
-   "close": 59.73
-  },
-  {
-   "ticker": "RHHBY",
-   "title": "Roche\u2019s Gazyva/Gazyvaro advances across lupus spectrum as FDA approves new SLE treatment",
-   "publisher": "Indian Pharma Post",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPTXBtUGNfRGdKZUd3MkJCcDNWYTRfbmpMTjBFNFFzUnFlN0dMM0hCLS1IU2tJMFpCMHdLY0xHZWx4RW1fa19jcHNEaHdiTlg1M1NaWXVmRTRDNzU3ZHpKazd2dkdvbnkzZ0pabkdiMzVpdFBhZzRQS3RRVXItMzUyV1ZydG9GUXV1NzFOUnlsSi1jakFNWTVKcDB6WmtBVzhSTUNIc2ItWmdtM242bko5cDI3M2xVMzktOUpFZmFtdzNYTmNxSlJFSGln0gHYAUFVX3lxTE5XT0lxQjRKd2JmbE5tNVpUdFY4aXhaZWJSekdlVjY2R1VfRVNJVmhWY1g2b0liTkxlSGt4ZlJmSEtwVWVjM1NOV1RuejNHZEJ6MU1yZGloZU9tcVhDRDNwQndRZTMxbXF6Rk1qbW5BODFRVGhWX0cxMFNjemZtS2xZSjZqVW0yZS1ObUhMa0xWVThBT1dGbEN2d0JjMF9KSC0xaHc3LU1ucl8yTUVMcFZtSFhWdkRqSElVYTN0ejMyMEpjTWZpeDY0bjVaX001elVVakhYcVlMRg?oc=5",
-   "published": "2026-12-07T05:24:24+00:00",
-   "news_date": "2026-12-07",
-   "type_guess": "FDA approval",
-   "result_guess": "positive",
-   "catalyst_id": null,
-   "found_by": "search: FDA approves",
-   "move_date": "2026-12-07",
-   "move_pct": -0.03,
-   "close": 59.73
-  },
-  {
-   "ticker": "RHHBY",
-   "title": "FDA approves Roche\u2019s Gazyva/Gazyvaro for systemic lupus erythematosus, the most common form of lupus",
-   "publisher": "BioSpace",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOVkZSOVZoZThXSGw1ZF9waVllX0FnV0pBcktxS3UyTThYajFQTUNWTHVhcFVtOUdvdkhxMVo0Rk5zRkt1SDlnSm9oWktHU2VabU1wZ1hSdkhzWmdUSjJkcmJQelNMcXViSFNzblZBM3VXV1p6Zm5fQkhvZy1wZGlWM0NjWFNnMmRkajJFZjVPVkpxR2RvV3JmNDJ0RWZXSGEzTWYwSXp5U0tzaHVHd3FhWGRYWkFMaDN4Tk5iSlZSRUhHeE90ZHN0OUF2V3ZIRjlCcEloZQ?oc=5",
-   "published": "2026-12-07T01:00:30+00:00",
-   "news_date": "2026-12-06",
-   "type_guess": "FDA approval",
-   "result_guess": "positive",
-   "catalyst_id": null,
-   "found_by": "search: site:biospace.com Phase 3 results",
-   "move_date": "2026-12-07",
-   "move_pct": -0.03,
-   "close": 59.73
-  },
-  {
-   "ticker": "MRNA",
-   "title": "FDA approves Moderna's mRNA seasonal flu vaccine",
-   "publisher": "ABC News - Breaking News, Latest News and Videos",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOU1BQaW1BVDVnZmczM0Z2LVJBR0RuZEFxc25uSW10QTIzSlhBX0VGQ282YU5EMWI2M3FoTnJmTGU0WGY2RVdFXzNoanREejdsUHVDWUZXMWdJUldzUHB0R1ZWYjUydHU1YTRfYnVqdnlZU0VsTXNjS203TG8zWDI4OHgtOFBqcXgxYUIzanBDU1h3WjFmdlhiUtIBngFBVV95cUxQbVdvZXgyUFJhSlVYU2c2UzlnTzJGY25ubnBHSlVLTGNWcnBzZm1rbktweEpjTURzRGIyQURmd2p4Q3V6eUthX3FBZnFRYmc0Mjk0NUlKaUZhRld1aVIyS01fNmJ1VVN3eE1PeS0wQmQtUnZ5LUJoMF9YZGt5TmV3MGc5UFJDQmRuRE42MkJ0TnhRUmZVYjJqbW5tM3RUdw?oc=5",
-   "published": "2026-12-06T19:45:12+00:00",
-   "news_date": "2026-12-06",
-   "type_guess": "FDA approval",
-   "result_guess": "positive",
-   "catalyst_id": null,
-   "found_by": "search: FDA approves",
-   "move_date": "2026-12-07",
-   "move_pct": 1.99,
-   "close": 258.39
+   "close": 59.4
   }
  ]
 }
