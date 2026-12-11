@@ -1,25 +1,642 @@
 {
- "generated_at": "2026-12-10T02:58:10+00:00",
- "covers_since": "2026-12-07T02:57:54+00:00",
+ "generated_at": "2026-12-11T05:50:59+00:00",
+ "covers_since": "2026-12-08T05:50:42+00:00",
  "sources": {
-  "BioPharma Dive": "10 items, 2 kept",
+  "BioPharma Dive": "10 items, 3 kept",
   "Fierce Biotech": "failed: HTTPError",
-  "PR Newswire (health)": "20 items, 5 kept",
+  "PR Newswire (health)": "20 items, 3 kept",
   "Google News: site:endpts.com deal OR licensing OR acquire OR raises": "0 items, 0 kept",
-  "Google News: site:globenewswire.com therapeutics license agreement OR acquisition OR financing": "24 items, 4 kept",
-  "Google News: site:businesswire.com therapeutics license agreement OR acquisition OR financing": "24 items, 7 kept",
-  "Google News: site:biospace.com deal OR acquisition OR financing": "100 items, 29 kept",
-  "Google News: biotech license agreement upfront milestone": "11 items, 6 kept",
-  "Google News: pharma to acquire biotech per share": "59 items, 8 kept",
-  "Google News: biotech collaboration agreement upfront": "8 items, 1 kept",
-  "Google News: biotech Series A financing": "64 items, 33 kept",
-  "Google News: biotech Series B financing": "47 items, 16 kept",
-  "Google News: biotech Series C financing": "24 items, 13 kept",
-  "Google News: biotech IPO prices": "32 items, 9 kept",
-  "Google News: biotech raises million financing": "69 items, 27 kept"
+  "Google News: site:globenewswire.com therapeutics license agreement OR acquisition OR financing": "23 items, 5 kept",
+  "Google News: site:businesswire.com therapeutics license agreement OR acquisition OR financing": "17 items, 5 kept",
+  "Google News: site:biospace.com deal OR acquisition OR financing": "100 items, 38 kept",
+  "Google News: biotech license agreement upfront milestone": "20 items, 14 kept",
+  "Google News: pharma to acquire biotech per share": "50 items, 8 kept",
+  "Google News: biotech collaboration agreement upfront": "5 items, 2 kept",
+  "Google News: biotech Series A financing": "60 items, 34 kept",
+  "Google News: biotech Series B financing": "43 items, 14 kept",
+  "Google News: biotech Series C financing": "23 items, 13 kept",
+  "Google News: biotech IPO prices": "27 items, 8 kept",
+  "Google News: biotech raises million financing": "70 items, 29 kept"
  },
- "count": 112,
+ "count": 127,
  "items": [
+  {
+   "title": "AI Drug Discovery Startup Tacit Labs Raises $48 Million Series A Co-Led by a16z and Sequoia",
+   "publisher": "BigGo Finance",
+   "feed": "Google News: biotech Series A financing",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5XSkE3dHJEcWNUbE9IdTJBaW5tb1Rud0dEbWFPak5BeURQelNuam9qRGZEU2hxWkhaRFEzZWxUeEpJODhCY1dDNk9CTjl6TTJCVXhKeEczbXh6S25peTlKM0Y0TzFGNUJRazg2Y3JJcVk2MElIZXc?oc=5",
+   "published": "2026-12-11T03:05:00+00:00",
+   "summary": "AI Drug Discovery Startup Tacit Labs Raises $48 Million Series A Co-Led by a16z and Sequoia &nbsp;&nbsp; BigGo Finance",
+   "kinds": [
+    "funding"
+   ]
+  },
+  {
+   "title": "Dianthus Therapeutics, Inc. Announces Pricing of Upsized $350 Million Underwritten Public Offering",
+   "publisher": "The Manila Times",
+   "feed": "Google News: biotech IPO prices",
+   "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQTGFPd211ckdEODlSY0R0Ynh2QnRIdE9fZ0haN3VmdGhGTG9FSUp4cERyZFdfSlJWV0FFSEl1UXYxelVIU3JYZnkwQXM0ckVMa0x2bjM1NE9SbDROalpBeDZyNGgxdzJUTFk4WmpLSkc0MlByTERXazJlZ1NrLURfSllWbzl0ZnIyOVJsS0x1RWM1OWZ2b0Q5VW9INHNpNG9NV0VTUFlscnMyYmt0dHBmOVZxQVFnSm1yNUN2SFJRQm43MWpJdkV5NEVlLXQwU0V4UC1hQlM2VXVXSHowRVdHVEt3elNJb1UyNGx6ZnVsZmEzOEpveEpjYXdfQUVSQdIBgwJBVV95cUxPZkdPdGVSMFh0WTZLX0xhc0lkSkt0MzdpWjFlUHNkaVB0YTU3ZTZpXzM5X0gtMVBsQV9MUGc3YWxCcExuZVVtWEZsem96V1BwMUJQZTcwRzJ4eXAzdkdFRm96TmhRZEU1QlRxSlBOUGNBUUNKOW9vNmRGRFNPcU5GSHY4SjFFeHlRS0RIVkt2d2hYUzZObnRyMUhvcnN5Uk9saUhlUE1RTU5UVXYtZTdSMEdJeWJDdl91OUQyVmxqa0JvSnIyZ19kRzVUZW9qN1BLQWFtMnFpX0kyYTI3clZvZXliU1VuaWs0SHc4VnZ6a3kzeFNISS1seVl1dXFtTDkydmxJ?oc=5",
+   "published": "2026-12-11T02:23:39+00:00",
+   "summary": "Dianthus Therapeutics, Inc. Announces Pricing of Upsized $350 Million Underwritten Public Offering &nbsp;&nbsp; The Manila Times",
+   "kinds": [
+    "funding"
+   ]
+  },
+  {
+   "title": "Ribo conclut une collaboration strat\u00e9gique avec Sobi pour des th\u00e9rapies siRNA ciblant les maladies rares en h\u00e9matologie, n\u00e9phrologie et cardio-m\u00e9tabolisme",
+   "publisher": "PR Newswire (health)",
+   "feed": "PR Newswire (health)",
+   "link": "https://www.prnewswire.com/news-releases/ribo-conclut-une-collaboration-strategique-avec-sobi-pour-des-therapies-sirna-ciblant-les-maladies-rares-en-hematologie-nephrologie-et-cardio-metabolisme-302964067.html",
+   "published": "2026-12-11T02:19:00+00:00",
+   "summary": "SUZHOU, Chine et M\u00d6LNDAL, Su\u00e8de, 11 d\u00e9cembre 2026 /PRNewswire/ -- Suzhou Ribo Life Science (06938.HK) et sa filiale Ribocure Pharmaceuticals AB (collectivement d\u00e9nomm\u00e9es \u00ab Ribo \u00bb) annoncent la signature d'un accord d'option et de licence exclusif (l'\u00ab accord \u00bb) avec Swedish Orphan...",
+   "kinds": [
+    "deal"
+   ]
+  },
+  {
+   "title": "MaaT Pharma Announces Extension of Cash Runway Following Agreements with Creditors and Continues Exploring Potential Partnerships and Financing Opportunities",
+   "publisher": "BioSpace",
+   "feed": "Google News: site:biospace.com deal OR acquisition OR financing",
+   "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxNZ2VEcExSaVhsb3d3UEVTY1lqMkhrV0ZYNXF1THBDaW55SDB3YTFVLVdDd0lOOFFsekJJal85UjBuamI3Q21yMjBaSWlOVnQxY1JXRXc4aWo3bUR4Y3V1RDU4Nkk4bGgwcVFldmFDckk4dDdOdFh5d21yMnQ0VlJob0ZOdjRBU01tRlZqRXJsZndkV29najZMZU9Db1Y3MGctci0ta1VoeWZxOHJPRWhNMUlHVzkyUGNaTHJueVpXZnVpMFppWWhpZFhqakRyYVE3RWJPRVFwcE5PWkZLWnV4YlhKRDBKS1BKZ3dMNXhkRm9ITGVtRkstTTlRU0hGYWNNRUdfVlc4SlptVGJ0U0JWMl9GV0dSZHJLdmsyMWw5ZnpER1E?oc=5",
+   "published": "2026-12-11T01:02:41+00:00",
+   "summary": "MaaT Pharma Announces Extension of Cash Runway Following Agreements with Creditors and Continues Exploring Potential Partnerships and Financing Opportunities &nbsp;&nbsp; BioSpace",
+   "kinds": [
+    "deal",
+    "funding"
+   ]
+  },
+  {
+   "title": "Vanda Pharmaceuticals Rejects Unsolicited Acquisition Proposal from Bausch Health",
+   "publisher": "BioSpace",
+   "feed": "Google News: site:biospace.com deal OR acquisition OR financing",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPbGdfSks0RmppSW9hNFY4dm5NMUxoczJJRmh6djVhdzdOT3NHSVVfcnhJOFR2bG9IMmxuaVd1amluOEplTjR3R1dndWtYMHRhVVRmQUJJSWpvcDVqWmowX0FFT1p6YUk5MTNNMXNjZVBnVlZpZEtzcS16eFVsM0t1Z2Q2LUc1dGotTWZ5dW1QdElUblA4cmVua2trUEk1VWJBSXA5TzR4ZnJPNndIclFGemFVOGJjNVdOS2R0NVlB?oc=5",
+   "published": "2026-12-11T00:10:34+00:00",
+   "summary": "Vanda Pharmaceuticals Rejects Unsolicited Acquisition Proposal from Bausch Health &nbsp;&nbsp; BioSpace",
+   "kinds": [
+    "deal"
+   ]
+  },
+  {
+   "title": "REMATIQ Raises $23 Million Series A to Accelerate Medical Innovation with AI-Powered Regulatory Automation",
+   "publisher": "BioSpace",
+   "feed": "Google News: site:biospace.com deal OR acquisition OR financing",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPMDRXTFg3eVN2T1NtTV8wMVJYZWtDNUs4X0YzWllTZnVjcVdGb2ZfTy1VTXNHMFo0ZWFpZElFUDdIeU1KSEVCU3I3QWx1cHB4R0NZQjNQOVVMWHdrazNwcERpU2RHTEkxek03Mllic2dIT2xHQ2JvdVZGRlRZT0p4bEtpamFXcUtiTm5OUFYwcDc0RVB3RlEyTVU2OFZFSDlvNk9ESzBSZXNza1JGUXNlZXlxUGJkLWpQRDZ6Nzdvdm9mTHE5aUVUekhtVlhXS3VmWUdaYzFNREpHVVFXMXc?oc=5",
+   "published": "2026-12-11T00:04:29+00:00",
+   "summary": "REMATIQ Raises $23 Million Series A to Accelerate Medical Innovation with AI-Powered Regulatory Automation &nbsp;&nbsp; BioSpace",
+   "kinds": [
+    "funding"
+   ]
+  },
+  {
+   "title": "Rani Therapeutics Announces Exclusive License Agreement with Innovent Biologics for RaniPill\u00ae Delivery of Picankibart and Concurrent Innovent Option to License the RaniPill Technology for up to Eight Programs",
+   "publisher": "BioSpace",
+   "feed": "Google News: site:biospace.com deal OR acquisition OR financing",
+   "link": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxQUDhDNUdtWDFhT2NhZzlkNFV5VXJ0M2tXWXdQWGZlZmtPUzZIWFMtM3ByU05oZVJscjZ3LTMyamNBbmFpTXg0LXAyZEEzYk9TYWVDenV2c00wVHJianVzWkw0dGRCaks3TEFPZTlvRDFaLTdteHJDZjVqaGVOVzFrZjNZekR6N3ZLS0tyNjRZTThMWVY4cndla3hMMUJ2UHhsY3NGaHhaUjBGVUZQeWpKUXQ5YkVnd2tUQWswV3I2SDE1cmFlYTFwQ1Jtd3hXX3Y2bl9BRHZGNmdVRGYtT1RYdHU4LWlBUGhweGY5T1huMXpOc1ZfWmx2OWZicWtHUXlYYkc4TUlEdnlKc3ZoOGZyeTkweEJfemJndzZCR2ZDTUl4RnJoTzJaek1ieEFuYmJaQXFiLTZESTBodlA0MFNUNHhKYVJpYXh0Qkl2eGpFdGo1eWdUdUhGREp0QWJmSE81S2NYUG53?oc=5",
+   "published": "2026-12-11T00:04:28+00:00",
+   "summary": "Rani Therapeutics Announces Exclusive License Agreement with Innovent Biologics for RaniPill\u00ae Delivery of Picankibart and Concurrent Innovent Option to License the RaniPill Technology for up to Eight Programs &nbsp;&nbsp; BioSpace",
+   "kinds": [
+    "deal"
+   ]
+  },
+  {
+   "title": "23andMe Research Institute Secures More Than $35 Million in Funding Commitments to Accelerate Discovery in Human Genetics",
+   "publisher": "BioSpace",
+   "feed": "Google News: site:biospace.com deal OR acquisition OR financing",
+   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOY0F1bm5vblJhTFhwbEN5RkMyLTk5OFhQd256RnJSSGc2VUlYaGZkZWRDUHI2VW1rYTJic3o0NmV2eFR5Z0FQc3FlT2NKbm9CLTdDMTQxUFJBVjc1Y3VZYTJKM3I1WE45dThQcmQ4ZHE0X2JVelltMVUwOGVQNk8zaDQ2Zk5vWUlfazk1a3d6WXQxSzVOTDFlR3J5Y2pzSU5SRmlhSzIxSVVzbl9lUVF2UGs1RVpQYkE4ejh3VkpaR1JfYWhfREd1cGZMeUJnSERuYjlEOWpxUTd4SGlCeUFzN1NYMUR1R3dKN1lUVnVrUU1hQQ?oc=5",
+   "published": "2026-12-11T00:04:28+00:00",
+   "summary": "23andMe Research Institute Secures More Than $35 Million in Funding Commitments to Accelerate Discovery in Human Genetics &nbsp;&nbsp; BioSpace",
+   "kinds": [
+    "funding"
+   ]
+  },
+  {
+   "title": "Innovent Enters into License Agreement with Rani Therapeutics for RaniPill\u00ae Delivery of Picankibart and Option to License the RaniPill Technology for up to Eight Programs",
+   "publisher": "PR Newswire (health)",
+   "feed": "PR Newswire (health)",
+   "link": "https://www.prnewswire.com/news-releases/innovent-enters-into-license-agreement-with-rani-therapeutics-for-ranipill-delivery-of-picankibart-and-option-to-license-the-ranipill-technology-for-up-to-eight-programs-302963527.html",
+   "published": "2026-12-11T00:00:00+00:00",
+   "summary": "Innovent to grant Rani a license for an oral RaniPill\u00ae product containing picankibart (IBI112), approved in China for moderate-to-severe plaque psoriasis, for global ex-China rights Innovent will receive an upfront payment, and will receive milestone and royalties, or receive a revenue...",
+   "kinds": [
+    "deal"
+   ]
+  },
+  {
+   "title": "Innovent Enters into License Agreement with Rani Therapeutics for...",
+   "publisher": "Quantisnow",
+   "feed": "Google News: biotech license agreement upfront milestone",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQk85QlRnMWJxRnU1U3YwaUJRV2JzQzdvZUVwODJ5Ykl4ZHdkcTQteG1iVTlxMDFNTV9qZjI2UmlWZDU3bTBHRHdEbnhkUXhScGREM0tTTll4UEFzemZfSVdfMjhTd2NSV0ZJUWRoN0hyaFNVa0lTSlV2anhkeG1QZUJhX1MtWkVWWTJkb2NaeV9tVTBiTEZTZFdVZ0FtLUJzUk9vN2JmaFcwYmVOMlAyVGhVRQ?oc=5",
+   "published": "2026-12-11T00:00:00+00:00",
+   "summary": "Innovent Enters into License Agreement with Rani Therapeutics for... &nbsp;&nbsp; Quantisnow",
+   "kinds": [
+    "deal"
+   ]
+  },
+  {
+   "title": "VALITIC\u2122 Surpasses 5 Million Units Sold, Reaching More Than 2 Million Consumers",
+   "publisher": "PR Newswire (health)",
+   "feed": "PR Newswire (health)",
+   "link": "https://www.prnewswire.com/news-releases/valitic-surpasses-5-million-units-sold-reaching-more-than-2-million-consumers-302963945.html",
+   "published": "2026-12-10T21:53:00+00:00",
+   "summary": "HERZLIA, Israel and CALGARY, AB, Dec. 10, 2026 /PRNewswire/ -- Innocan Pharma Corporation (CSE: INNO) (OTCQB: INNPF) (\"Innocan\" or the \"Company\"), is pleased to announce that its consumer wellness subsidiary, B.I. Sky Global Ltd. (\"B.I. Sky\"), has achieved a major milestone with its...",
+   "kinds": [
+    "deal"
+   ]
+  },
+  {
+   "title": "Rainier-Epicrispr Biotech Merger Deal Signed Dec 10 2026",
+   "publisher": "kalkine.com",
+   "feed": "Google News: biotech Series C financing",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQNUhUSFkyU3EzU2NxVUgtZHlnd21zMzljQ0hvNWRLRDA3Mlh1OHV6RklvU2dmRmhCRUpOZWxuVHByLXh5M3A3UGZpUHU5eWIwMUk1MHpvcVRJSlhveGUwbWdOZnRFcWhPNWhyeFZpbFBjc2dxUE9zSHFpb1hxRlhvUHV0VHRLelNrNC16MkdCRkJiZHhBMXk5aGdCZw?oc=5",
+   "published": "2026-12-10T21:43:08+00:00",
+   "summary": "Rainier-Epicrispr Biotech Merger Deal Signed Dec 10 2026 &nbsp;&nbsp; kalkine.com",
+   "kinds": [
+    "deal"
+   ]
+  },
+  {
+   "title": "Epana launches with $118 million funding to develop precision medicines for autoimmune diseases",
+   "publisher": "Indian Pharma Post",
+   "feed": "Google News: biotech raises million financing",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOUGdTX2pVYWU3VXpDQk5XZ3g2RDRfcUZGV2JDMDk4aFFxTnhORVc5SERoYjgwSjR1SHp4TVkwUVUtamxoX3Z4cFB6NzN4dm5BU21ndXlMOFVsZXFCdmRaVlJzN2diN0VuMVhuUkZhelBlRTVaaGRqOUhtYnlTaGw5bUdyRzJ6d3VrS3BFM3lVSnlUemRRYTUxdmZKeF90Mzk4QlNjS1JfNUR0b2h6UzhaejVKRkk0QjdMekZYQjE3WVFVMjZCMGd6emd5ZXFtMjZTX2wtWHMtVE3SAd8BQVVfeXFMTl9PeHpPd1JKcXZjalBLMTl6Q3VnQWxhcW5rWVdKejF6QmladzVtUnQ4aU5yclpTX2VNbWxXZWozMlVIRVRCT3h1LWw5WFRaVDFUcWR0TG0zTTM5TUxrSTdPTDlNVl9wQ3A3MGFFZmsySlpOeGduSF8wTjJtaXU3dTVrY0xHTVQzZlJybXd0SFFUZ3o0eHYxZnlTdkdGdml3Vkw2YTR4VHZNZzZNTjVEYnZibEJWQTB6VFEwbnYxTktZQVdWQkIwaTJMaWNKZXRaR3FveWRqX1poeTYyU1FEZw?oc=5",
+   "published": "2026-12-10T18:49:43+00:00",
+   "summary": "Epana launches with $118 million funding to develop precision medicines for autoimmune diseases &nbsp;&nbsp; Indian Pharma Post",
+   "kinds": [
+    "funding"
+   ]
+  },
+  {
+   "title": "'In a formidable position': Lilly's acquisition strategy is winning over investors",
+   "publisher": "Endpoints News",
+   "feed": "Google News: pharma to acquire biotech per share",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOdTdyZi1oSXJiTWF5aUFFcWdobi1ycnNiVnFac25ONlNzMzJmUHR4Y0FTZmlfRTluZTV6eGZ2WE5ITlpybEgxcVdtOWZLZXNuOWtFMUE2QVh4d1RySDI3bkxxMUJOVU5VV3hOSUNEUE00UXZLek1DRFp0d2V6dU5LTEZZT050QQ?oc=5",
+   "published": "2026-12-10T18:46:00+00:00",
+   "summary": "'In a formidable position': Lilly's acquisition strategy is winning over investors &nbsp;&nbsp; Endpoints News",
+   "kinds": [
+    "deal"
+   ]
+  },
+  {
+   "title": "Where Does Iambic Therapeutics (NASDAQ:IAM) Stand After a 4.66% Thursday Gain Above Its USD 16.00 IPO Price?",
+   "publisher": "kalkine.ca",
+   "feed": "Google News: biotech IPO prices",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPRWh2WEhIM0xBejh3LUZWVGdqSVVWb1BJQWlIX3VGNlZzem9uVDY4UkRfVU42TE5paDFIQW9jOUdIVHR6UGxVNUxoX1Q2VUgzdkFUX1VCX0YwWUxCQWYybzBBZGM1UFlqcTNUSzRTU1ZUTWVjdHZBSFJ5anA2alNrSUM1Ukl5SjU4VTNVN3U0WWc3M0lPSnRMbWM5cXBkS2JmMkY4MXRBQ2YydFZKN2FibzVFVHhSNUpLRDl6SVVyTDEzVUdfVGhpaXM5d2hCeGZSQ0E?oc=5",
+   "published": "2026-12-10T18:15:00+00:00",
+   "summary": "Where Does Iambic Therapeutics (NASDAQ:IAM) Stand After a 4.66% Thursday Gain Above Its USD 16.00 IPO Price? &nbsp;&nbsp; kalkine.ca",
+   "kinds": [
+    "funding"
+   ]
+  },
+  {
+   "title": "Neumora lays off workers for second time this year as $30M financing funds pivot to new drug",
+   "publisher": "The Business Journals",
+   "feed": "Google News: biotech Series A financing",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPVjBtWDFCbkJPd29UNklQdmpMbTFka2ljeUlhX1UyQVRlY2hJMklfZllzRjlHM3VldUFKbXdTN3BoQlhYVFpDUF9Ic3pWRVVNSXkwQkhvbWtHZVZNam8zZ1VFa3prX1Z3TE90MGNxUlFXb1RVYktqSWt4Wlc2c1Z2N25lYjA0Sklab0E?oc=5",
+   "published": "2026-12-10T17:42:00+00:00",
+   "summary": "Neumora lays off workers for second time this year as $30M financing funds pivot to new drug &nbsp;&nbsp; The Business Journals",
+   "kinds": [
+    "funding"
+   ]
+  },
+  {
+   "title": "MBX Biosciences (MBX) Rips 64% to $80.38 on Once-Monthly Obesity Data; $400M Raise Tests the Bid, $92 in Play",
+   "publisher": "TradingNEWS",
+   "feed": "Google News: biotech raises million financing",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPMXhVR0M1TjRQbl9tdVJTOGJoMWowT1RHUGF4eUlvTzU2Wmp0T0lneHBhd0ZYR3JEcXdwckR6ZEl4VFhCM2ZQZWZUeUdPYkx6NlNHVU1HaFNyT3YwQl9kVlRwUFB0NFRzWU5LQVBPam52RzZQLWFvWHRRNl96RzVJYzVaYVJ3R0dSOXBmMlR2c2h3N2lzTTVIcUoyR05XOXVYcWh1bmtvU0RVMmMzM0gwaTBkV1N4enBWRlRxZEFwaDFLUTdqUjBNOGFlQUpMZ3pJSkRud2R0RDhVdw?oc=5",
+   "published": "2026-12-10T17:40:54+00:00",
+   "summary": "MBX Biosciences (MBX) Rips 64% to $80.38 on Once-Monthly Obesity Data; $400M Raise Tests the Bid, $92 in Play &nbsp;&nbsp; TradingNEWS",
+   "kinds": [
+    "funding"
+   ]
+  },
+  {
+   "title": "PDS Biotech Phase 3 Filing Triggers $11M PIPE",
+   "publisher": "Briefs Finance",
+   "feed": "Google News: biotech raises million financing",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOVkk0ako3RVRrS2JWMV9UZnV4MF93Q2tnc185WU5iWWZvSF9FQUZrOXptM3lNRUdJNDFnMjZYMWxtdXJWX0ZMQkVFSHBKa3JDQWJxMGdIcjlkVkp4STd4NHV3VXB3akZBVkNzVF9mQ1ZSQVAxMDhHZ1hjeXF6and5ZU52NnBrVzBhNXRxOXBpclFPQQ?oc=5",
+   "published": "2026-12-10T17:37:00+00:00",
+   "summary": "PDS Biotech Phase 3 Filing Triggers $11M PIPE &nbsp;&nbsp; Briefs Finance",
+   "kinds": [
+    "funding"
+   ]
+  },
+  {
+   "title": "Progentos Therapeutics acquired by Roche",
+   "publisher": "The Pharma Letter",
+   "feed": "Google News: biotech license agreement upfront milestone",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQLWs2VUtiMHJLQ3QtYWw0aktQZ2JXNnpYbzRfSEVmc2JaNHFYc2dxcUxuTWN6TWVSV0VhazB3bVZtc1R1ajhiT1BwbkY3cms3MEZkNms0Wjdkem9tRmxVUkowS1MyQnRhbDdHUEZPOF9qMEJ5SzhkQ016bU5CeTRiN1lhbmctMXVrdnR1RkhR?oc=5",
+   "published": "2026-12-10T16:24:37+00:00",
+   "summary": "Progentos Therapeutics acquired by Roche &nbsp;&nbsp; The Pharma Letter",
+   "kinds": [
+    "deal"
+   ]
+  },
+  {
+   "title": "UPDATE: Vanda turns nose as Bausch Health launches $455M takeover bid",
+   "publisher": "Fierce Pharma",
+   "feed": "Google News: pharma to acquire biotech per share",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQYWFFZkZDeUhaa2ZKeHBtUUNSeEJaVDAyVDFwNjlMc0ctWHowLTFaYXVXS0VWOXkxTUZkQlR3ekZFeUl5Ml9wWDl0RElxRVFTZWYteHhfdEF2bEQzOGFEQUhzN0E5X1k1MnUybGpxZC0tU2JDMkYxUG9SNDVuSVVVcmFCTVBVc3FiMXBLaHRXbHBvYWFZZzM2UjAzTFljTkdjQ3NRWjdLZndDYVYzSVR5SA?oc=5",
+   "published": "2026-12-10T16:16:41+00:00",
+   "summary": "UPDATE: Vanda turns nose as Bausch Health launches $455M takeover bid &nbsp;&nbsp; Fierce Pharma",
+   "kinds": [
+    "deal"
+   ]
+  },
+  {
+   "title": "Sobi enters strategic partnership with Ribo with $100 million upfront",
+   "publisher": "The Pharma Letter",
+   "feed": "Google News: biotech collaboration agreement upfront",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWUhNRmI1dWNzeEdaRERrT29ZRUFXYzkzZU5uMmxSQ084d2ozVmI1eDZtalVacU9EcHg2NHVsdDlSU0JnN1NEbTkzRGJWUEEydFIyTC1qMjl1SmFYcUljYU8zeVo5cWUtNDlxU0hoTHZCVnR5anV2YV9GZjNzQk03cV9YQ0RCSURpa1A1N0EzTXBUeFUtRmdNU3VNWkFQblE0UkhDT3ByaDEwbmpzUnJNTkZB?oc=5",
+   "published": "2026-12-10T16:08:00+00:00",
+   "summary": "Sobi enters strategic partnership with Ribo with $100 million upfront &nbsp;&nbsp; The Pharma Letter",
+   "kinds": [
+    "deal"
+   ]
+  },
+  {
+   "title": "Sobi pays $100M for access to Ribo\u2019s siRNA assets in deal that could reach $4.4B",
+   "publisher": "BioSpace",
+   "feed": "Google News: site:biospace.com deal OR acquisition OR financing",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQS09VVXl5WWpCWmR0d0hTY0lVLWtaMlFmQ3pjYThOamsxU09rdmhvbGE3dk9VcjRqR1g0NWF6VGQ5cWpaMXpEN1JPOW5ZOGlVN29qc2loWGFmSGNRWjFoRnduUk0tV3lheW53WVFJWjNBYTBmUU9ZOThONUNfcmlhQVdwMjNXN2tyaFBmYkdFRjBBa25xYWtrclh1VHRlanRibE9TTnhxMF9qVnI1?oc=5",
+   "published": "2026-12-10T15:51:32+00:00",
+   "summary": "Sobi pays $100M for access to Ribo\u2019s siRNA assets in deal that could reach $4.4B &nbsp;&nbsp; BioSpace",
+   "kinds": [
+    "deal"
+   ]
+  },
+  {
+   "title": "Greater Philadelphia Life Sciences News: $32M Series B",
+   "publisher": "BioBuzz",
+   "feed": "Google News: biotech Series A financing",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZWlIdHd3bW1JcmpLY1dsUGk3ZG1vMm1HVnFKN0szM2xnZ2MwWWdOa21OSU5CZ2xiV3Y5aUxrVGNEdG1pbWE3Mi1RbkpIR00tcHZMTXBmQnlDZmRSSWg2M2pzTm9Yc19xeTIyMEYxQkNaeUhfSUFHa014QzJldEZpeUlMbmwtcnljS1E5X0JVdnZrakFPUF90ZjhSZ1paOGtqTF9VU1FiY1lTQUFhZGc?oc=5",
+   "published": "2026-12-10T15:23:30+00:00",
+   "summary": "Greater Philadelphia Life Sciences News: $32M Series B &nbsp;&nbsp; BioBuzz",
+   "kinds": [
+    "funding"
+   ]
+  },
+  {
+   "title": "Lyell Immunopharma Secures up to $175 Million in Non-Dilutive Financing from Oxford Finance to Support Potential Commercial Launch of Ronde-cel",
+   "publisher": "BioSpace",
+   "feed": "Google News: site:biospace.com deal OR acquisition OR financing",
+   "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPQXFnT3pGazBrNE9SOHBPeHZzWVUyM0pOS1RKVkNyNGpnMVNNbENXRE1TX0djY1h6VG1obWd4bE90Ui0yTVp6TTVDZTRwYmVqNDc2X1MxM1J5ejJjcF9EN2g1ZDZ0ZHNGNVpnWWxpdkk2SF9LaUN3UHltN0h4Y3JXeVV4OU1wUlFVeGpaTmtyUjhSN1ZMeGVTVy0zR3piM19ZNVp2S2JkTkVGeE9HYnItcnU5bnNwYWpvdzFTQmo1WDhxdXlhdlNUTFFmNjlkVzB1dUhYS1JJWUNOQkpGM2NMVFJaVGJ0QkxXLUdjUGxEWHljYVdVcEhqUmo1QXZJVTdxN3VwZUtDaXIzZnBYbUtR?oc=5",
+   "published": "2026-12-10T15:19:35+00:00",
+   "summary": "Lyell Immunopharma Secures up to $175 Million in Non-Dilutive Financing from Oxford Finance to Support Potential Commercial Launch of Ronde-cel &nbsp;&nbsp; BioSpace",
+   "kinds": [
+    "funding"
+   ]
+  },
+  {
+   "title": "Rani Therapeutics Licenses Oral Picankibart Technology to Innovent Biologics in Up-to-$1.44 Billion Deal",
+   "publisher": "Wisevoter",
+   "feed": "Google News: biotech license agreement upfront milestone",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQUUFLZlFGZW42MFFYTV9KanJvLU0xRzZ6Y19OZ2VEalB2VXdTYXdjQU11VDNaamhSa29CckVWWlQ3Q2h3MVNJaHZXdWdRa3hlLUJPa2ZCcEVMb2NuM1NKUHllZ0w4MXNfbHV6YTc2UllfLWxYR0NhOVA0ZkRadGlDQzktR2lLaW9FOWRfMkh0TVBwNkhB?oc=5",
+   "published": "2026-12-10T15:12:00+00:00",
+   "summary": "Rani Therapeutics Licenses Oral Picankibart Technology to Innovent Biologics in Up-to-$1.44 Billion Deal &nbsp;&nbsp; Wisevoter",
+   "kinds": [
+    "deal"
+   ]
+  },
+  {
+   "title": "Bausch Health Announces Proposal to Acquire Vanda Pharmaceuticals for $7.00 Per Share in an All-Cash Transaction",
+   "publisher": "BioSpace",
+   "feed": "Google News: site:biospace.com deal OR acquisition OR financing",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOMWt0SU50eVh0dkNEXzl6SXhjUDFJSWw3eU93eXJTM1ZBOWtZekxsbFZERzFUYUNpV2U5c0ZNWkw2WjNzZG1yZnJZQ0FwOFBYTV9oTnNIMGxmbTZoQng3eUhIa3ZxLWh1a2JPRjdUeG1MUExiSDhBcENCbWhOVVJtcG03QlJCSUd2SnlJZ3FEa0hKUXpvaTdwYTFEVkxLb0VZV1ZXZUFJN3NxcTBsa3Rha1lFRFBjMjdqMjlIb2wzb2J3U2RQRU82d1BaWjZhZjFfaGhoNEFHM3N1NEZ0Yl9mR2Q4UGJpdw?oc=5",
+   "published": "2026-12-10T14:58:16+00:00",
+   "summary": "Bausch Health Announces Proposal to Acquire Vanda Pharmaceuticals for $7.00 Per Share in an All-Cash Transaction &nbsp;&nbsp; BioSpace",
+   "kinds": [
+    "deal"
+   ]
+  },
+  {
+   "title": "Roundup: Bristol Myers Squibb Acquires Halia Therapeutics, Bausch Health Submits Bid to Acquire Vanda Pharmaceuticals",
+   "publisher": "PharmExec.com",
+   "feed": "Google News: pharma to acquire biotech per share",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNM2xSVWhXOURsX1JYeUE5Smk4OEVxMHdPbkZNdE9KQ1V1a2kzME00UDlqMy1jY2NnQ0ZHTTJQX1luOTNjMTJQY3UzM0NoODdhZXE2UFp5YmcteVlJMnpyNGJtdFduSXFLOUlMZHRhZUxzc2xYR3FTbXFpOUNKNEhsMVUyanp0TDNwLTZoZGY2MVNjVFRrYldyQUc4Q2lmazlSWXE2ZDQ3TkRMY0dEMjd2bUE0NDRDWFlfYlIwMWxqT0FvdW1kVGd3?oc=5",
+   "published": "2026-12-10T14:43:05+00:00",
+   "summary": "Roundup: Bristol Myers Squibb Acquires Halia Therapeutics, Bausch Health Submits Bid to Acquire Vanda Pharmaceuticals &nbsp;&nbsp; PharmExec.com",
+   "kinds": [
+    "deal"
+   ]
+  },
+  {
+   "title": "Labcorp and First Genomic Insights Collaborate to Bring Next-Generation Prenatal Genetic Screening to Expectant Parents",
+   "publisher": "BioSpace",
+   "feed": "Google News: site:biospace.com deal OR acquisition OR financing",
+   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPbUY4bHFIMUVjYzNYS0RkRXF6ZFp6a3gxM0Q4YnhtQU1rX21mTkNqSWl2X2xEaDFfbmQ2T0JzWjdIRjlVdzB4NFJUNUVsSEJkNkdWMVBiNzJSOE9FYmNmbXllR2NsZmczTE5aeVo1VFpqTGJrMVVFT3JBdTBkd0Q0dDhlQlg1QjIyc0xQSHNFUDJTLUE1MEJMMVdFc0NxWjUxMXliNUU1WEMyV2VnTE5KXzVJajFSZHdvZG5uZmc4Mm14Sk9NUHhyb3JsNGtBR0syeGhod2xzel9Wa3dZNGlwMkRxWGJZZ1JuVUltUkpZcmY?oc=5",
+   "published": "2026-12-10T14:42:18+00:00",
+   "summary": "Labcorp and First Genomic Insights Collaborate to Bring Next-Generation Prenatal Genetic Screening to Expectant Parents &nbsp;&nbsp; BioSpace",
+   "kinds": [
+    "deal"
+   ]
+  },
+  {
+   "title": "Neumora cuts 66% of staff and raises $30M to fund obesity drug",
+   "publisher": "MLQ.ai",
+   "feed": "Google News: biotech raises million financing",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQMmJyMHR0OWZqRFZsSEI0UHFaOEhIQVZ5SjI3YU1DUXZzOUZNNEtpUFc0UEcwa2JUM1pjRHRtWmpobE5URzFNZVJLVVFrMFZLQ0hGc1BSd1lPbXAtTHNmUVJXVGlpcmVsaHJwdFFvUDVTTlRpb1BBNTdPZm5sQlBObEdZLVBHZVNtV01HNzlldkxPYWJTaV9xRUFrOE5Vai1ZVXBRTHBrcGl2OEhQY1NUZDJ2ZXUwMzQ0NlFBWHdJaU50UjQ?oc=5",
+   "published": "2026-12-10T14:27:26+00:00",
+   "summary": "Neumora cuts 66% of staff and raises $30M to fund obesity drug &nbsp;&nbsp; MLQ.ai",
+   "kinds": [
+    "funding"
+   ]
+  },
+  {
+   "title": "Neumora Therapeutics Announces $30 Million Private Placement Financing and Prioritization of NMRA-215",
+   "publisher": "BioSpace",
+   "feed": "Google News: site:biospace.com deal OR acquisition OR financing",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNaVFWclJ4NE1xNU1WUWdUZ3pZdUlncUdueTZCMkpCdUs5clJWTlpLYU5uN00zNFhwXzc4RUhGQmdFN1lIWGxGSjZtUExHSmtFRm9rbFluaWJqRjVSWDZwNS1UajhpaFl0THQ0X3VlZVEwck1fWElGNmtYNWJTcVQtdHlyWFUwN0lzVmtCRXhGRXIxWjdweDd3YW1DVWcyMXRvZ2tfU0ZNTklwa0d5ZXpDZ1VKWUJYQXlDa1FMNkJMR19lT1hkREZ2VlV0OE1XNHBNQjlOYWFYVQ?oc=5",
+   "published": "2026-12-10T14:27:22+00:00",
+   "summary": "Neumora Therapeutics Announces $30 Million Private Placement Financing and Prioritization of NMRA-215 &nbsp;&nbsp; BioSpace",
+   "kinds": [
+    "funding"
+   ]
+  },
+  {
+   "title": "Rani Therapeutics Announces Exclusive License Agreement",
+   "publisher": "GlobeNewswire",
+   "feed": "Google News: site:globenewswire.com therapeutics license agreement OR acquisition OR financing",
+   "link": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxOM1V6eFRVclA2QTFSSWNIdjR0MFltMHdzaTFiTGV4Zjd2Z1UtbE9wQURrS3AxQWgxU21EQXktWFViNUVzbjZGZWFPdGQ4OFVSQ2xBNllNUUlOQlpRTGp4UGdoUG9xUkZCM0VscjRNd1VJZFd1TFpiS242UnZxNEZlM0cwMGdmTlFrNTdJOU95OTVnV1QzMHlEUFU1OUpTd3BMUUpVZmJrYlFFUVpwenYyVmw5RE1qSU5laTROSnhOTExuSDRwR29VQ2l6amNfZDNIMzhkZzU0TWtQakxycUtmMUdxX1J2ZUgzQnQwUWhfWDhOLXlVdFN0VC1tQmpYUHF6Tk55MXo4ZWlpTXBwaVZWY1psXzJFUlRpeE9hai1sUjFVZmVxZm5pUTB4VEtKNGNhcGJqQzZoemhITm9kbmE5RTBtVG5nWnVELTVva3JuZ29OMXJsSXZFTlkzSm9RSDZwWmtCRUhsbmZ5elVV?oc=5",
+   "published": "2026-12-10T14:16:12+00:00",
+   "summary": "Rani Therapeutics Announces Exclusive License Agreement &nbsp;&nbsp; GlobeNewswire",
+   "kinds": [
+    "deal"
+   ]
+  },
+  {
+   "title": "BMS brings \u2018new blood\u2019 to Reblozyl franchise with $1.8B Halia acquisition",
+   "publisher": "BioSpace",
+   "feed": "Google News: site:biospace.com deal OR acquisition OR financing",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZ21ndjhaOWZJam9lYW5ab0MzVDBWVlBlMThBY0NZVHpxMHpoN3RrZ1dvbm1KaW1lTktkMTdnUmZ3cFdUeUlTQmw4bGVMN3lWcUs4QU05b3Y3azlGdGNYWmEzTi1adnNiXzd6ZUpzdTVhY0VBM3o5UUROMklVVFRlVzMxdDZwbzRlbGRYdnpEcjR1Sk1UblhCclJ0Q09kYllRc2R3NGMybw?oc=5",
+   "published": "2026-12-10T14:06:19+00:00",
+   "summary": "BMS brings \u2018new blood\u2019 to Reblozyl franchise with $1.8B Halia acquisition &nbsp;&nbsp; BioSpace",
+   "kinds": [
+    "deal"
+   ]
+  },
+  {
+   "title": "Dianthus challenges Argenx; Cytokinetics sinks on partnership deal",
+   "publisher": "BioPharma Dive",
+   "feed": "BioPharma Dive",
+   "link": "https://www.biopharmadive.com/news/dianthus-challenges-argenx-cytokinetics-sinks-on-partnership-deal/876652/",
+   "published": "2026-12-10T13:52:00+00:00",
+   "summary": "New study results suggested to some analysts that Dianthus&rsquo; autoimmune therapy could be superior to a closely watched Argenx medicine. Elsewhere, a biotech&rsquo;s shares collapsed and GSK formed a major academic alliance.",
+   "kinds": [
+    "deal"
+   ]
+  },
+  {
+   "title": "Roche expands its multiple sclerosis pipeline with $1.45B Progentos acquisition",
+   "publisher": "European Biotechnology Magazine",
+   "feed": "Google News: biotech Series A financing",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOdU03al82Rk1LRnhhTmM1ZUdUbFJPU2dVTDZRd2FlNDhxeTZOekFfRGU5SEFnbFFuNGs3VVdjY0ZaYWtUWkE4cHdDcWpKS0VTS29kRW5peGF0UUx2NVpBZm91cVRBbTBHa2Q3ODFyTFd4QUdOY0lWcmdOcUU2OGxVWjdMSFg4Rjl5SXhROFgxMDVMS3Fjc19DdFZNdWdYYWc3UktmeEhoQ3FseFpJS0R1MU4zS3REQUNfWU5QVGR4TWJqMnZN?oc=5",
+   "published": "2026-12-10T13:15:35+00:00",
+   "summary": "Roche expands its multiple sclerosis pipeline with $1.45B Progentos acquisition &nbsp;&nbsp; European Biotechnology Magazine",
+   "kinds": [
+    "deal"
+   ]
+  },
+  {
+   "title": "Bausch Health proposes to acquire Vanda Pharmaceuticals for $7.00 per share cash",
+   "publisher": "TipRanks",
+   "feed": "Google News: pharma to acquire biotech per share",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZ21QQktMeTVOYzNkZ3paV0ptUHJKZGNPdzRJYVE5STdJaE0zZU53ZUxUNEpsbTNCSTZQSlRXbGlRT09fd3RUN3pfT2psOXk3MURiZk1TTmthaDVwaVhWYWRWcHY2WVpDNWd6aHo3TzU4X0Q3b2dfM2dLa29UVEhrZzFUNVcxbmJtLS0zQngtcTg3N2psOGVjRGFWVVlGVHRuLVQyV0FLVEpjaGEtSjc2YXpLZ2lPS2E4cTBsblBzOXBjQmQyWnRFcw?oc=5",
+   "published": "2026-12-10T13:05:55+00:00",
+   "summary": "Bausch Health proposes to acquire Vanda Pharmaceuticals for $7.00 per share cash &nbsp;&nbsp; TipRanks",
+   "kinds": [
+    "deal"
+   ]
+  },
+  {
+   "title": "Celldex raises $251M to fund barzolvolimab launch after Phase 3 wins",
+   "publisher": "Dealroom",
+   "feed": "Google News: biotech IPO prices",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZ3c4MkExZUJ2MnR1eFZQbXJfOWFDamNjcHJXR2dIcU14c0JOSUl6T1ByQWJld3JORkJGcElKQWFYQ3VjU2c1WTRERjQ5Q19ISVZSYWlFRTZURnU3VmJUbEhFV0dXZnVYaHNuTVlMLU5wVDZBb2Q5QTQwTWc4aDdULUFKTjZvMzkyR0h1VFNQT1VTaXZwVnRtNDhEUEk2ak1KdTBV?oc=5",
+   "published": "2026-12-10T12:51:53+00:00",
+   "summary": "Celldex raises $251M to fund barzolvolimab launch after Phase 3 wins &nbsp;&nbsp; Dealroom",
+   "kinds": [
+    "funding"
+   ]
+  },
+  {
+   "title": "AC Immune (ACIU): AC Immune licenses NLRP3 inhibitors to Kiniksa for CHF 58.5M upfront",
+   "publisher": "Quantisnow",
+   "feed": "Google News: biotech license agreement upfront milestone",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOdF9ST0M3Z0tZMVZEUGt1aGY1MW16TnhBajVCcWNJdUFteFp3aFBCYTNWbFR0WEJCRi1qRVJTeENUMW05RVNDcFpobWR3QUZHZFpHRTZBem1FajlpaTdkLVNoc0EzSGZqM2YtM0dhZEVPWGtsRnQxRzRMVFB1eDd1bU1JQQ?oc=5",
+   "published": "2026-12-10T12:46:36+00:00",
+   "summary": "AC Immune (ACIU): AC Immune licenses NLRP3 inhibitors to Kiniksa for CHF 58.5M upfront &nbsp;&nbsp; Quantisnow",
+   "kinds": [
+    "deal"
+   ]
+  },
+  {
+   "title": "AC Immune Enters Exclusive Global Licensing Agreement with Kiniksa for NLRP3 Inhibitor Portfolio",
+   "publisher": "Quiver Quantitative",
+   "feed": "Google News: biotech license agreement upfront milestone",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNMnJVZElUU3hncTE4UXNNS3ptWVdkd0RvLXVPX3JEX3JRNFlORGZJeXVkX0lOa0w2Z3laNmZIcmFtYWw1cWliSnFMV0hWOW9CWFpvQTBibmNlUWNvSHdlMkc4cXZrZGxqZ3FZVkVnT1NrejB6RDBHMVRHVWE4NEZPaE1TWXJXeVQ0c3dnWGs5VmsySGsxcjFmZm41R3h5cHd3dWQ4NEFiOFFFbDNfTVZKa3pGVHFaUUhHVGY1bmlNOVE1Y09GZnF1Rw?oc=5",
+   "published": "2026-12-10T12:41:00+00:00",
+   "summary": "AC Immune Enters Exclusive Global Licensing Agreement with Kiniksa for NLRP3 Inhibitor Portfolio &nbsp;&nbsp; Quiver Quantitative",
+   "kinds": [
+    "deal"
+   ]
+  },
+  {
+   "title": "Medicus Pharma to Present at Alliance Global Partners (A.G.P) MedTech Showcase",
+   "publisher": "GlobeNewswire",
+   "feed": "Google News: site:globenewswire.com therapeutics license agreement OR acquisition OR financing",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQRUNQS0RseXUwZjZidGFZVG1aY3RDazR0emlfbTgxMDNLQXZkQ0pHdWc4ck9BcnFSR1BXUFV4Qk00NTNudkdjODRZblRLcVZ0RUdLcXRmZDlDQ1hBVWhadjd6UU9qdUlhaG5xRHFtQU9SdzFRLUdaVGNobnVMTlJEVmNOSXRPT05mRnhpR1RabXBVUEM5cEY4MUtaaXlnWmc0OG1JZjZBOGNfTnJsMG9PYzU0NVZQZFFJaXVON3MzU1hsZ28wZlZYeXp1bllVUG9aeHJ4TTduckFkNzdXLXRPcVF3?oc=5",
+   "published": "2026-12-10T12:30:00+00:00",
+   "summary": "Medicus Pharma to Present at Alliance Global Partners (A.G.P) MedTech Showcase &nbsp;&nbsp; GlobeNewswire",
+   "kinds": [
+    "deal"
+   ]
+  },
+  {
+   "title": "Bristol Myers Squibb to Acquire Halia Therapeutics",
+   "publisher": "BioSpace",
+   "feed": "Google News: site:biospace.com deal OR acquisition OR financing",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPQzdkYjVaVHc1REladU5pWENDWVdsdVR1VF9FMkxRVHVob0pXZzFiQjRrT2JNSmhOSThWNWNXRzI5bTRid2hFZ3QzdGR1ME91Nlh0VVZIa1JGc2hJMk5sV0s1YVg3Zm9nR2VYNjhzX054TjZueUNyaHJjelFjanhrN2ttMEpsTWxxdUh2cHc2R1NzMEl6?oc=5",
+   "published": "2026-12-10T12:24:34+00:00",
+   "summary": "Bristol Myers Squibb to Acquire Halia Therapeutics &nbsp;&nbsp; BioSpace",
+   "kinds": [
+    "deal"
+   ]
+  },
+  {
+   "title": "China's Suzhou Ribo signs $4.4 billion licensing deal with Swedish Orphan Biovitrum",
+   "publisher": "ETPharma",
+   "feed": "Google News: biotech license agreement upfront milestone",
+   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOekJSdEhYd0lFU2NUMU9jNzlMWGwyZE9mMnhnVk40WUlXaTZGZ2pDaGFjVUljNDBfNDU4aEVWRU9GQ2FLQ3VUZHI3dkpvbDgyQVdYLU1xakNJSVJyZlRvYnpUMDdURmtGQTc1MDNrdTdGeDk5WThtdXYxMVRxcHY1ZlIxaFp1QlBnamNMN1FxcjhYaHV0R2o0S21sblFSN0cyajI5RGpySm9GRk1WZlBXTzBvbTdGeHJva0xRWnh2QmhONE9rR1A4RWFwcDR3Qy13cV9WSWUwQ1hKajZUVG11TEFBcm1oZGFBWlhGaE8teGxxZ9IB8gFBVV95cUxOekJSdEhYd0lFU2NUMU9jNzlMWGwyZE9mMnhnVk40WUlXaTZGZ2pDaGFjVUljNDBfNDU4aEVWRU9GQ2FLQ3VUZHI3dkpvbDgyQVdYLU1xakNJSVJyZlRvYnpUMDdURmtGQTc1MDNrdTdGeDk5WThtdXYxMVRxcHY1ZlIxaFp1QlBnamNMN1FxcjhYaHV0R2o0S21sblFSN0cyajI5RGpySm9GRk1WZlBXTzBvbTdGeHJva0xRWnh2QmhONE9rR1A4RWFwcDR3Qy13cV9WSWUwQ1hKajZUVG11TEFBcm1oZGFBWlhGaE8teGxxZw?oc=5",
+   "published": "2026-12-10T12:05:51+00:00",
+   "summary": "China's Suzhou Ribo signs $4.4 billion licensing deal with Swedish Orphan Biovitrum &nbsp;&nbsp; ETPharma",
+   "kinds": [
+    "deal"
+   ]
+  },
+  {
+   "title": "Inventiva\u2019s Phase 3 MASH setback puts \u20ac171M in financing at risk",
+   "publisher": "European Biotechnology Magazine",
+   "feed": "Google News: biotech Series A financing",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNcnpNaWlXU0pac05RUjhpR0I2LUlzdENDWDVjVHNTUzZjNmRFQXpvZ1NFVUZyMHZzcEhTZTlDLWhyOEVSaGxKZ1NMOVA4UTNPbUlXbkN6STdaODZEUzJWZV9Qandxb2M2VmhXc0FlOUh5Sy1FSTBEdFRiQkJZMnhXeDNmV3BCVDMtWGpTdFZXVlNrTi1jdjdra1g5NTV0TTRNRDlLTnFZTG9pWUlmdGFwbw?oc=5",
+   "published": "2026-12-10T10:34:10+00:00",
+   "summary": "Inventiva\u2019s Phase 3 MASH setback puts \u20ac171M in financing at risk &nbsp;&nbsp; European Biotechnology Magazine",
+   "kinds": [
+    "funding"
+   ]
+  },
+  {
+   "title": "Enara Bio raises $117 million in series C financing to advance cancer immunotherapy",
+   "publisher": "The Pharma Letter",
+   "feed": "Google News: biotech Series A financing",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNREU5WHJpV1VjTWFuRDNrQzY5d3hBWkh0VjhIbXN6RUhNakp2WE5TTDFmOFhIWS12TkxVT2tSelpzNUx5T1h4ZURfaWU4SkhEV0JObkNvSHJ0amxkb2Q1U3p5SHJCMzg0S0dyVHQ0dTJZSHBFZXYzYzVkTmFUWE5XQWs1VGptcXdmeXBnT1NyblI5WU42X1V6N1VETU5HTkZEOVlPUldJdGVTQXE3ODNlYmFzZmdrNVZoclFWMjd4WFJoVjlMWnc?oc=5",
+   "published": "2026-12-10T10:13:57+00:00",
+   "summary": "Enara Bio raises $117 million in series C financing to advance cancer immunotherapy &nbsp;&nbsp; The Pharma Letter",
+   "kinds": [
+    "funding"
+   ]
+  },
+  {
+   "title": "\u00a34.25m funding round to support pre-clinical genetic disease trials at Alderley Park biotech",
+   "publisher": "Prolific North",
+   "feed": "Google News: biotech Series A financing",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPLUUyLTMxSEs2MklFTk0wZ1o1QjFJWVNZRHNnQ1hJMFZ5T3E1Z0stZ0lWM2RTbDNRVjNDeTJHVjBKWHFVaE9MRXZfRmdNLXhia2RQeXlqTzdFNkt5elFtdWIySGFGZHdVRGhnUFR1UjNIMlJXS3cxTGpGbURFcl9UeTMtOWM1a1h6Mmxrell4anNhMlFqUVc5Z2JFLUprVzVlN3BRRVZSMlBSUUNsOGUzMkRMcFZlV0l0OXlrYWRaa3JNZFVpUS1KTA?oc=5",
+   "published": "2026-12-10T09:52:07+00:00",
+   "summary": "\u00a34.25m funding round to support pre-clinical genetic disease trials at Alderley Park biotech &nbsp;&nbsp; Prolific North",
+   "kinds": [
+    "funding"
+   ]
+  },
+  {
+   "title": "Sobi strikes siRNA deal with Chinese Ribo worth up to $4.4B",
+   "publisher": "European Biotechnology Magazine",
+   "feed": "Google News: biotech license agreement upfront milestone",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQOFFQTGQwS3VLZmtScmdkX1g1blVGOFItbnVOaHFqV0lidVVyLV9KcF81WnJYalJuLXdhWEt0Y0VqZE9uSUtub1JIS1RXNjk0REF2Q1lEY1JtMTBaNGxCb0NVckJtR3c5eU1od2l5TUZEZ21vYXRqQVRNbzQyMWJEb2dESFRQTmRCbk1uMzJ2S1VaWVBfN3ZYX0Q2NUlyMVJsS3hyUkxjbzUzQQ?oc=5",
+   "published": "2026-12-10T09:48:54+00:00",
+   "summary": "Sobi strikes siRNA deal with Chinese Ribo worth up to $4.4B &nbsp;&nbsp; European Biotechnology Magazine",
+   "kinds": [
+    "deal"
+   ]
+  },
+  {
+   "title": "Ribo Life Science's Big Licensing Deal Pays Off; Biotech Stocks Lead Gains as Hang Seng Slips 0.08%",
+   "publisher": "BigGo Finance",
+   "feed": "Google News: biotech license agreement upfront milestone",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB3d2RUMl9mNHlrNkk1UHlURXNBVVYzdnVqUkxJRXozNk9rbkdjTEZkNDBwMzN2Skc5V0kweE5GZEhwUy1fcndkZmxoaTkzbFNmc3preFRjWHpkSVI5d0ZJRTg0VGZmeDBXNXNqYkEzRjVrX1Y4ekE?oc=5",
+   "published": "2026-12-10T09:26:00+00:00",
+   "summary": "Ribo Life Science's Big Licensing Deal Pays Off; Biotech Stocks Lead Gains as Hang Seng Slips 0.08% &nbsp;&nbsp; BigGo Finance",
+   "kinds": [
+    "deal"
+   ]
+  },
+  {
+   "title": "Oculis Raises USD 50 Million From TCGX for Late-Stage Trials",
+   "publisher": "Greater Geneva Bern area (GGBa)",
+   "feed": "Google News: biotech raises million financing",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQbjVhbUZFYVJhZU9mOTQtMThyMUFwZjg5TWV1QjliV013MXI4TWFMTWgzSHdjRXRXWUZHYnhVd3B1VTdzMVl6N04zZ1gyemJvUVRyZUhGWTZqV09QWHA4NENObGU1Q0R2aktpaFZreHlMdkVrUmNiWmhIZk1xZzNSbDk0RzUybktyQlVQakltRl9yNHZ4bHhWM1VSQklZUQ?oc=5",
+   "published": "2026-12-10T08:51:43+00:00",
+   "summary": "Oculis Raises USD 50 Million From TCGX for Late-Stage Trials &nbsp;&nbsp; Greater Geneva Bern area (GGBa)",
+   "kinds": [
+    "funding"
+   ]
+  },
+  {
+   "title": "Onward Therapeutics Raises USD 28 Million for Cancer Trials",
+   "publisher": "Greater Geneva Bern area (GGBa)",
+   "feed": "Google News: biotech Series B financing",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNVVZQbEpJeGI4TnFhNUJzZklOSzhiU0RoUldHRmlQdUo2bF9GRk1LdS04X1hvWkEteDQ1YXJyYjZKV0swY0EtcDM5UlV4bGJyYnVoMHhrMER3dHlGekI0VmNLMjZPOW02Q0pqQ2JCWUZ2TElTa3c2Q2g1SUtpc2RuTFZOWDktWkdqMVlfWlVEd3dQbjd1ZFV0WXBRLVY?oc=5",
+   "published": "2026-12-10T08:41:43+00:00",
+   "summary": "Onward Therapeutics Raises USD 28 Million for Cancer Trials &nbsp;&nbsp; Greater Geneva Bern area (GGBa)",
+   "kinds": [
+    "funding"
+   ]
+  },
+  {
+   "title": "STERIS Completes the Acquisition of Xodus Medical",
+   "publisher": "BioSpace",
+   "feed": "Google News: site:biospace.com deal OR acquisition OR financing",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOTE90WHFPNjhVakpLY0VpTnBfNkxXa3g3YjBvdnFOVmRVem92bFpib2RQYWxUVHcybFJSNGxaUG9zQjh4TWRXQUJLRTVfYTdocnZXemFkX013UF96akJtTEFEY19KektqRDk4RGp6V3RTSXJVbHBWOUprYWEweUEzZEl4SXBBUUxCcF9Vc0IycEJoRDA?oc=5",
+   "published": "2026-12-10T06:33:43+00:00",
+   "summary": "STERIS Completes the Acquisition of Xodus Medical &nbsp;&nbsp; BioSpace",
+   "kinds": [
+    "deal"
+   ]
+  },
+  {
+   "title": "J-Star Holding Announces Definitive Agreement to Acquire Houston Manufacturing Facility for US$5.3 Million",
+   "publisher": "BioSpace",
+   "feed": "Google News: site:biospace.com deal OR acquisition OR financing",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQcnFBYm9ydHcxZENjM2lEcEdQU09FQkRjM083UTBac1lyRFpJZTRyeHphTkplQW9PWVgwRkVZbkwzVU0yblA2SmNWLUZGbnlsR1U0aXN5bHA4MVlRU1VURkxLYmtsX1BueE96by1tYjkxcl9pM1FJUUUyeGVtY1p0WHdTaHRNQXQ5cS0tQ2FKTl9PVU1FNGl3a2Zyc29BOEtQQWRIZFU3cXBCV1JKYnZRVlVfbG5PXzBDTmpyamp5RGVTOEZuZmxrZFFzenpsVF91VDEwS0l0RVJIWkZQTTdF?oc=5",
+   "published": "2026-12-10T05:35:35+00:00",
+   "summary": "J-Star Holding Announces Definitive Agreement to Acquire Houston Manufacturing Facility for US$5.3 Million &nbsp;&nbsp; BioSpace",
+   "kinds": [
+    "deal"
+   ]
+  },
+  {
+   "title": "RESTEM to Participate in the 16th Annual LifeSci Partners Corporate Access Event in January 2027",
+   "publisher": "BioSpace",
+   "feed": "Google News: site:biospace.com deal OR acquisition OR financing",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNU0JzQjF4X09DZ0J2bUxuZkJ5VEFsbFdYdG5PREg4N2p3dkhBc1dYMnl5MEE4YnluZXJlN1lxWnJ1cEpGQWlNSW9PRzNjMTR5eUE2blNkSlJhT0RaRlJkdGlLYVNTNzYwRG4tZ3BlSW1iV0ZXOER4MUt4Y0Z1NWl4T0VORmIwVzI4b3lOb05wVmpTS1RYSC1LX29SMlNlUlRYNzRhY2hBa1ZkZkx3V2tFSWJMUnItcURQTlMteTN3NnpVdHdPMnBQc29UdEhRS1RDaUE?oc=5",
+   "published": "2026-12-10T05:35:35+00:00",
+   "summary": "RESTEM to Participate in the 16th Annual LifeSci Partners Corporate Access Event in January 2027 &nbsp;&nbsp; BioSpace",
+   "kinds": [
+    "deal"
+   ]
+  },
+  {
+   "title": "Avecho Biotechnology (ASX:AVE): ASX Listed Biotech Lines Up Funding for the Final Stage of Its Insomnia Trial",
+   "publisher": "Kalkine Media",
+   "feed": "Google News: biotech Series A financing",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQamFDUlZlc0N3TUx6MGZ6YWtpWFVNdGFFaGJvaVVvYWpuTHRVY3FOQURaR2J3NGtuS2wtdVl5RHpZSWVkbl9GQW1KTE5DWlp6dXlVM01yd1BiQ3huMlRzbDhMaWJWTDVJQU1ldFhUeEIybjI0UWdKYm1SS2x2WGZqRkp6SHR2OHYwZHJHTThUbVlhVEJjeU9OZVNjQUt0U05aMXU4cnFlXy1Walp3WW1OSFlpTXMzMzlVN3FtSnZpLXBkQ29hWFVGRHlEV3lGM0R1WW1USnhUWEMxYk0xaUhMM1BGOA?oc=5",
+   "published": "2026-12-10T03:59:00+00:00",
+   "summary": "Avecho Biotechnology (ASX:AVE): ASX Listed Biotech Lines Up Funding for the Final Stage of Its Insomnia Trial &nbsp;&nbsp; Kalkine Media",
+   "kinds": [
+    "funding"
+   ]
+  },
+  {
+   "title": "VKTX Stock Rallies On AbbVie Buzz \u2014 But 9 Biotech Takeover Bets In 2026 Show Why Investors Should Be Careful",
+   "publisher": "TradingView",
+   "feed": "Google News: pharma to acquire biotech per share",
+   "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOOUN6dzJfWDBfTVZWS2hWRW5NVnVFTEktU3F3VkV1SVFkQ0RSM1prcGcwWFFydEd3QjkzWThtamNhMGUzQ1drbTZkaDhYT0hLTW54Z05xbDVwVm5sbFRGd1FMMy1XMDcxMWpRQ1VDYmVYbkVRTkkwaXVKZXQweXhMWHVLZUhmRXVCWnZoY1E5QWhMUFoxMlo4bllPYVFnbDBPNVpfZ1B4UUw5WnBONTNwa0g2UTNqVmFNdzFMT0lPYUNqWkVER2xDaWR1a1oweUtDZmloTUpVeWRfM0dfUnlEVEF1SzdUMmtuMXlNNWVxZUdYdjJ4UUhFMTYzSQ?oc=5",
+   "published": "2026-12-10T03:55:00+00:00",
+   "summary": "VKTX Stock Rallies On AbbVie Buzz \u2014 But 9 Biotech Takeover Bets In 2026 Show Why Investors Should Be Careful &nbsp;&nbsp; TradingView",
+   "kinds": [
+    "deal"
+   ]
+  },
+  {
+   "title": "Progentos Therapeutics Acquired by Roche to Advance Potential Novel Remyelination Therapy for Multiple Sclerosis",
+   "publisher": "BioSpace",
+   "feed": "Google News: site:biospace.com deal OR acquisition OR financing",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNUUhYNXR0QlVseW1JQnBBRHl5MkFENmcyQ0ltdTl5cmZEZDc4X3h0X3JEMUN1R0dZSGVKVi04SDcwTldXTk5CTXhpbXhtOEZGSjBZTmU4ZGwwalJmZ29fUDVqazFVdXpVYW1kbFNsZHJrM0tyc2FWWGlSdFQ0U0RHSGEyTFIwTGlsTGxaTXcxN0stMGRWekRVaWRzYTNaT2RvYnVFc0diZDB5cHpFQ3cwUkJoOUtjYVF4S3BZaGp0cy1tZWxuUVdDSU41ek5IbDBROWh0RnFiMGloNmRJbGk3U0tOSm1ISG8?oc=5",
+   "published": "2026-12-10T02:36:46+00:00",
+   "summary": "Progentos Therapeutics Acquired by Roche to Advance Potential Novel Remyelination Therapy for Multiple Sclerosis &nbsp;&nbsp; BioSpace",
+   "kinds": [
+    "deal"
+   ]
+  },
+  {
+   "title": "Zydus and Polpharma Biologics sign exclusive license, supply and commercialization agreement for proposed guselkumab biosimilar in the US and Canada",
+   "publisher": "BioSpace",
+   "feed": "Google News: site:biospace.com deal OR acquisition OR financing",
+   "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQeHMwcVJvaThRaVNWd3lrVFlJOXNfVFN6MEVoUjNHZjh2Z3kybGpMOU0tUWZtVFRfRmVKOHY0ZlY1Q19BSE5ESnBxUVZNNFRvS1NLQjZVVnVLZEhXQTVHc2lwcVVfS01aai15TW9pMFVaN3kwSWdPd0FTS2xJZmhjTnZKZkRvNUI0NlBLMWNiNW1xT3pFV2lyZEdtNkpYMldsSmx5YTBmYmVrSWpDVU5xa0ZXakd1dEdtUGFPQ216NzBWdDRsNDhiZnkzOExrMDBzQWpXYVAxQ2RJQklDM20zM0tVUkZMcFFZREs2VDBmU0N5ZHMzVXVYMnV1THl0VkozTllwNTB4cndZbUtRY0FuR3FUN05UZw?oc=5",
+   "published": "2026-12-10T02:36:45+00:00",
+   "summary": "Zydus and Polpharma Biologics sign exclusive license, supply and commercialization agreement for proposed guselkumab biosimilar in the US and Canada &nbsp;&nbsp; BioSpace",
+   "kinds": [
+    "deal"
+   ]
+  },
+  {
+   "title": "Response Pharmaceuticals Appoints Doug Manion, M.D. as Chief Executive Officer, Closes Series B Financing and Expands Board of Directors",
+   "publisher": "BioSpace",
+   "feed": "Google News: site:biospace.com deal OR acquisition OR financing",
+   "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPTldPX1RJQXpBd29NaDJCSlZWb185YTNLXzlNdVVlV1o2MzlVT3JBbkFob0xvekc1NnNpbURGMlZOY1JHdUJBWldpS1l2MkRUMEVoNUFtcmgyaFNsblhMTllBRTF6V29zd1RhcWVZOHlsQVd1Q3hPa2sxNXBEWnVVZ2Q3XzlKOFRQdGN2VVpaR1dBTFFFaVZHREx5eGozV2hHZUx2Zm1OYnNIcEdPNm5VSmFJSi02S1ZxQlIzRE9Pc0NBUHdoWDduZEhCUk9IcXpTNmpwZUVhay1XYjFTTXdicUpDRkFSNUwtS3F3VTBDcGZSMHNkSWhVWG9KYzJGZ1JJY0FZ?oc=5",
+   "published": "2026-12-10T02:36:44+00:00",
+   "summary": "Response Pharmaceuticals Appoints Doug Manion, M.D. as Chief Executive Officer, Closes Series B Financing and Expands Board of Directors &nbsp;&nbsp; BioSpace",
+   "kinds": [
+    "funding"
+   ]
+  },
   {
    "title": "Medtech Canada Calls for Immediate Canada-U.S. Trade Deal to Eliminate 50% Medical Technology Tariffs and Protect Patient Care",
    "publisher": "BioSpace",
@@ -43,17 +660,6 @@
    ]
   },
   {
-   "title": "41 Biopharma Fund Firms Raise $24.7 Billion Through December 2026, Nearly Double the Prior Year",
-   "publisher": "Wisevoter",
-   "feed": "Google News: biotech raises million financing",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOMDNyYVFGVHBjMGJnV2pxdHNkaHZLQ2l5UUE0N0VrT1hNdUtXVzZXeDBtTlhaWDRIMktDVzJZanJUSEx3ck5RZ0JZTFlpbXc1Y1VDaGo5OE9KWjc4ODYxd0FDbHRVUXNxc21NRFhhb2VCQ0tfME90Q2ZZOFMwRnlJZWVhQ2k?oc=5",
-   "published": "2026-12-10T01:25:00+00:00",
-   "summary": "41 Biopharma Fund Firms Raise $24.7 Billion Through December 2026, Nearly Double the Prior Year &nbsp;&nbsp; Wisevoter",
-   "kinds": [
-    "funding"
-   ]
-  },
-  {
    "title": "Pheno Therapeutics Secures $24 Million in Series A First Close to Advance GPR17 Antagonist Pipeline for the Treatment of Neurological Disease",
    "publisher": "BioSpace",
    "feed": "Google News: site:biospace.com deal OR acquisition OR financing",
@@ -65,14 +671,14 @@
    ]
   },
   {
-   "title": "Ribo Reaches Strategic Collaboration with Sobi for siRNA Therapeutics Targeting Rare Haematology, Nephrology and Cardiometabolic Diseases",
-   "publisher": "PR Newswire (health)",
-   "feed": "PR Newswire (health)",
-   "link": "https://www.prnewswire.com/news-releases/ribo-reaches-strategic-collaboration-with-sobi-for-sirna-therapeutics-targeting-rare-haematology-nephrology-and-cardiometabolic-diseases-302962653.html",
-   "published": "2026-12-10T01:09:00+00:00",
-   "summary": "SUZHOU, China and M\u00d6LNDAL, Sweden, Dec. 10, 2026 /PRNewswire/ -- Suzhou Ribo Life Science (06938.HK) and its subsidiary Ribocure Pharmaceuticals AB (collectively referred to as \"Ribo\") announced that they have entered into an Exclusive Option and License Agreement (the \"Agreement\") with...",
+   "title": "Purple Biotech Announces Pricing of 3.25 Million Public Offering",
+   "publisher": "Nasdaq",
+   "feed": "Google News: biotech Series C financing",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNSlpJVkRVeEtJMXFJSHJfdGtEMUtBdHBsa1ZEcGFtTDZrbVRKXzNNVmp0N0JaYk1JMkppZ0tfeHZROUZsY0JJc3VXNTVUNWNLbDFuUzgxRkxEcktCYzlpYUxwU1ZLYVdtRnptTVZ0RzdMaVluR052dHlFVHJYNnRJdG9BX25vb0tlOFV2X2cxSWZDX0VVdkRj?oc=5",
+   "published": "2026-12-10T00:29:00+00:00",
+   "summary": "Purple Biotech Announces Pricing of 3.25 Million Public Offering &nbsp;&nbsp; Nasdaq",
    "kinds": [
-    "deal"
+    "funding"
    ]
   },
   {
@@ -82,39 +688,6 @@
    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOMHJNTXFQOUE1ZmlrTDdlZ1JWZkRNVktlNHhHWFdRRjhjZFFhOVA5cjgzcFFsbUhtMFRuczFENUZRUk1CYmFyYVY4Z3FDT0NZbTNjajJzSDFfcFpnSDJMbE1EaFY1czJ6Ym9pWklXbE1uWmNyNS1NanpPdXBKOENLcNIBlAFBVV95cUxQMzlIZUlycEF1MW9Lc1ZYaWhKZHpiRVp2bHIzdlgtWXBRWXdHRmtOVnczcl9VTmx4NzFuUWxkdWNnSnhoT2huNHhKZDNiLTVmdzM3WlNneTNndXFYMHMtVm9QR1gxRkM0Y01PeWlIdW5sb193ek94LUw5MkYtN0x3ZC0tV2hrenpUd0I4QktPRkJTYXJw?oc=5",
    "published": "2026-12-10T00:26:00+00:00",
    "summary": "D&D Pharmatech shares plunge as it moves to end obesity drug deal &nbsp;&nbsp; Chosunbiz",
-   "kinds": [
-    "deal"
-   ]
-  },
-  {
-   "title": "Citius Oncology Announces Closing of $7.0 Million in Concurrent Registered Direct Offering Priced At-The-Market Under Nasdaq Rules and Amended Credit Facility",
-   "publisher": "PR Newswire (health)",
-   "feed": "PR Newswire (health)",
-   "link": "https://www.prnewswire.com/news-releases/citius-oncology-announces-closing-of-7-0-million-in-concurrent-registered-direct-offering-priced-at-the-market-under-nasdaq-rules-and-amended-credit-facility-302962407.html",
-   "published": "2026-12-09T21:30:00+00:00",
-   "summary": "Aggregate gross financing proceeds include $4.0 million from the closed equity offering and $3.0 million in debt financing under the amended credit facility CRANFORD, N.J., Dec. 9, 2026 /PRNewswire/ -- Citius Oncology, Inc. (\"Citius Oncology\" or the \"Company\") (Nasdaq: CTOR), an...",
-   "kinds": [
-    "funding"
-   ]
-  },
-  {
-   "title": "2026 IPO stock tracker: How newly public biotechs are performing",
-   "publisher": "BioSpace",
-   "feed": "Google News: biotech IPO prices",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNX0hNWUx3OVNZd2xHS2l1WUR3aTdSLXNJLWpqQ1RkWm9YNEtaUUl5QXJ1RmFaVk9rZkQxNDBkUjA3UFNLNUs3Qm9jVTV3U0RaUnJVSi0wTUJUNGRHT25lR25wSHkycTdOTld5UnRmTGx0enhDWGtTUFBEd0xIZXFvak16b2ZYaFdCRUlMSDFNa2V5MWdjTTFjMzlIMG1Edlphd1hpd2k0bi1DUQ?oc=5",
-   "published": "2026-12-09T20:50:36+00:00",
-   "summary": "2026 IPO stock tracker: How newly public biotechs are performing &nbsp;&nbsp; BioSpace",
-   "kinds": [
-    "funding"
-   ]
-  },
-  {
-   "title": "Sobi enters strategic partnership with Ribo with USD 100 million upfront to advance six siRNA programmes in haematology, nephrology and cardiometabolic diseases",
-   "publisher": "PR Newswire (health)",
-   "feed": "PR Newswire (health)",
-   "link": "https://www.prnewswire.com/news-releases/sobi-enters-strategic-partnership-with-ribo-with-usd-100-million-upfront-to-advance-six-sirna-programmes-in-haematology-nephrology-and-cardiometabolic-diseases-302962469.html",
-   "published": "2026-12-09T20:47:00+00:00",
-   "summary": "STOCKHOLM, Dec. 9, 2026 /PRNewswire/ -- Swedish Orphan Biovitrum AB (publ) (Sobi\u00ae) (STO: SOBI) has entered into an exclusive option and licence agreement with Suzhou Ribo Life Science Co., Ltd. (06938.HK) and its subsidiary Ribocure Pharmaceuticals AB (together `Ribo'). Built on Ribo's...",
    "kinds": [
     "deal"
    ]
@@ -142,6 +715,28 @@
    ]
   },
   {
+   "title": "Swiss pharma giant adds Cambridge MS drug developer in deal worth up to $1.45B",
+   "publisher": "The Business Journals",
+   "feed": "Google News: biotech Series B financing",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNSmtmc05ZTEN2Q29kVWFqc3doeHJ3cEdlM01teE9JemVwUF9MSGFFVVVfREY0VzlBVXg1ZE1FaHhZMkszSHI2WVVNdzl5Sm50YkFoOFlueVA5eU40dzh2V3pOV0Z6aXFvYmxEdHpCbloyTy1hdzZXTjRkMzdQWmJfTDF2UG8tandJMHRHcUJkSWpsVXM?oc=5",
+   "published": "2026-12-09T17:11:00+00:00",
+   "summary": "Swiss pharma giant adds Cambridge MS drug developer in deal worth up to $1.45B &nbsp;&nbsp; The Business Journals",
+   "kinds": [
+    "deal"
+   ]
+  },
+  {
+   "title": "Life sciences startup Valkai raises $250 million led by Sequoia, Index and a16z",
+   "publisher": "MLQ.ai",
+   "feed": "Google News: biotech raises million financing",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWHRtZS1iMV9pdDRDbU10S3ppMU53eHZheW1HQUE5UkN2Rk9oUkIxMWdGWEJLT1ZuQTV0TER2MjFIU1ROeTZ3RjBsc0ltMmNVQVhueXZUZXNfal81MGpxZE9fZkpYRVZxbVJIQXdSM09IaG0xVE90SEo3dXZ5RlFxR2FPZTVreGFtQW5NVHZ0LVVMRWRwdGlNNDhPSENnVWZq?oc=5",
+   "published": "2026-12-09T17:07:08+00:00",
+   "summary": "Life sciences startup Valkai raises $250 million led by Sequoia, Index and a16z &nbsp;&nbsp; MLQ.ai",
+   "kinds": [
+    "funding"
+   ]
+  },
+  {
    "title": "Pheno raises $24M as race to develop myelin-repair drugs gathers pace",
    "publisher": "European Biotechnology Magazine",
    "feed": "Google News: biotech Series A financing",
@@ -162,40 +757,6 @@
    "kinds": [
     "deal",
     "funding"
-   ]
-  },
-  {
-   "title": "Merck Completes Acquisition of Rapid Micro Biosystems for US$0.75 Per Share in Cash",
-   "publisher": "Wisevoter",
-   "feed": "Google News: pharma to acquire biotech per share",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNLUlBaDVRb1BxdUN5eGhqcC13ZVVURDN1a0FKajROLUROYkR0WWw1SG5RSm5pY0ZFYzVhX01ENFhWdGxWMFlxY3RaRHB0MUlla25oWExZUXltOVZfbjNwRDdGYXNZaURuSWFDRnRPQVo4LWpvbXh3ZC1nWnB4U1kzS2pXdzNfWVVqUXZJcDlvTGkwbzA?oc=5",
-   "published": "2026-12-09T15:27:00+00:00",
-   "summary": "Merck Completes Acquisition of Rapid Micro Biosystems for US$0.75 Per Share in Cash &nbsp;&nbsp; Wisevoter",
-   "kinds": [
-    "deal"
-   ]
-  },
-  {
-   "title": "PDS Biotechnology (PDSB) Secures $11 Mln Financing Milestone Following FDA Protocol Submission",
-   "publisher": "Nasdaq",
-   "feed": "Google News: biotech Series A financing",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQaExzcThhMzFNczZXcFlaNHpXRWhqbXdpTWsyTjJuUDNmZUhpOGotVTZHcjItbTFOQU9fb2pFc0tMY3BfcUp3UnBxOE5udHVLcWdtRUlLSHl5LS1wS0lEcnRKaV94QWJVaF9UZE9aUXBDemwxRnNfT2FZcTFFcld6MlF5dWUxbGNGZzF0ZE9XMTJPQmRyYW56VlhDRWtwYXA2X20tSnI2NkxJRFBNZU84T3VB?oc=5",
-   "published": "2026-12-09T15:27:00+00:00",
-   "summary": "PDS Biotechnology (PDSB) Secures $11 Mln Financing Milestone Following FDA Protocol Submission &nbsp;&nbsp; Nasdaq",
-   "kinds": [
-    "deal",
-    "funding"
-   ]
-  },
-  {
-   "title": "Sanofi sees slight fall in 2027 earnings due to Insmed deal, as it resets strategy",
-   "publisher": "PharmaLive",
-   "feed": "Google News: pharma to acquire biotech per share",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNUFhaM1I3MWZIUThMNmprMlVDRTBOYi1FUXcwcnpPcWl0QW8zR0F4WGxxcWZ2NmpfR3pIS1hYa19pbzJCcnBPMkxpbVVicEQwNVlBbU50RWVBQ2ZHRXlIeUxKUXUzSms2bVh6R1RVM2pwcTVROFpVWHM2d1V3emVOb1Y4dmVWanRSc0dGVVVETUwyMUpIVUZYekwyRURXQ0h1SU1KWXdteFN5VUEzU1E?oc=5",
-   "published": "2026-12-09T14:10:55+00:00",
-   "summary": "Sanofi sees slight fall in 2027 earnings due to Insmed deal, as it resets strategy &nbsp;&nbsp; PharmaLive",
-   "kinds": [
-    "deal"
    ]
   },
   {
@@ -243,17 +804,6 @@
    ]
   },
   {
-   "title": "Response Pharmaceuticals Closes Series B Financing and Appoints Doug Manion as CEO",
-   "publisher": "citybiz",
-   "feed": "Google News: biotech Series B financing",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQZ1pGMUszZlN2X1BMUHVpQXZpamJBVmlNQkNUUU5pRUV2UVJsb0VPSEdESHppOU5xTE1uTS1pUXhaREhtRU9TamxQZWhxWlFySjIzc3hKUmxBd0hBXzMxb0FYN3YzZjN2X0Q0WVZueDRrNjVmZnNjTUFUOTl6LUhnX0ZCcU5ENVU5am9hUU50Umc3dWk0SjVLZGRSZDdCVmk0aGM0OVZRVVIxV2lpcDYwM0ItRGZ3YU5nTmZiZmFn?oc=5",
-   "published": "2026-12-09T13:42:12+00:00",
-   "summary": "Response Pharmaceuticals Closes Series B Financing and Appoints Doug Manion as CEO &nbsp;&nbsp; citybiz",
-   "kinds": [
-    "funding"
-   ]
-  },
-  {
    "title": "Roche adds early-stage option to MS franchise with up to $1.45B Progentos buy",
    "publisher": "BioSpace",
    "feed": "Google News: site:biospace.com deal OR acquisition OR financing",
@@ -262,17 +812,6 @@
    "summary": "Roche adds early-stage option to MS franchise with up to $1.45B Progentos buy &nbsp;&nbsp; BioSpace",
    "kinds": [
     "deal"
-   ]
-  },
-  {
-   "title": "Response Pharmaceuticals Appoints Doug Manion, M.D. as Chief Executive Officer, Closes Series B Financing and Expands Board of Directors",
-   "publisher": "Business Wire",
-   "feed": "Google News: site:businesswire.com therapeutics license agreement OR acquisition OR financing",
-   "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPcnJ0aEFwcFJZZ2d5TnVpb3ZEYm53QlFQRUR6RGZTQTVkd04xUUZhbWlqX3pZOXFSVnB3RTY2cVRoWm5ITDJsczFvUlVnZkU3VUxwVERmdVNyMHRmMktCd3pYckhrMTZCeHUtYnpjMnIzOTN4cUR1dU5BRnNCS2M5YzRqMVVfQUV4WU9XemxSNURRUGJIRlJQUnd5bHJsLXJFSkhZLUxXRnozUXVkWjlkeEtqcnczTmpDdHh0dXI1Z3VCOWZUa1k3XzkxMVNwb09Hcmp5d2dfcjhPRFl1cXVDQkJud3VTUzlWUUVCbjJRM2ZJbk9BcDRlZ3Fkcko1R0M0MjZmbUR0bHZuWGljY0FsTlExX3pQamEtbXZv?oc=5",
-   "published": "2026-12-09T13:00:00+00:00",
-   "summary": "Response Pharmaceuticals Appoints Doug Manion, M.D. as Chief Executive Officer, Closes Series B Financing and Expands Board of Directors &nbsp;&nbsp; Business Wire",
-   "kinds": [
-    "funding"
    ]
   },
   {
@@ -331,25 +870,14 @@
    ]
   },
   {
-   "title": "Progentos Therapeutics Acquired by Roche to Advance Potential Novel Remyelination Therapy for Multiple Sclerosis",
-   "publisher": "Yahoo Finance Singapore",
-   "feed": "Google News: biotech license agreement upfront milestone",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQR0o4TWh5MGFzbWJldGhHM2E3MElTVlhNcGI5SEJyd2ZrdTN0cFpJTmVVRVFsLXRCbmtlam9vMEFtUHFMZ3JPcXJNQ2Q3VnF4U0JrUG4yUl9tbDc3TkFmVzFvNzY0WmZfY3BqTklNek9yM0NRb1hOVjFHeC1NWHRPODVuWEJpTUpPQjFldV8ycWlkNjh4ZXF2cERB?oc=5",
-   "published": "2026-12-09T12:00:00+00:00",
-   "summary": "Progentos Therapeutics Acquired by Roche to Advance Potential Novel Remyelination Therapy for Multiple Sclerosis &nbsp;&nbsp; Yahoo Finance Singapore",
+   "title": "Danish biotech seeks new funding amid downsizing",
+   "publisher": "www.lifesciencefocus.com",
+   "feed": "Google News: biotech Series A financing",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNUWpCcTJ5M2M1aE9yRjlDVzk3TURObjdBSGt1clRFTWo4Zll2UGVQN3IzX1ZKcExub1dXd1pIY0J1OWN4RWlNTGRCcjNDT29SbzBFMDh5RHdST015akZxX1JnV2xkUlBfY2hRRXluRVpic0FwVmY4N2tFSHBLc29qdHE4WENNS3FuejlRTmFZWnVSNVpGbGhrQXpmaTZTaGdXOGtITQ?oc=5",
+   "published": "2026-12-09T11:58:51+00:00",
+   "summary": "Danish biotech seeks new funding amid downsizing &nbsp;&nbsp; www.lifesciencefocus.com",
    "kinds": [
-    "deal"
-   ]
-  },
-  {
-   "title": "Roche buys Progentos in $1.5B deal for phase 1 drug aimed at restoring function for MS patients",
-   "publisher": "Fierce Biotech",
-   "feed": "Google News: pharma to acquire biotech per share",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNUWZvWGdrdnVfNHBzdTR1eXNJSGtBVnBzMlFhblBRZDF4OU00c0tqbDV1Z3pBTzRjeEw5R204cVFlRVNRNlZUVk5yeWxNLVd3ci1KZ2UzeEZ0U2NhbllMckVXbFE0bnNMMFE1UFBzVkRMMkdkMVF6a09pQzZpUWdCYmdtZVJxam0wRHdWMWMybUhkOTA?oc=5",
-   "published": "2026-12-09T12:00:00+00:00",
-   "summary": "Roche buys Progentos in $1.5B deal for phase 1 drug aimed at restoring function for MS patients &nbsp;&nbsp; Fierce Biotech",
-   "kinds": [
-    "deal"
+    "funding"
    ]
   },
   {
@@ -370,28 +898,6 @@
    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQbDE3Y21KZ1ktdlgwc1hJN1VmVmdiVzJ3b2c1NVp4REVIS1VzbjQwVVduM3FIWUxXa2c2Ym9SN2hHekNCV3FiQlhfY05XT1owUXRFelJHb1E3U2JYUDM5Qk1FNmsyRW1KNzBaVnJqenRpWGREY0hEdUx2MWszaWZ1UUJnczZIUUIzNE9BYUpYYTA?oc=5",
    "published": "2026-12-09T11:17:00+00:00",
    "summary": "Pheno Therapeutics Raises $24 Million in First Close of Series A Financing &nbsp;&nbsp; Wisevoter",
-   "kinds": [
-    "funding"
-   ]
-  },
-  {
-   "title": "Pharma Development Co. Signs US$100 Million MYQORZO Commercialization Deal",
-   "publisher": "Streetwise Reports",
-   "feed": "Google News: pharma to acquire biotech per share",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQN2g4LUhRZGg2X081QUpmX0VfdkFhNXFXVEtRZWV1TTVJZUJ2T3NMdmxqM0xTb1NaekdvLWVwWE1mVDBqUG1BYWVUZmgtNmstVmx5TnpFb2lMT21tek1GNmRhQlZzWjYyUHdhOU9DNlQ0dFBJSjNvMTFxVEVuRjA4SFBHZW1hSGpYYjhoNDJLYXAzNm1DcVdxNzBLbDByTE1BY2hqcUhRc0cyRkwxdGVCVFFZTUZCbjkxR0pVRVZHbWpueno4LVczN0kwNA?oc=5",
-   "published": "2026-12-09T11:14:10+00:00",
-   "summary": "Pharma Development Co. Signs US$100 Million MYQORZO Commercialization Deal &nbsp;&nbsp; Streetwise Reports",
-   "kinds": [
-    "deal"
-   ]
-  },
-  {
-   "title": "Salsano backs Cambridge biotech LinkGevity in Series A",
-   "publisher": "IT Brief UK",
-   "feed": "Google News: biotech Series A financing",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQcDZscUd5cDNQaWhicGlLUnVNdHliWXdxT0xsdTFqaUpXM05IajY0LTd4d2owWDRSd0tjSmwwbHZQc05Zb2VYSVBwZDZXaGh1N1hhN3lCRlFJVW5VeUMyQk5OektFMjdicTBvRFZOZzVsQWtEYkhJMk1IUlp4ZkxxNFZCMEI3WjFGUlE?oc=5",
-   "published": "2026-12-09T10:30:00+00:00",
-   "summary": "Salsano backs Cambridge biotech LinkGevity in Series A &nbsp;&nbsp; IT Brief UK",
    "kinds": [
     "funding"
    ]
@@ -452,9 +958,20 @@
    ]
   },
   {
+   "title": "Korean biotech D&D Pharmatech seeks to terminate oral obesity drug deal",
+   "publisher": "\ub354\ud30c\ub9c8\ub274\uc2a4",
+   "feed": "Google News: biotech license agreement upfront milestone",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNeWxrVnNaV2NXVjEzTzVOcW5IcWNYRUVqNWprZFZ2eExkSEYzVFAycExFWFVPUlFNSUllT3MtZmxPX3dQbndVd3FBR0FsWTR6NUs5RDFyWEFIc3hUbjUzNXgtVGdPOTdmT1FOQXFzbmFtSnB2VGM2Sy1SX1dDSGsyRw?oc=5",
+   "published": "2026-12-09T08:38:52+00:00",
+   "summary": "Korean biotech D&D Pharmatech seeks to terminate oral obesity drug deal &nbsp;&nbsp; \ub354\ud30c\ub9c8\ub274\uc2a4",
+   "kinds": [
+    "deal"
+   ]
+  },
+  {
    "title": "UK biotech Enara raises $117M to take cancer drug into clinic",
    "publisher": "Dealroom",
-   "feed": "Google News: biotech Series A financing",
+   "feed": "Google News: biotech Series C financing",
    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOYlpqcTVCUTd1cl9kcktBZG80ZmZzUW1TVy1Yd2pwOHhIclBIWnBZWG5KWDIzemsxUGpOZWdVa01YUDdLZ0c4UWRSbmZ6VHYzdXhNZTdjQk9QczJSSE54Rk1ublZrRVB5eUNxa3BxZzRDTGFRckNISjB0Zy1Fd25sa3Y1TlpqTmtVRVZZc3FiRGRpUTJlWUZwXzh3?oc=5",
    "published": "2026-12-09T08:33:42+00:00",
    "summary": "UK biotech Enara raises $117M to take cancer drug into clinic &nbsp;&nbsp; Dealroom",
@@ -485,6 +1002,17 @@
    ]
   },
   {
+   "title": "2026 IPO stock tracker: How newly public biotechs are performing",
+   "publisher": "BioSpace",
+   "feed": "Google News: biotech IPO prices",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNX0hNWUx3OVNZd2xHS2l1WUR3aTdSLXNJLWpqQ1RkWm9YNEtaUUl5QXJ1RmFaVk9rZkQxNDBkUjA3UFNLNUs3Qm9jVTV3U0RaUnJVSi0wTUJUNGRHT25lR25wSHkycTdOTld5UnRmTGx0enhDWGtTUFBEd0xIZXFvak16b2ZYaFdCRUlMSDFNa2V5MWdjTTFjMzlIMG1Edlphd1hpd2k0bi1DUQ?oc=5",
+   "published": "2026-12-09T08:00:00+00:00",
+   "summary": "2026 IPO stock tracker: How newly public biotechs are performing &nbsp;&nbsp; BioSpace",
+   "kinds": [
+    "funding"
+   ]
+  },
+  {
    "title": "ExpreS2ion Biotech Holding AB (EXPRS2) Intends to Explore SEK 12\u201315M Financing",
    "publisher": "TradingView",
    "feed": "Google News: biotech Series A financing",
@@ -492,18 +1020,6 @@
    "published": "2026-12-09T07:30:00+00:00",
    "summary": "ExpreS2ion Biotech Holding AB (EXPRS2) Intends to Explore SEK 12\u201315M Financing &nbsp;&nbsp; TradingView",
    "kinds": [
-    "funding"
-   ]
-  },
-  {
-   "title": "ExpreS2ion outlines upcoming ES2B-C001 data milestones, a key step in its partnering strategy, and intended financing beyond the Phase I primary readout",
-   "publisher": "TradingView",
-   "feed": "Google News: biotech raises million financing",
-   "link": "https://news.google.com/rss/articles/CBMivAJBVV95cUxQOE04cjNBRVltYkd1N0Y4V1Y1ZnFibU9NbWJkYU5EM0VVS01CMWh2QmNkV1RseGtLbE5GZEFGd3V0ZHVvQklrdFFuSjNsRDFpeFR2MHRIUFotcnlwb2NNUTdJbFhsVTJHVWNzVlpuUUltMVl5UmJsb0l2dUxRX2Y3c0tTNGxQTTNZLXFqaEFhSURpSjNGUllRLTBuLVBCcmY1djMyYzJTWndvSHZLUjFiaVVPU3BrU1pWTnhmMHFDRDN0bjJtOUZ0ckQtSEx1Nm44YklFNXJuX3NWWWZ2OWhmSEJlQzkzZVFyeGZCNU5fZHN1ZVNnaTY5anFWaDAzdWhDaHJUVnJ2MUVPSmVjSlpzUXFkdERCdF9BdkFFNjFPcjdfbTNZM1R5SXRSMWIwRTFxN3RnNk4xellUd0hm?oc=5",
-   "published": "2026-12-09T07:30:00+00:00",
-   "summary": "ExpreS2ion outlines upcoming ES2B-C001 data milestones, a key step in its partnering strategy, and intended financing beyond the Phase I primary readout &nbsp;&nbsp; TradingView",
-   "kinds": [
-    "deal",
     "funding"
    ]
   },
@@ -541,17 +1057,6 @@
    ]
   },
   {
-   "title": "Windlas Biotech IPO GMP Today with Trend",
-   "publisher": "IPO Watch",
-   "feed": "Google News: biotech IPO prices",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5tX0otWlo4MXYzeTBpTmdWcUpncDFNSWg4RzU2cVRuM3Q4M3BrZ0ZaMXVDTE5LMTRJMmtXdUZ0M1lXMm1ucldia0hhcTZQNmRlbVRlS1ZSQQ?oc=5",
-   "published": "2026-12-09T04:17:04+00:00",
-   "summary": "Windlas Biotech IPO GMP Today with Trend &nbsp;&nbsp; IPO Watch",
-   "kinds": [
-    "funding"
-   ]
-  },
-  {
    "title": "Talawar Therapeutics Completes Business Combination with JATT II Acquisition Corp",
    "publisher": "BioSpace",
    "feed": "Google News: site:biospace.com deal OR acquisition OR financing",
@@ -560,6 +1065,17 @@
    "summary": "Talawar Therapeutics Completes Business Combination with JATT II Acquisition Corp &nbsp;&nbsp; BioSpace",
    "kinds": [
     "deal"
+   ]
+  },
+  {
+   "title": "IPO Databook: Fairmount Biotech Opportunities (FFM US) - Dec 2026",
+   "publisher": "Smartkarma",
+   "feed": "Google News: biotech IPO prices",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVlNMRjBNMDlXTS1LT0YtSVdVWnJXVlVGTWtjSVdGUUE5a0NpUEd1TkRfX0ZoWnJJRDR1Y3BZeGtJc1ZfWk0wMW9OVFBTX09qODQ4TmlaWVcwQXp2NTJaN2xMWFZabG9GaFlfNWptdVJBbVZURDdzWW5tajVoamJaQ2ZyRVlNWHd2bTFROFcxOUNDNnZORmdYQlpwRHM?oc=5",
+   "published": "2026-12-09T02:00:12+00:00",
+   "summary": "IPO Databook: Fairmount Biotech Opportunities (FFM US) - Dec 2026 &nbsp;&nbsp; Smartkarma",
+   "kinds": [
+    "funding"
    ]
   },
   {
@@ -629,6 +1145,17 @@
    ]
   },
   {
+   "title": "Treeline Biosciences Completes Reverse Merger with Standard BioTools",
+   "publisher": "BioSpace",
+   "feed": "Google News: site:biospace.com deal OR acquisition OR financing",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQcVlqcjZoTkZxLTI5SXloSEMzX20xQkxDU3dlV0JmZU1oTXJQckZwY0tFaXg4bkNWdmlZMDVNV3llSnB2QzdfMkNGYTFzM1NUWDd2V0JUSE0tdUVPRlFnQXRFaGZRM2t5d1o1YnYxakRuU3FZUmJwQVBDbVZlSzhUb0Z3WjQ4ai1KTUxhTE8zeDNPc1Fwc3l1aVNQOGc0RTItSEZQNV94cGtIYWNU?oc=5",
+   "published": "2026-12-09T00:32:58+00:00",
+   "summary": "Treeline Biosciences Completes Reverse Merger with Standard BioTools &nbsp;&nbsp; BioSpace",
+   "kinds": [
+    "deal"
+   ]
+  },
+  {
    "title": "Medison pays $100M upfront to market Cytokinetics' Myqorzo in global deal",
    "publisher": "FirstWord PHARMA",
    "feed": "Google News: biotech collaboration agreement upfront",
@@ -640,34 +1167,12 @@
    ]
   },
   {
-   "title": "Georgiamune Has Closed a $95 Million Series B financing to Advance First-In-Class Immunotherapies",
-   "publisher": "Oncodaily",
-   "feed": "Google News: biotech Series B financing",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9tWDRuem1mVkhIWE1DcjBid0pjci00NjNSZHhvUjBGV1JKX01LU3BMR0tiREY4M2MyQ3NBdDBwT3g0a0tPRFNKVUpyZ3V3UXR1ck5GZ2lMXy05RTg?oc=5",
-   "published": "2026-12-08T21:24:29+00:00",
-   "summary": "Georgiamune Has Closed a $95 Million Series B financing to Advance First-In-Class Immunotherapies &nbsp;&nbsp; Oncodaily",
-   "kinds": [
-    "funding"
-   ]
-  },
-  {
    "title": "Nurix Therapeutics to Regain Global Rights to STAT6 Program and STAT6 Target from Sanofi",
    "publisher": "GlobeNewswire",
    "feed": "Google News: site:globenewswire.com therapeutics license agreement OR acquisition OR financing",
    "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNeC1nazFxY3NNS0gycHIxajRobi1BM1NhYS0tU3owYi11dlNJQ1BJY2xvd3BObko2UEdaS3JrUWVGU3diWjVxRldfa0JTaUlYWDZVel9nX01IcmhfOUZtY0hBM2w2LXZJUjgtUi04Vnh1MTFLTEdXM3B3V2h4OFVjS2RBeXJ5S1R2bzAwZGpIWFNMOVRmQ3pOa1JoTDJ6LXJLQ0tHY2lDRHpZZzlqVllBZkJlWkIzQWMyVVBYZlAyU3RiVlZTaTFQMGJielctMG5uTUhNVjNWZlU3UUk2LURnaG9JOHdmVnhFdGVzdUtNVGF2dw?oc=5",
    "published": "2026-12-08T21:02:00+00:00",
    "summary": "Nurix Therapeutics to Regain Global Rights to STAT6 Program and STAT6 Target from Sanofi &nbsp;&nbsp; GlobeNewswire",
-   "kinds": [
-    "deal"
-   ]
-  },
-  {
-   "title": "Cytokinetics lands $100M upfront in Medison deal for heart drug MYQORZO",
-   "publisher": "Dealroom",
-   "feed": "Google News: biotech license agreement upfront milestone",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQay1raDM3SWpzWUpXSVZlR1FfQ1dDbkJ2QXpUZkp2bVJjLVFOQ0Q2eEt2ckNEYjMyTEdVLVYwSFNQRWcwRVhRc01oY0t3eXhsVFNldy1hclJwNm9rQXZHaTRGZ0FHZVpkTjdDaFg3M09VXzdHOVNDcUd1RjVHenRNT1BnZHhmWUh1dWR2RUE5dmNqcnNuVnFCNXpSLVlLMXREVlNvRjRBaw?oc=5",
-   "published": "2026-12-08T19:32:20+00:00",
-   "summary": "Cytokinetics lands $100M upfront in Medison deal for heart drug MYQORZO &nbsp;&nbsp; Dealroom",
    "kinds": [
     "deal"
    ]
@@ -717,17 +1222,6 @@
    ]
   },
   {
-   "title": "Epana Raises $118M to Develop AI-Guided Autoimmune Medicines",
-   "publisher": "Unite.AI",
-   "feed": "Google News: biotech raises million financing",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZm9weGNjb0pKOEVVelg5QlQxamstMlpzYVhoZ3h3bTFWR0pJdW9jQWloY3BkSm5HWEltYkllTFpIUWh0bWl0dTgtbUZVdXR4MFNncXZfdHNFR1lnMzRnU0NOeFVCQlROODBFZnk2blMtQzdpTnNtLWdxcEVLYXB0Tm1jQWp0TVAw?oc=5",
-   "published": "2026-12-08T15:44:01+00:00",
-   "summary": "Epana Raises $118M to Develop AI-Guided Autoimmune Medicines &nbsp;&nbsp; Unite.AI",
-   "kinds": [
-    "funding"
-   ]
-  },
-  {
    "title": "Vivace Therapeutics Raises $140 Million in Series E",
    "publisher": "Wisevoter",
    "feed": "Google News: biotech Series A financing",
@@ -758,50 +1252,6 @@
    "summary": "The European biotech IPO class of 2026: How they made it &nbsp;&nbsp; European Biotechnology Magazine",
    "kinds": [
     "funding"
-   ]
-  },
-  {
-   "title": "Chai Discovery Announces Partnership with Gilead to Bring AI-Enabled Drug Design Across its Research Portfolio",
-   "publisher": "BioSpace",
-   "feed": "Google News: site:biospace.com deal OR acquisition OR financing",
-   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOZXhtSkg3cHFXaXA3R2hhVVpHOVZiUHAwYVNhNllDNmd3cG5uU1p4dzMyRE55RXNaSTB5aGJEWTIxNlRpalBVbklFbFhnbU1ka1BVeUlEaXRXRUd3RlRKNmd0UWVzZVpacGU4VE93SE1ESldyNXpnX0otREdDdDEwMVZWSkZJUk9qOGJQYUdGamxia2l6bkpBWGgwcFA3U2hPOThfNFZLRGY4TW1BVTUzclVaOXNpQ2FsQ2FsblotTlI3TGJoN2o3Mzl0SWEyWk9ETFpqeExXWTdONzVUVVhoS1Y0RFc?oc=5",
-   "published": "2026-12-08T14:54:53+00:00",
-   "summary": "Chai Discovery Announces Partnership with Gilead to Bring AI-Enabled Drug Design Across its Research Portfolio &nbsp;&nbsp; BioSpace",
-   "kinds": [
-    "deal"
-   ]
-  },
-  {
-   "title": "Ankyra Therapeutics Announces Exclusive Licensing Agreement with Leading Global Cancer Center for Novel Cancer Therapy",
-   "publisher": "BioSpace",
-   "feed": "Google News: site:biospace.com deal OR acquisition OR financing",
-   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNeTZwaFBTVDNqby1meW9ERXJYcUtYczhpNDdEZ01mcTRfXzNSQ3FjQW5hM1oxaTh6eHZ4VXh2WFJOVkFQLWQzSHhnSXdTMFF6ZE9zeVcxYlE3eFlmcW0wUVNuc3dxMUFLWnlyT2tPazhMMkU3bFBRZnA0Yjk2UWE4eVB0RzhyQzJKMWRBTTh6UGpzMWJpR0NfUHJVaGw4bGFMeC1FS3hxOWtQNW9zMlJ3YkNQNU1zTFZHVEl2MmxvS0pZdnE5UEVIOTZMYkxNQnh3RWx0bDM3MkI1SXRPdFkxZDBMeHBtOFJzcUtJY2g1QQ?oc=5",
-   "published": "2026-12-08T14:54:53+00:00",
-   "summary": "Ankyra Therapeutics Announces Exclusive Licensing Agreement with Leading Global Cancer Center for Novel Cancer Therapy &nbsp;&nbsp; BioSpace",
-   "kinds": [
-    "deal"
-   ]
-  },
-  {
-   "title": "NiKang Therapeutics Highlights Partner Hansoh Pharma\u2019s ESMO Asia 2026 Presentation of Phase 1 HS-10516 (NKT2152) Data in VHL Disease-Associated Tumors",
-   "publisher": "BioSpace",
-   "feed": "Google News: site:biospace.com deal OR acquisition OR financing",
-   "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQcm5nTEVfaDdoRmYteUpiQmFnNkQ5MVFnT2NMdDc4b1Q2dm9jSzQ3dkVhV3FGVG1CZFhweVVHZkVmUmtoY1EtMmRiaTRoWVI3Z2M1bjZwd0FiSDdhc2tUbEJZUFNNbEhoaWI4bzQza0tnNVgyRnpBV3M0NXQyZ3Q3ZXFfOTF3bHp4WnNjWmZUNl9QeG80R0VIamI0alZjVlR5Zkl6cWpvckNzOGJSMTk4dFJmZEd1ck5RVGU1SHpjM2NtR2J6SGpOcVRpcHVvSXEwM2FMUEtHamtnRzhLbmhYelRXdGhuWHQxRFpVVzJLYUFNb0gtWUkwQ0ZOT3ZpZFN1N0Jsd3RVcF9WSi1FZGZEV1VmOUN5QQ?oc=5",
-   "published": "2026-12-08T14:54:53+00:00",
-   "summary": "NiKang Therapeutics Highlights Partner Hansoh Pharma\u2019s ESMO Asia 2026 Presentation of Phase 1 HS-10516 (NKT2152) Data in VHL Disease-Associated Tumors &nbsp;&nbsp; BioSpace",
-   "kinds": [
-    "deal"
-   ]
-  },
-  {
-   "title": "Quanterix and TruPath Labs Partner to Bring Blood-Based Alzheimer\u2019s Testing to Community Healthcare Settings",
-   "publisher": "BioSpace",
-   "feed": "Google News: site:biospace.com deal OR acquisition OR financing",
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQd0h6eXdQTE9YNHFfSHZqSm5rUnd6bHE1UUNuWTZrWVZhSzBtVjhDUkF0OTZzWWpYdVBtMHhpWEdMbEVUT204aUhlLTU2V0pUSlh3aVBmbzFab3oxRUtSby05alJIU0ZEM2Z1cGpxVHJ3MFVXS0R1VUs0ek5IVnZveHpHRFhUWEFOQzlWdWZITnFUM1NSOHFXVWxSY0cyN2hxVFVfOWZLV0FHMWRFam5oZ25wd18tYWZRVVJISnF1Nl83bUNvQkU4dW55ckJCd0FvZ2hTdi1NRDB0V0I3cjhSTA?oc=5",
-   "published": "2026-12-08T14:54:42+00:00",
-   "summary": "Quanterix and TruPath Labs Partner to Bring Blood-Based Alzheimer\u2019s Testing to Community Healthcare Settings &nbsp;&nbsp; BioSpace",
-   "kinds": [
-    "deal"
    ]
   },
   {
@@ -848,17 +1298,6 @@
    "summary": "Fortitude Biomedicines Closes Series A, Bringing Total Financing to $50 Million &nbsp;&nbsp; citybiz",
    "kinds": [
     "funding"
-   ]
-  },
-  {
-   "title": "Industry asks for COINS adjustments to protect China-US biotech partnerships",
-   "publisher": "BioSpace",
-   "feed": "Google News: site:biospace.com deal OR acquisition OR financing",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMlVOVXVJb040bDVtUWxEaHJ5VWt3bXRCSUNZNVlCaHVSaWswWUV1RGF5MGxSanUtbEhsYW1xLWM2SGlPa1ZSLS0xblFvMWY4N1hOMHdIQ0MtUldwNmlCUVJSTmtRVVFqQVNnZWhTRFA2cExMQjVPdGJZNnBJS3BsX191OTU3WFRwWGtZcnVycnc2bTliaDh5bHRDUEZrcm1JRGlGanYwUlk0VjdiRjJ3?oc=5",
-   "published": "2026-12-08T14:06:29+00:00",
-   "summary": "Industry asks for COINS adjustments to protect China-US biotech partnerships &nbsp;&nbsp; BioSpace",
-   "kinds": [
-    "deal"
    ]
   },
   {
@@ -917,6 +1356,28 @@
    ]
   },
   {
+   "title": "Ankyra Therapeutics Announces Exclusive Licensing Agreement with Leading Global Cancer Center for Novel Cancer Therapy",
+   "publisher": "Business Wire",
+   "feed": "Google News: site:businesswire.com therapeutics license agreement OR acquisition OR financing",
+   "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNTDZfRDY0X2V0OEJSV1gzRGRGa2pnLWFfU29Gb3hHN21BTExKN1JLYWpTNE5BcVJfTDFtNEpwT2ZHN0hSZXVMb2hrZUNZVzRIdFh3NnNVdEdiaWFlTXBBRFdLY0tsYlNpZFZOSkpHTHg2SzA2V2FjOUxXWXdPT29zY25vcy1zWHk1VElfd2hKaTYybldiY3lQNk9QNlBTZFM4WTNqUnNoZnhEWXY4d0hKbm1NYzNQYjRnZXVMRE5Bcmh4bFF5X3lkWXVPaktGUU4xZ0pSdVM0bjNKaGM3bkhHWDlHUF9Qa2F2SXVrVURHaUpFODVRTmxKNS1jbVZWNF95bEhoNDFB?oc=5",
+   "published": "2026-12-08T13:00:00+00:00",
+   "summary": "Ankyra Therapeutics Announces Exclusive Licensing Agreement with Leading Global Cancer Center for Novel Cancer Therapy &nbsp;&nbsp; Business Wire",
+   "kinds": [
+    "deal"
+   ]
+  },
+  {
+   "title": "NiKang Therapeutics Highlights Partner Hansoh Pharma\u2019s ESMO Asia 2026 Presentation of Phase 1 HS-10516 (NKT2152) Data in VHL Disease-Associated Tumors",
+   "publisher": "Business Wire",
+   "feed": "Google News: site:businesswire.com therapeutics license agreement OR acquisition OR financing",
+   "link": "https://news.google.com/rss/articles/CBMirAJBVV95cUxQRkstZlpJaVRZWXB5UUJ0WFBPVGRHT1VScDRYTy1mTGRfWFBPaVNubWlfUGNrX3c0dlJES1BjMmRoTXpXWC1BQmFGSUpfVlNTZmxRS1VOVFFoV3RlU3otU3p6aTlQUkNJZ2RZREU0S01QM205Q3c2bmRHczFaeWtsZFpPYlkxMGZoVU54aXY3Ym1oZ01kaWVKVnFCVC1iN3JlekZiOHlKTUY5TzN0Q2pjSUthUDZyRU9nd2VoVGdRdnFfcmdzNmNaVWZ4UTkyWFVEbjhzajU4Z2VZY2FfSVNORjZFYlRQdnRHWUtpclUtUXpOV2hBbkQzLWNGNWtRcjNTYk5WdjlYMG1NY3d0eVNqMXhxWFRIa0hHZ0EycGcyN2V2NlZsT0hGYkRsWGY?oc=5",
+   "published": "2026-12-08T13:00:00+00:00",
+   "summary": "NiKang Therapeutics Highlights Partner Hansoh Pharma\u2019s ESMO Asia 2026 Presentation of Phase 1 HS-10516 (NKT2152) Data in VHL Disease-Associated Tumors &nbsp;&nbsp; Business Wire",
+   "kinds": [
+    "deal"
+   ]
+  },
+  {
    "title": "Georgiamune lands $95M series B for cancer, autoimmune programmes",
    "publisher": "FirstWord Pharma",
    "feed": "Google News: biotech Series A financing",
@@ -925,28 +1386,6 @@
    "summary": "Georgiamune lands $95M series B for cancer, autoimmune programmes &nbsp;&nbsp; FirstWord Pharma",
    "kinds": [
     "funding"
-   ]
-  },
-  {
-   "title": "Epana Raises $118 Million To Develop Precision Medicines For Autoimmune And Inflammatory Diseases",
-   "publisher": "Pulse 2.0",
-   "feed": "Google News: biotech raises million financing",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPY0tVNUhrN3liYVJablhYeEtXMFRtS19PZUYxLWk2Wk9IY013SnNJQmhQSEFQM1RjY29LTHF1SDczSGhTS2RVcFpPX0JCQVJlMTZDdVNMRGh2TzNNX3lfMDZUQ21XQXJhSVByLWNTb2xXY3dJZi1MRUw4eml0VTlGeUowS1FySXlsQzhHX3F5bFJiX09lLTc2VG5MN20xMkxpWlpaRlJybzFNeDNsaldqM09KZ2ViZzQ?oc=5",
-   "published": "2026-12-08T12:26:20+00:00",
-   "summary": "Epana Raises $118 Million To Develop Precision Medicines For Autoimmune And Inflammatory Diseases &nbsp;&nbsp; Pulse 2.0",
-   "kinds": [
-    "funding"
-   ]
-  },
-  {
-   "title": "Altruist Biologics Signs Long-Term Manufacturing Deal With Global Pharmaceutical Company",
-   "publisher": "BioSpace",
-   "feed": "Google News: site:biospace.com deal OR acquisition OR financing",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOYXF6N29SWGQzUkNfWFpPbkhrT1NQZnhTZFU4ekhMUDBsUnMxUnlBUGtEMU1QMU9oV1dMV0s5UURmNlVyNFBQcEFDeU5NVFBFNWU0WGNrLTlRUFlBYWE0amJZcUZWcTlMX01HMmJ3Z2ZsZUhsSjV6TWVVWXhqcGQ0ZXJXVkJyNzR5ZW5UTFctLWZhaDQ0NVNSYllBdVpFT09tT0NVS0Z4NUtYdFdlalhvamNyNngyZlJHZUdkTnpPbzNXcU9SMjJZ?oc=5",
-   "published": "2026-12-08T09:57:31+00:00",
-   "summary": "Altruist Biologics Signs Long-Term Manufacturing Deal With Global Pharmaceutical Company &nbsp;&nbsp; BioSpace",
-   "kinds": [
-    "deal"
    ]
   },
   {
@@ -961,6 +1400,17 @@
    ]
   },
   {
+   "title": "Fierce Biotech Fundraising Tracker '26: Vivace closes $140M series E; Georgiamune grabs $95M series B",
+   "publisher": "Fierce Biotech",
+   "feed": "Google News: biotech Series A financing",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPWnNIYUVmZkJnUzFkM3dqNFpZaFZRRUdTUWNxb2lMeDY4NklMMGJobEM0NDU3LUQ2ZmRhYjNNaTlRM3N4MzZHOExoV3BGQXk1a1dKNDFHaHlrT0RZX3pYd0g0OVhlNnZobEtEdzBtLTh3ZnRsSWFpbGNjRVVpU1VIMA?oc=5",
+   "published": "2026-12-08T08:00:00+00:00",
+   "summary": "Fierce Biotech Fundraising Tracker '26: Vivace closes $140M series E; Georgiamune grabs $95M series B &nbsp;&nbsp; Fierce Biotech",
+   "kinds": [
+    "funding"
+   ]
+  },
+  {
    "title": "TME Pharma Engages with Destum Partners for NOX-E36",
    "publisher": "GlobeNewswire",
    "feed": "Google News: site:globenewswire.com therapeutics license agreement OR acquisition OR financing",
@@ -969,293 +1419,6 @@
    "summary": "TME Pharma Engages with Destum Partners for NOX-E36 &nbsp;&nbsp; GlobeNewswire",
    "kinds": [
     "deal"
-   ]
-  },
-  {
-   "title": "Brain health biotech raises $1.3 million pre-seed",
-   "publisher": "Startup Daily",
-   "feed": "Google News: biotech Series A financing",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPTWhhMDgxNUl1TFY5S0R1TGR0R05wZUMtSUM3NkxqMkw0WGozUGFiQlpSSmk5LUR3ZUtxQlN4Q3pWVmxjZ2dGZWFYbE9qZDdsV3pPemdwVlF4R1pEZFN2UmdRS1NlRjl1TFMzTlkwY05ob0FYczU5YkZaQ2ptZ1FhQnpmdjl1bmgyNlBTMGFSZ2xLU3A5cW9B?oc=5",
-   "published": "2026-12-08T02:06:23+00:00",
-   "summary": "Brain health biotech raises $1.3 million pre-seed &nbsp;&nbsp; Startup Daily",
-   "kinds": [
-    "funding"
-   ]
-  },
-  {
-   "title": "Georgiamune Announces $95 Million Series B Financing to Advance First-in-Class Immunotherapies",
-   "publisher": "BioSpace",
-   "feed": "Google News: site:biospace.com deal OR acquisition OR financing",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQU1pUaWlVb1NkTzlZRFVOREwtWjl3QTVNRzhJNTBVb3I2bGVoX2JkZEhJQkkwVlBaVHpNSFk3X21FY3VnSVp5S1ZLc0ZtUUpTSXU4NGZ6U1M0MEUxMzFycEthV2RzLWRJM3ZLeWhZcUtvNlc5elFuSlRRUDNLdDBDRTVZVmtldGVMNmFBalM4SmMxZk5VcXJRZHVyNWVNSW9OajFNYUlJQ2xiSW04RGcyVldaT2JkWmpRamlYei1BS3Nld3VtZHh0LVZiNnJVZw?oc=5",
-   "published": "2026-12-08T01:13:31+00:00",
-   "summary": "Georgiamune Announces $95 Million Series B Financing to Advance First-in-Class Immunotherapies &nbsp;&nbsp; BioSpace",
-   "kinds": [
-    "funding"
-   ]
-  },
-  {
-   "title": "Light-Hope Diagnostics Announces Collaboration to Support Development of Blood Tests for Early Liver Cancer Detection",
-   "publisher": "BioSpace",
-   "feed": "Google News: site:biospace.com deal OR acquisition OR financing",
-   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNWFFOMm8tQy1HMnZiek54RUNQZm9oOFRUMlNZbnh6NGlnWDMycDNDN1ZwNlJfOEk3QjJHS0p5emt1Q0hpNWFCM2M1ZzZOMWtCVHNnclJhRVRZY0V2THlaVllNdFNwSmFpcC15ZUZvcllZWjZZQ1R5bWdzVXhJdnFCOUlXeENXUFFUUjRwV0I3X2RMSlVSTWF3SjczdlhsOFVabVNzdVFWNTA0WnlLTVp5dllqcl8yY2Q1c0xqWGpvNjlFN1F5UTNlV2RxdlJ6eUVrbTNzbVVnQ0c1Q0xNTkpxSUdJNlVITnRuTVFKQThn?oc=5",
-   "published": "2026-12-08T01:06:25+00:00",
-   "summary": "Light-Hope Diagnostics Announces Collaboration to Support Development of Blood Tests for Early Liver Cancer Detection &nbsp;&nbsp; BioSpace",
-   "kinds": [
-    "deal"
-   ]
-  },
-  {
-   "title": "Nectin Therapeutics Announces $30 Million Series B Financing to Advance Its PVR (CD155)-Targeted Pipeline",
-   "publisher": "BioSpace",
-   "feed": "Google News: site:biospace.com deal OR acquisition OR financing",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQOXFRVkZaTTNvck1nbGxJdWk1REU4UUJibllqSEhVclMzYW9HcUNjQ2dQN2RfM21FS1NMbVJLaWhQTHFFZ1VRM3U0WFUtczNOdlNkdENORThNTFFrMThjTXNock5zYTRGNmhlWkY0WlRBMzFVLU1KQTV4Rl9MR1dsOTBZRm80RDJRUDQzcmE3OXU1V3Z3N09weTRvbXJ6YldmNTlZMURQZXFRU0ttOWdreHBWa0tvWE9qSkdrTU1XX1EwZ2JPdWxWWkNNN1M1S2FtY3YwdFZlVDJJQQ?oc=5",
-   "published": "2026-12-08T00:15:29+00:00",
-   "summary": "Nectin Therapeutics Announces $30 Million Series B Financing to Advance Its PVR (CD155)-Targeted Pipeline &nbsp;&nbsp; BioSpace",
-   "kinds": [
-    "funding"
-   ]
-  },
-  {
-   "title": "GreenMatter Biotech Completes 80% BioLogiQ Acquisition; December 2 Shareholder Update Outlines the Company\u2019s Materials Platform and Business Priorities",
-   "publisher": "StreetInsider",
-   "feed": "Google News: biotech Series B financing",
-   "link": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxNeFhsYTdscWM0eEhEbDhCUzNVU08wUmhSeFVKQi0wbWQtbUZMTThERkJucHEzNWlyNmROXzRqZkpybFl0M2s4NkpyWmtvUVd3eFNRS2lrNjNiY29pRDlnRFcxRGpGRDFaajVsX08tOURBV1MwSWJhNHQyOUVxQ1lQSDQ1WnpGRTNQb2FRTmNTTlhSa21BM0RTLXZvbU5CVHR3TVJnWDExNVJKalgzVndBVkFoQ0dpSHVCN0pRMTVFVnREQlk3MHhBd3BoWVlsYTFpWkpYa1NqYkxoZXd6NHpta21EZ25VWkl2Z0NwaVhnZjM2bEJ5UzBsT2d3elRZWEF5VzhoLWVMaVZlS1c1QWlZWnNXS1ktUjJOdnd0V2xfOTlFVmpBbmp4QUtBcFp6RkNmbkxzci12anRvTlU?oc=5",
-   "published": "2026-12-07T22:49:46+00:00",
-   "summary": "GreenMatter Biotech Completes 80% BioLogiQ Acquisition; December 2 Shareholder Update Outlines the Company\u2019s Materials Platform and Business Priorities &nbsp;&nbsp; StreetInsider",
-   "kinds": [
-    "deal"
-   ]
-  },
-  {
-   "title": "Georgiamune Closes $95 Million Series B to Advance Cancer and Autoimmune Therapies",
-   "publisher": "citybiz",
-   "feed": "Google News: biotech Series B financing",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNNHljbTY5djlVYk1iUTRaQUhPMTRGZS1KbzAwTlI4ZTdkVDUtV1hPZXloYjNoXzN4bXdBOElZNFJQMXRPREUzYWhBekJMRzJJZ1YtbWM2NVc0aC00eXgxcTZ3M1JBSXFrbVdKVjFPZDJhTXZaTmRnTjE3ZHIxeFY1ZU9iaUZ2NFZLUnpaV055MDk4alc0UjE0aTNPR0JmZGN4bWlBZ181ZFJjWi1tWTdBdXlEQUhhYlQ2aW1rYg?oc=5",
-   "published": "2026-12-07T22:32:59+00:00",
-   "summary": "Georgiamune Closes $95 Million Series B to Advance Cancer and Autoimmune Therapies &nbsp;&nbsp; citybiz",
-   "kinds": [
-    "funding"
-   ]
-  },
-  {
-   "title": "Royalty Pharma plc (RPRX) Stock Price, News, Quote & History",
-   "publisher": "Yahoo! Finance Canada",
-   "feed": "Google News: pharma to acquire biotech per share",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1DejZIbkc4SUs2QktpRks4a2NYLW9MMXRuSmV5MU90T1RVZFZxSkFGRnpDVXBkY1JWbk1Ndk9RVU5rSWw1cldrNDZwSzF2YVo0b1E?oc=5",
-   "published": "2026-12-07T22:03:47+00:00",
-   "summary": "Royalty Pharma plc (RPRX) Stock Price, News, Quote & History &nbsp;&nbsp; Yahoo! Finance Canada",
-   "kinds": [
-    "deal"
-   ]
-  },
-  {
-   "title": "Purple Biotech prices $3.25M public offering",
-   "publisher": "TradingView",
-   "feed": "Google News: biotech Series C financing",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOUWdMb0pvbU15MGxtN3d5X0cyYXJWNVdpa3VKTWlPbzZpMkMyQ2daZ2pqZlNXYUxmQ2RWUG9lU1hJYVM3SVM3M1lVNTRJbk8wbTRzUjFVaVBZVHZKby1vR1FhUzJHaGt3VjRURkFmbVJzanRLeHZhTGIwblNhQkFiRElnUVc3cXFCOGJJSjk1Mmt1Qmdubmt4ZjRCeEQ5Zk1Na1JndzhXS2Nkdw?oc=5",
-   "published": "2026-12-07T21:34:06+00:00",
-   "summary": "Purple Biotech prices $3.25M public offering &nbsp;&nbsp; TradingView",
-   "kinds": [
-    "funding"
-   ]
-  },
-  {
-   "title": "Biotech raises \u00a327.7 million to scale production",
-   "publisher": "Bdaily",
-   "feed": "Google News: biotech raises million financing",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOX2JIZlhUYUEteHFSWVdEM0s4eW92OWltRG9uOUNFczZGdXZ1Y0t2OXVmdUw4Tlo2Wnktd1BmNTFqaUZDSzI3b0FnT2RhM1ZMRHJMdlp4bEQwUnZHYVUwbkRMZUM2U0JvdnBLVTU3cnBKOXphRlU2WVZ1THVfelc2UWNibGphbnNQTEptQUxyTXNVWUk?oc=5",
-   "published": "2026-12-07T20:47:54+00:00",
-   "summary": "Biotech raises \u00a327.7 million to scale production &nbsp;&nbsp; Bdaily",
-   "kinds": [
-    "funding"
-   ]
-  },
-  {
-   "title": "Purple Biotech Prices $3.25 Million Public Offering of ADSs and Warrants",
-   "publisher": "Quiver Quantitative",
-   "feed": "Google News: biotech Series C financing",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNM3JuN0dudDRwbVFVNmZJN1J0Z0dERXEyX0RtVGVMdVhJZUliVjNoYkNTOUVaUW1ZbjBlNS1RV3RxVjFtdnFDN25tN2plZUwtdURNbTk2Qm12aHlENjJIMHIyQ1dXeDhLX0pTTGxCQ3lIb2syb2otaFpXY1NvOUJNN1lrS29fdnVZRHlXeTNFcG9fLWdLMWZ6eGV2a2psQXhqQnJzd0MtSl9ycTA?oc=5",
-   "published": "2026-12-07T20:20:00+00:00",
-   "summary": "Purple Biotech Prices $3.25 Million Public Offering of ADSs and Warrants &nbsp;&nbsp; Quiver Quantitative",
-   "kinds": [
-    "funding"
-   ]
-  },
-  {
-   "title": "Purple Biotech Announces Pricing of 3.25 Million Public Offering",
-   "publisher": "Quantisnow",
-   "feed": "Google News: biotech IPO prices",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZjhWaFczVEJ2dXlXY2RQVThldnhtdEdXZm5oSm55cjZUTTZXajVCeDZiWE9vSU9zZ050X1ZBb09fYTFzQVNreHlRLWlmNkllQUh5SlNWNzhyS0k0RWVVaFlRVHgydS02MDY0bkFqWWwwOEtuaW01SjZNdzZaUFFMUndOTmpJVFFWV19hT1FtQXZVMkZOOWdrWUVtemhPZTc3dS1HdnhQOFdBUQ?oc=5",
-   "published": "2026-12-07T20:19:39+00:00",
-   "summary": "Purple Biotech Announces Pricing of 3.25 Million Public Offering &nbsp;&nbsp; Quantisnow",
-   "kinds": [
-    "funding"
-   ]
-  },
-  {
-   "title": "Purple Biotech prices $3.25M public offering of ADS shares",
-   "publisher": "StreetInsider",
-   "feed": "Google News: biotech IPO prices",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9nSlpsWmV0c1I3UEpvSEh1VjFTdEdqdk5UbTZucEM1RlRPNjE5YS1LTXVVT05oSDFTbUUyUmNhWXhRaTFiR1NYdi01cGcxOENvc1VsbGRMNEFTbWM5TE04ekl2bjFvMWR1NXM5bA?oc=5",
-   "published": "2026-12-07T20:10:00+00:00",
-   "summary": "Purple Biotech prices $3.25M public offering of ADS shares &nbsp;&nbsp; StreetInsider",
-   "kinds": [
-    "funding"
-   ]
-  },
-  {
-   "title": "Bionomic Secures \u20ac1.9M in Funding from Biotech Booster to Scale Biological Crop Protection Technology",
-   "publisher": "AgriBusiness Global",
-   "feed": "Google News: biotech Series A financing",
-   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPdS1fRW42NnFkNHYzVkFVaEdwMFkxd0JvTGoyeVhKSWR6MHBUUkp5aGdVMXI0bG9CWjhaNE95d3ZCYXRYT0JRSWVzV2ZaLXJ2VUtFTUIwVG9rYXVBcjVjZzZhd09IU2QxQnpoM1dtYnlEalFDMGxjRzJrLXRSdFB2UFlwVG83MjFEQ25UTTVQeVJ0MU51VnI3NmV0aG9YX1QwUUFfd1FRSUJ2UDF3dDBad2NBYjJIVFQxR0VmbExaNU4yQVhaa2FFem1ZbXdiNzBKU0NIU0JoaVhJS2hWbE1EUEhXOTd5aVHSAewBQVVfeXFMUDJtZUtOU05UdDl4el92dW1wNE9KMHV1TkxGeGdseWx6aXN3RzFXa0NsdlkwRWtPUDZiZUxZQnpLNHBiblRWNThHYzNXRFctYkJESzhLVGJYMVdBVzJJTGFCeUtWaTFnaTEwUHZ1VUNvcDFMQ3V0RVI0OFdfZTRiUjRocGZSaW1ncWNTVEFvek5xczhkZEIxVjRzMWZkM18zMmRVSktramEtSTZxVWRSU1U3dHZqYjQwME1LTnphT1Zhcm9CdUtqb0dlNVFJVG5SeWdiQ3VVaHh3dDlvUUgxUW9SbUJfTHItU0JQSDM?oc=5",
-   "published": "2026-12-07T17:57:00+00:00",
-   "summary": "Bionomic Secures \u20ac1.9M in Funding from Biotech Booster to Scale Biological Crop Protection Technology &nbsp;&nbsp; AgriBusiness Global",
-   "kinds": [
-    "funding"
-   ]
-  },
-  {
-   "title": "Preview Health Enters U.S. Market With Blood Test for Brain Biology, Raises A$1.8 Million",
-   "publisher": "Yahoo Finance",
-   "feed": "Google News: biotech raises million financing",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPNDZtWEpoa2tFUkJ6ZDZmdUJUNmNGSERlQnh5Z1hxUVBzRnJfN05Md1dLYzlSaHl6S2k5Nlc4OHV2ajFpdFp5TXhZT1lpckV1ZGNwUm55R1NELVZWVDVSb1k2SFl1LV9za1hQcGpHLWNBaWRucTFQZDc1Y2FBVzI4LXJfMWJCRThvVGZRNHQ1RllTeThudUE?oc=5",
-   "published": "2026-12-07T17:17:00+00:00",
-   "summary": "Preview Health Enters U.S. Market With Blood Test for Brain Biology, Raises A$1.8 Million &nbsp;&nbsp; Yahoo Finance",
-   "kinds": [
-    "funding"
-   ]
-  },
-  {
-   "title": "How Venture Funding Trends Could Impact CDMO Pipelines in 2027",
-   "publisher": "Contract Pharma",
-   "feed": "Google News: biotech Series A financing",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxORkJjR3cxaXRLblA1X3luUWNLNklDUURILTdlUGRYU1BCajFkcmdBVlBpUlMyWXFXOVh0QmpQRFRpN2xEOTBIQkd1OWJYbHdnWV8tXzlBZHZvbkxjb3NKSjI4S3plV1BWUUhWUHk1RVZ5QUNONGpYUTI5ZG9OaGNIN3JMR1VWaVlBZEktc25Valh3d1NUYWljNThtWFVBVDhqRHNhLVF2aEk?oc=5",
-   "published": "2026-12-07T16:21:06+00:00",
-   "summary": "How Venture Funding Trends Could Impact CDMO Pipelines in 2027 &nbsp;&nbsp; Contract Pharma",
-   "kinds": [
-    "funding"
-   ]
-  },
-  {
-   "title": "Zydus acquires Amgen\u2019s blockbuster platelet booster Nplate biosimilar",
-   "publisher": "ETPharma",
-   "feed": "Google News: pharma to acquire biotech per share",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPTzNLV3NqRTgtQmZ2WEEtMy0yS2ptTmlRTGMtY2VNQk5ITFhndmxocGR6VlFOdkVEVTBBdWVJTHNKei1sZmx4R3NQVEc0M2F4MENwbVlsWXNTRjVpeUE1aWlUMzZCTkFnQmdEWE5HbW4taHZwUUx1LXhHQWJuNXdzZm1yRkMyUTgtU0NnUmJldXlLSXFUSnlHVUMzR2Y1aGdua09yb2JoXzZvV3YyeGpsMDVjTElkdUliSWJwUl9wX3NrbEQxTl9SVkRyQkNsQ192ckJ4WW9CUVdpOE3SAeABQVVfeXFMT2RSUE10TmFDT0J5Uk44TjlsYXlIQ214NU5aMHFkM1RSZGkwTEttOE1BVXV2MEdaWXpuN0RoTjZNUnBWa0ZKNlFFVmdkUVphUUdCZFk1QVBWNGk2aThicG5GUnJncWE1Z3o1aFg1bWU5MUdVMzNSUTI5blU2VFcxM3BpQzlfS3A4YVBVcHBsM3hqZHBPUTV0SFBDd0k4RE85MHpjRFFPdmJmSFhHS2RGZUhuRlBwb0VtRkxTMTJpRGYtYkY2SFBWQlBpZE9KMXN4ZzFxVWp5RWdHTU42b1JBZ1E?oc=5",
-   "published": "2026-12-07T15:22:57+00:00",
-   "summary": "Zydus acquires Amgen\u2019s blockbuster platelet booster Nplate biosimilar &nbsp;&nbsp; ETPharma",
-   "kinds": [
-    "deal"
-   ]
-  },
-  {
-   "title": "New Biotech Fellowship Will Train Pennsylvania's Next Generation of CEOs through Partnership with Wharton Executive Education",
-   "publisher": "Wharton Newsroom",
-   "feed": "Google News: biotech raises million financing",
-   "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOTlp0YjRiUmJxMTQ1dUg0dTJlQzhuQmNSMDhGcFlWZW5xeGpvSFNfUFZ2V0VCWUtva0VfdU0zdHM4bWVDY09SR1IwN0UwRUFGY0Z2dWpTT0VjamNNQmFqNW92ak9aUWZVQVM4Vl9sRk54NmdCemhpbmtCdXV0YVJieFBmUW96WjRvUnIzRlNmRnZPWjZNVXd0X25Mekd6VW1WcVJlUGVTWHpDOTl6RmhudHJWaWNaWGRncGRVd3lZY1duVm9JV3FGY1Znclp1ZUt0NGVJZG9rTHc5a2tTV3FtaU5HclRqWGZkVGY5Q2JUOFNYa3JPdExnd3BuRHliSTQ1Rnd2SVVRaGhERms?oc=5",
-   "published": "2026-12-07T14:30:11+00:00",
-   "summary": "New Biotech Fellowship Will Train Pennsylvania's Next Generation of CEOs through Partnership with Wharton Executive Education &nbsp;&nbsp; Wharton Newsroom",
-   "kinds": [
-    "deal"
-   ]
-  },
-  {
-   "title": "Shilpa Biologicals Licenses Its First ADC Biosimilar to Crist\u00e1lia for Brazil, Latin America\u2019s Largest Pharma Market",
-   "publisher": "Business Wire",
-   "feed": "Google News: site:businesswire.com therapeutics license agreement OR acquisition OR financing",
-   "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOZ0d5YUx0R0ppMlVKZk1nZ3ZLa2JEX2xKQVJUVUo1TzNPckM5aTU2SnJza3Zjdkw4ZC1YRUpzRlo0RllaQUFkMDAta0h2ekJHdnhFY2dmamc0Nnk3bWNSSm1IUFZlOVJXd3pXWWE3QWdZd09PNmphM2kxcjVqMnhGOF9UT0Z1NXJwRlZ4V1V3M2VIUjN0YVVyekNlRmprNVAtZHZuOWY0UEZrM3BKMXRGX2pKdmJwYmRjMjRQWEgtcGY0VFN2Ml9FZGhQR1lMY1VFMUNNM1QwcmFtX19GNnJvLUxIRGJVb0l0ZENsWGNHYWhWSkl5dW0ySlJHUEMzQQ?oc=5",
-   "published": "2026-12-07T14:00:00+00:00",
-   "summary": "Shilpa Biologicals Licenses Its First ADC Biosimilar to Crist\u00e1lia for Brazil, Latin America\u2019s Largest Pharma Market &nbsp;&nbsp; Business Wire",
-   "kinds": [
-    "deal"
-   ]
-  },
-  {
-   "title": "ORYZON announces first patients enrolled in VIVALDI, a pilot collaborative study with CETLAM investigating iadademstat in newly diagnosed AML",
-   "publisher": "BioSpace",
-   "feed": "Google News: site:biospace.com deal OR acquisition OR financing",
-   "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNbUVJelA0ZlFabGVRUkE4Y2hneXNlYUhXdHJaamg4dEJueVdPUWVIeFBVWms4M2Rnd1F0bHc4STN5RDhMLVp5VkxwNGhLdmdTODI5bFptamlzMHFhSFhfaTg0SEFCOExya1NzWWtKZHd4LWFUQWtkZUZ2blJOeWZUa2xuQmVZTUdKWVlCYUQ3UjVvdGJ1aWQ5OFM1em5SSUFTckxzOE0yT3hmdGlsbFZYZnAxRlhILUNTc2xzckJCNTAyaGZJdGVWTU9OWDFZS1cyOWpsSzRwdkZGRmJHamFZNk4zcnNMempZdGJsS2tja2lXYkxkemYwLVNSMUlTcThXY3dzbWlHVUdIWFlq?oc=5",
-   "published": "2026-12-07T13:52:14+00:00",
-   "summary": "ORYZON announces first patients enrolled in VIVALDI, a pilot collaborative study with CETLAM investigating iadademstat in newly diagnosed AML &nbsp;&nbsp; BioSpace",
-   "kinds": [
-    "deal"
-   ]
-  },
-  {
-   "title": "Pharma Partner Turned Buyer Hands The Venture Collective An Early Exit",
-   "publisher": "Forbes",
-   "feed": "Google News: biotech Series B financing",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxONDVFc2NuMkhSSUoycFBZdldaZjJ4Tm1ubHFLWHd5Zjg4Q2R1WVlxazk2WW5IcDJEZWp6czVQbzNaUHVkV1Y2Vk9uZ0RRQmJsanlZMzh2dHAzSzY2OWpkYXNVWk41bVJGenlSSm1WdzFseVZzOGZqUGtpVTJxbjNSOW1Vc0h6SjVCWi1rb015RzBmX183QVpKcTBOd3V6RDNnMTdkMFFHb2RMOWlQU3FqeHdyT0tsZVFNZU9wNWxDNGU?oc=5",
-   "published": "2026-12-07T12:55:25+00:00",
-   "summary": "Pharma Partner Turned Buyer Hands The Venture Collective An Early Exit &nbsp;&nbsp; Forbes",
-   "kinds": [
-    "deal",
-    "funding"
-   ]
-  },
-  {
-   "title": "Boundless Bio Stockholders Approve Proposed Merger with Serapha Bio and All Related Proposals",
-   "publisher": "GlobeNewswire",
-   "feed": "Google News: site:globenewswire.com therapeutics license agreement OR acquisition OR financing",
-   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQaGxnSTItc2JsWVE4NVZ6RHJjeVhIWTI1ZjhEV1ZHUFpURldFYUdEeHhMajI2OXBnamhBU1NOYTI0ZjB0OE9UYUltcjFvZm5XcDhiaHphZ05SczZJcU0xSVR5aFpwZ3NqdHJBWEQwamk1REg0bVRraHIyM2NUcW9Yd043bUc0cjBRTlNldG5qajVMajRlc1ZlREtaY2M0UU5CQ1p5WVJrR3RsN19pUVhxUVdtLW9GbjBNVjdDRVBveHFhZjhuWF9tZ0hDYTJpRDhSRXdGU24zdllLSXA3UElSeFRpZlNUeERGX1dnb1dkLWNnTEw0a0VkTQ?oc=5",
-   "published": "2026-12-07T12:00:00+00:00",
-   "summary": "Boundless Bio Stockholders Approve Proposed Merger with Serapha Bio and All Related Proposals &nbsp;&nbsp; GlobeNewswire",
-   "kinds": [
-    "deal"
-   ]
-  },
-  {
-   "title": "Biotech firm raises \u00a327.7m to scale production and commercialisation",
-   "publisher": "TheBusinessDesk.com",
-   "feed": "Google News: biotech Series A financing",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNWDltdkxadEVYRTlzbHgzeUUxb1NaOFVmV0dkc1hZVXBoWUppQ1RzMkhjaUVNdzBubHVBaHRGbFpweDdkNGYwRHpLS2tuZmMtbEVUZEhvcVlTbGNzVDYyZWNNV2ZlZFJPNm9PaEYwaDhqTlJabjZ6LVVkQl9MSWdfckVoWU5rTThIMFFXTkQ0UkM0RHZOdUVNaE5LSjZVSUNvZHZEQTE2X0JXemZwLTQtZldhdE9xNWpVRUtQYXBkSQ?oc=5",
-   "published": "2026-12-07T11:03:10+00:00",
-   "summary": "Biotech firm raises \u00a327.7m to scale production and commercialisation &nbsp;&nbsp; TheBusinessDesk.com",
-   "kinds": [
-    "funding"
-   ]
-  },
-  {
-   "title": "Purple Biotech prices $3.25 million public offering for CAPTN-3 development",
-   "publisher": "scanx.trade",
-   "feed": "Google News: biotech IPO prices",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxON1huei11bVdsZHBsRnFhLUNpSE9RSy04Yjg3cFZ4NDlvcmxobFI3UHFRYTZhdExReDZTbUNBaV80NW9BcklfR2FkbDJ4ZF80ektrNjg3a3FVWWlwamgyajF6SEdBQ2pCdjBYOElaSFpHRXk0ZXBJclRPb1hpQTE4MWJ5MW8ybGF3SFJiTnNyRHJoVkNFSTlfM1g4R3ppa1RzZnozUERCeGxDcDdHTko0bllfa0NPZDJwbVFMX0Nn?oc=5",
-   "published": "2026-12-07T08:00:00+00:00",
-   "summary": "Purple Biotech prices $3.25 million public offering for CAPTN-3 development &nbsp;&nbsp; scanx.trade",
-   "kinds": [
-    "funding"
-   ]
-  },
-  {
-   "title": "13 Years After Its Founding, Cancer Diagnostics Firm PathnSitu Raises Rs 105 Crore in First Institutional Round",
-   "publisher": "https://ascendants.in/",
-   "feed": "Google News: biotech raises million financing",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPa3BES2NKRF81TlJrNkZJR3oxVWJIMW1CVDY1T1NaVGlPdnUxcldkYmwxXzkwSVFDeUpuSzNRT0xkNzN2eG5SOTRzS3ZIdTN4OUM2Q0VFa1A4R0dWN25pdDhGWVNhcl82MldGYVMtQVFpd0NDSXlqOFBnS3EwMUNiLVR0S1czOUhLTmxLMDluSUYwUQ?oc=5",
-   "published": "2026-12-07T05:23:36+00:00",
-   "summary": "13 Years After Its Founding, Cancer Diagnostics Firm PathnSitu Raises Rs 105 Crore in First Institutional Round &nbsp;&nbsp; https://ascendants.in/",
-   "kinds": [
-    "funding"
-   ]
-  },
-  {
-   "title": "Mother's Pharmaceutical pulls IPO a day before public subscription, eighth withdrawal this year",
-   "publisher": "\uba38\ub2c8\ud22c\ub370\uc774",
-   "feed": "Google News: pharma to acquire biotech per share",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAzd2Vsc0pZazY2ZG1LSkRjeU81ZHJaUmdjNDN4dUVxMXp3SkJZRzR4QWZNQlRmb25qQWx5SVdHZ2NjR0NXUFpBQlZBaTNRS2k0Z3NGQWh3ck9yT2p1bmgxQ0R5STZBOEFKS1R3OA?oc=5",
-   "published": "2026-12-07T05:06:38+00:00",
-   "summary": "Mother's Pharmaceutical pulls IPO a day before public subscription, eighth withdrawal this year &nbsp;&nbsp; \uba38\ub2c8\ud22c\ub370\uc774",
-   "kinds": [
-    "funding"
-   ]
-  },
-  {
-   "title": "South Korea's Mothers Pharmaceutical Withdraws KOSDAQ IPO, the Eighth This Year as Biotech Listing Chill Deepens",
-   "publisher": "BigGo Finance",
-   "feed": "Google News: biotech IPO prices",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9TWGpfRTFHRkFGV3FLVDZXSlo1N1E1UjZNelJuTmh2WlNXZ3BibkVsMHhwYnhGV2ZtY20wcmhRQU02eXpZdWJxUkFPNzJCMVlua3lER0ZNdU5kT1dYaGhjU1Q0UC1GX3RBT0hxWmRtd013S2RfN2c?oc=5",
-   "published": "2026-12-07T04:25:00+00:00",
-   "summary": "South Korea's Mothers Pharmaceutical Withdraws KOSDAQ IPO, the Eighth This Year as Biotech Listing Chill Deepens &nbsp;&nbsp; BigGo Finance",
-   "kinds": [
-    "funding"
    ]
   }
  ]
