@@ -1,7 +1,15 @@
 {
- "generated_at": "2026-12-15T15:35:44+00:00",
- "covers_since": "2026-12-13T15:35:44+00:00",
+ "generated_at": "2026-12-16T09:35:02+00:00",
+ "covers_since": "2026-12-14T09:35:02+00:00",
  "trials_checked": [
+  "NCT05646862-2026-11-13",
+  "NCT05946941-2026-11-18",
+  "NCT04634877-2026-11-20",
+  "NCT06585787-2026-11-24",
+  "NCT03815643-2026-11-24",
+  "NCT07103148-2026-11-28",
+  "NCT05438407-2026-11-30",
+  "NCT03148418-2026-11-30",
   "NCT07216079-2026-11-30",
   "NCT06170970-2026-12-01",
   "NCT06413433-2026-12-01",
@@ -23,47 +31,204 @@
   "NCT06126224-2026-12-09",
   "NCT05678673-2026-12-15",
   "NCT03595592-2026-12-15",
-  "NCT05503264-2026-12-16",
-  "NCT04413123-2026-12-20",
-  "NCT06698250-2026-12-31",
-  "NCT06239220-2026-12-31",
-  "NCT04255849-2026-12-31",
-  "NCT02320435-2026-12-31",
-  "NCT05894239-2026-12-31",
-  "NCT03804944-2026-12-31",
-  "NCT07654296-2026-12-31"
+  "NCT05503264-2026-12-16"
  ],
- "count": 44,
+ "count": 42,
  "items": [
   {
    "ticker": "BMY",
-   "title": "Bristol Myers Squibb\u2019s Milvexian misses primary endpoint in Phase 3 Librexia stroke trial",
-   "publisher": "Indian Pharma Post",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNZUVTUmFhcFBYWW9DOE1keURPYU5tV01nRER3ZmFtam9JNmVxWFZ4S2lkMzR0UnhDOXBJUGUwaG9RN2ZFb3RkNlBTXzJPNHd4QWFhdXlQZ20yWERrUTJkQTBCOTRMX1R6QTF0OXpCZ0tWenJFbW44RGtuajZHQWdCVnJJbzJiOWhRbWJfYzQ4b3VRX2Q0bXNIeDVsUzFhcXNGT2JidGotbExEeUxtSUNTSkZCYWV3OGpBeXg5Ykw0ZkZ3bnBoRjU5ZS1DYkrSAeIBQVVfeXFMTTUyUU9VQjFXT0JqYzZ6eFZzbmVpc3NYWEZpZlB5QUNUWjRadE5HX1BPUkI0ZHpTeUdTMjJ1UXF2YkVsOUs5bnpfSERZdzJSS2NfX2E2Sk9hdndfMU5Eem1aNVA5QktVZzNuZjNfLTFlSVFPSVg3NVlDMnh4MW1pNzkwbTBsOHR5bmNRd2JqT3hLaHFTUUtBWU9FQVgzNDdpRmRNaGpfajhhWFNraDBTRXRybU83T09yVVFsWDJKNzFwZGMzTGhDeVkzMmdFY1Z2Z2psOEE0ZXhySk1PYzF1ZlFXQQ?oc=5",
-   "published": "2026-12-15T05:29:44+00:00",
-   "news_date": "2026-12-15",
-   "type_guess": "Phase 3 readout",
-   "result_guess": "mixed",
+   "title": "Bristol Myers Squibb (BMY) Says Milvexian Trial Missed Primary Endpoint",
+   "publisher": "TradingView",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOZnNMTEdSZHlaU2pabXU0SDJJR0o3RDBGcVNWeWRaQlduYllCVUdfZUN0T25GWGJzMEFuZ1BQRks4ZGZDNzBlazBKeTljNW5FeG9iWm9mOHRrT1ZpOTIyRkdLNFFKZG9iT3BHTTJLUHQ1U2JNR0pSdW41MTI2WlJ4bndoZEluZnJtSHdmM0lPbmp5RmZ4TnplRFBaUnN4RjE4SER2TGdVWjJtRDVxRDVvMHBXZlc2NzlRN0V3SmtvTldaZm1ZMHk3ckZxSQ?oc=5",
+   "published": "2026-12-14T11:59:00+00:00",
+   "news_date": "2026-12-14",
+   "type_guess": "Trial readout",
+   "result_guess": "negative",
    "catalyst_id": "NCT05757869-2026-12-08",
    "found_by": "trial check",
-   "move_date": "intraday",
-   "move_pct": -1.84,
-   "close": 53.86
+   "move_date": "2026-12-14",
+   "move_pct": -8.4,
+   "close": 54.87
   },
   {
-   "ticker": "PFE",
-   "title": "Pfizer\u2019s ELREXFIO Meets Primary Endpoint and Outperforms Standard of Care in Phase 3 Study",
+   "ticker": "PRAX",
+   "title": "Praxis \u2018deeply disappointed\u2019 as FDA rejects epilepsy drug over trial design",
+   "publisher": "Fierce Biotech",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNZXR4U1RyVWJRZWtEN0w5UGxkZG5ieFlIVWtwa0ZDWWlUeWtXZFdCZWpxNlZ1RnN4Y1hNcXBYRVpQck5GcVdRdVo5LU5fandhOTNqWXk0UFdxODRvMFNVNi1MaTlEVjlCeF9sbEFlQTZENll1bXRmdXhFeEpFR0luR2FaeEM2R2d2NlJfZk81LXM0eTN5REZELUdOOW5EazI2SFdMTHY5bWpnSk9X?oc=5",
+   "published": "2026-12-16T08:50:51+00:00",
+   "news_date": "2026-12-16",
+   "type_guess": "CRL",
+   "result_guess": "negative",
+   "catalyst_id": null,
+   "found_by": "search: FDA approval biotech",
+   "move_date": "pending",
+   "move_pct": null,
+   "close": 363.1
+  },
+  {
+   "ticker": "GRAL",
+   "title": "Grail\u2019s Galleri gains FDA approval as first multi-cancer detection test",
+   "publisher": "Fierce Biotech",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZUZ2RVQ3d04yMlVYMmtGQWxQQlVENXMtTGd2cXRjVGlVWk5uYW5IQnNaaGd4TFhBd3NEMXVoYTlSenBmeHpTZzYxT2JMSmNEWDd5NVJqM2J5TWxkSFRVUWRJbFRnMkM3RXBrMVhsZ1NEVDhyN3RETXV1YlVLOWFXeTVxa0d6RlM1Q2x4bWxiRVBwR1BIQjRJYlNQRlRFTnhTa1hOeXZGajY?oc=5",
+   "published": "2026-12-16T08:06:04+00:00",
+   "news_date": "2026-12-16",
+   "type_guess": "FDA approval",
+   "result_guess": "positive",
+   "catalyst_id": null,
+   "found_by": "search: FDA approves",
+   "move_date": "pending",
+   "move_pct": null,
+   "close": 97.96
+  },
+  {
+   "ticker": "GRAL",
+   "title": "FDA approves Grail's blood test as first to detect multiple cancers",
+   "publisher": "FirstWord Pharma",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9WNkl5Yzk1QjJnOVdPcUljNUk2cEZIU0Vmem1RRFRrVC1EU2dRTGxueEtQOXZwc1laNU9qM1dGOUNkdTVrMHFOLXNXcmxnUHRtdDRz?oc=5",
+   "published": "2026-12-16T03:41:30+00:00",
+   "news_date": "2026-12-15",
+   "type_guess": "FDA approval",
+   "result_guess": "positive",
+   "catalyst_id": null,
+   "found_by": "search: FDA approves",
+   "move_date": "pending",
+   "move_pct": null,
+   "close": 97.96
+  },
+  {
+   "ticker": "ANNX",
+   "title": "Annexon Announces Vonaprument Phase 3 ARCHER II Trial in Geographic Atrophy Continues to Month 24 Primary Endpoint",
    "publisher": "BioSpace",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQbFJJLVczczVsdGdaZlRwSHBiUUtqZ21Pbl9vaTQ0Qk8xQ3VXeFdwazRqS2huUXVMUDVCN1gzSlBkWmZ5Q2c0dnc1bFo1S0tVcHJ0TEtJZUNhRkJWdXNqTXUzRzJteERXb2RBbldIbHpDN2JwSU52a0tCVGc2ZjF3dFRXcG1DZHIwUmh4N2t0c1oybV81WmJCNWFieWRKbHl0ZF9DS0RGTHptR01pbml0dUhDdk4yWXFlV08wUnU2VTk5a0NZaElHNw?oc=5",
-   "published": "2026-12-15T14:52:48+00:00",
+   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQSFowU3ptQWJGOXd0dEJOSEpWUzJhMm9VemRJWnZmLW1jSmllSEppWGEybHdsWkRpelFRMFpocFhubzBnUDZpWGsyekpERTJBaGt5ZTJQSUZBVzhBQVpvX0MyVnlyZzFtc2UxUHM1bFp4eHk0NEJiVEpEcjc2OEhBVlg4dHJGc0lZWTMyaFM0cTNRcUMzWDg1QnZrRHBDWjdVZmplZUhSTURnTE1XbzhncC1Vd2FURXI2WnNKWG1BckV0QXg3NXRvRTVuN2pDa1BDZEpzOFRzTXFyZjZIV3ZfMXVhU244Tl84TXc?oc=5",
+   "published": "2026-12-16T02:06:25+00:00",
    "news_date": "2026-12-15",
    "type_guess": "Phase 3 readout",
    "result_guess": "mixed",
    "catalyst_id": null,
    "found_by": "search: site:biospace.com Phase 3 results",
-   "move_date": "intraday",
-   "move_pct": -4.35,
-   "close": 26.75
+   "move_date": "pending",
+   "move_pct": null,
+   "close": 2.84
+  },
+  {
+   "ticker": "IRON",
+   "title": "Disc Medicine Presents Positive Data from Bitopertin Phase 3 APOLLO Trial at 68th American Society of Hematology (ASH) Annual Meeting",
+   "publisher": "BioSpace",
+   "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNWWRNRXFnaHJreThnejk5bHd0VU5mWTVlOGpaR2VFazVvMjR4Nk9uR2FnY3AxeVlQSGwyMlBtTldoMGVQWlJielZZbWJ5eGdoRGxCemtoYi15dWsyMUZGZVNrRUJjYzBtM0UwQ3hCLWxNNGQ2VzdiVkFFWVFYM3V6d0lIMENxVEk2Q1kta2NoUEU4YXBQaE1KUUhrOGFrY24yZzFDN3hkQzRmeFVPVlQyTmw3TVloTFljTGR4X3JURWNfTGw2VkdXREkwLXJ1Rk45U2xSTEkzMDRsZElnTXZBaHA2aDhocExRZmtKbV92NVkxanRPX2U0ek5WaFl1QUhy?oc=5",
+   "published": "2026-12-16T01:08:16+00:00",
+   "news_date": "2026-12-15",
+   "type_guess": "Phase 3 readout",
+   "result_guess": "positive",
+   "catalyst_id": null,
+   "found_by": "search: site:biospace.com Phase 3 results",
+   "move_date": "pending",
+   "move_pct": null,
+   "close": 81.96
+  },
+  {
+   "ticker": "PRAX",
+   "title": "US FDA declines to approve Praxis' epilepsy drug",
+   "publisher": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOOGVrTy1NUkhyTVctei01eTRRNXNVdVNCX2g5X0hFSWN6YkthcnNjQkE3YksxZVVxMk9yOUZxbzRlWml5R0ZRUDcybWhDYnlaeTdYb255Si1mZmNobzBjZTlIdEZWX3lEYUxTRXJOTzNiWVJ6YW91cS1HSU1tVVl1dUlVN0hIX05aM3lfbnJrWTZaVGUySHp2TnV0ODFFUQ?oc=5",
+   "published": "2026-12-15T23:41:06+00:00",
+   "news_date": "2026-12-15",
+   "type_guess": "CRL",
+   "result_guess": "negative",
+   "catalyst_id": null,
+   "found_by": "search: complete response letter FDA",
+   "move_date": "pending",
+   "move_pct": null,
+   "close": 363.1
+  },
+  {
+   "ticker": "GRAL",
+   "title": "FDA approves Grail's multicancer blood test",
+   "publisher": "NPR",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNYjRmajRUbXl5MGY2OUhEN3NTeG4xVHhNZkg5OXJHdG5ZcFI5VlBURE1wajBiVGUzVGtSdmt6SnQxVm5DYWFXNjVuWWM3cG8xbmNKc0tudjMwLUJsTEMwMHBSOVlpWW1yNFRtR0NXVDZvaDFyTzk3aXpqUzhWajZRYnRHQ1hMSGp3Z2YwV2NoOUU?oc=5",
+   "published": "2026-12-15T22:07:00+00:00",
+   "news_date": "2026-12-15",
+   "type_guess": "FDA approval",
+   "result_guess": "positive",
+   "catalyst_id": null,
+   "found_by": "search: FDA approves",
+   "move_date": "pending",
+   "move_pct": null,
+   "close": 97.96
+  },
+  {
+   "ticker": "NVS",
+   "title": "Recon: FDA approves Novartis\u2019 Khondaya for Sj\u00f6gren\u2019s; Capricor sheds CEO, 45% of workforce",
+   "publisher": "RAPS",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPRFAtU2dob2VMWDh6QWwyVlhWOWZ2aHdpVzkzMGtmVEZYUlNhQzY2OGJsazd3cFR4TE91dmZoNlREdVZNSkdEMTdzUjVib0hONUhCSWF0V0s5RHJGVGNPRFhid2NSUFA2dU96NGhNZU13UHJCaWQzUmlNa2x6MkROVDVzS0drcWdvMVpGLXJ2MktiOXIyU0wzSGRodV9ndTNETUd4c1d0UXlVQW8zclBoNEdwMmxzcFY4YlJyRg?oc=5",
+   "published": "2026-12-15T21:19:00+00:00",
+   "news_date": "2026-12-15",
+   "type_guess": "FDA approval",
+   "result_guess": "positive",
+   "catalyst_id": null,
+   "found_by": "search: FDA approves",
+   "move_date": "pending",
+   "move_pct": null,
+   "close": 149.52
+  },
+  {
+   "ticker": "NVS",
+   "title": "FDA approves Novartis\u2019 targeted Sj\u00f6gren\u2019s disease treatment",
+   "publisher": "Endpoints News",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTDN4WlI5c3ZXX1ZfVUd1OEd3dDZPeTlIdFlQN3Z5dERBcWpncFBJT2lXUk4tZ3ZvNGhhXzNWTkxoMnltdEYtX0RhNkkwaUZBS0p5cmgwcnl3ZHRsNXZ6WU1qNmh1elViNDhsZUFxUFQ1eXBUcUE1YXhaeHdMZ1dCd2lqWTR3Q2Iy?oc=5",
+   "published": "2026-12-15T19:50:00+00:00",
+   "news_date": "2026-12-15",
+   "type_guess": "FDA approval",
+   "result_guess": "positive",
+   "catalyst_id": null,
+   "found_by": "search: FDA approves",
+   "move_date": "pending",
+   "move_pct": null,
+   "close": 149.52
+  },
+  {
+   "ticker": "IRON",
+   "title": "Disc Medicine Presents Positive Data from Bitopertin Phase 3 APOLLO...",
+   "publisher": "Quantisnow",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOWHNGb1pJTmxpdHhpbE9VM1NYMXNJX1Jfb1l1bG1KRDNTS0F2cmVMaVppRlAwWXZ0YUdzc1lZZEloRzdJV1dCNkVqd0JQYVlLRXdSc3V1ZFFGUEhra1NXU1VJSzVOUEFUZmRWcWJOcjEwSUQyV2hkM1ByMjlKd3oyMnpvTjdRZHR1S2haMC11YkxKRjUxTXRjaU9VVzNhM0E0YXpPWHlzMmVpS0k2Z01j?oc=5",
+   "published": "2026-12-15T19:42:32+00:00",
+   "news_date": "2026-12-15",
+   "type_guess": "Phase 3 readout",
+   "result_guess": "positive",
+   "catalyst_id": null,
+   "found_by": "search: Phase 3 trial met primary endpoint",
+   "move_date": "pending",
+   "move_pct": null,
+   "close": 81.96
+  },
+  {
+   "ticker": "GRAL",
+   "title": "The FDA gave its first approval for a blood test that can screen for dozens of cancers.\n\nThe Galleri test, which developer Grail said screens for signs of around 100 cancer types and subtypes, was approved for adults age 50 and older. https://wapo.st/4tZxgtH",
+   "publisher": "Facebook",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQT0dBdVBlMTd0YXRsaFNrTDZGY1RFUVNIT2NvTV9IOFNnaU5LSW5obGozY1p1Tzh5bGtlZlUzYjhDdmM2dXU4bXUwc05hZWVDQkVqRG5iNW9scWIxTEZRdHNUdHFmanhXWGhXa1BKUlBudllRUnhZZFdETWxycWNBS2xFdndfS1hiUEk2X0Z2V2otSUN6RFlSMXM2TzVRUWtWM2MyTmtRQl9qTm0tY01kZVdOcDRycVF1UlgxRl95N05CWkVPZkVabWdYWWtFdFJEMlVxWjI4TzhNX0p5N0E?oc=5",
+   "published": "2026-12-15T19:15:04+00:00",
+   "news_date": "2026-12-15",
+   "type_guess": "FDA approval",
+   "result_guess": "positive",
+   "catalyst_id": null,
+   "found_by": "search: FDA approval biotech",
+   "move_date": "pending",
+   "move_pct": null,
+   "close": 97.96
+  },
+  {
+   "ticker": "PFE",
+   "title": "Pfizer\u2019s ELREXFIO Meets Primary Endpoint and Outperforms Standard of Care in Phase 3 Study",
+   "publisher": "Quantisnow",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQM0w4Tk8wdExmc3VQU3ZYZkQtLVJGYUI5Y2NoQU5DTzVRRkJ5a1dBMHI2Q0lPX19xa3ItSzhvcXJUZlY3aGExWjlOeUU4T3NpdnBzT3kweEU1V1dBTll1TXh3V2liT2dLMGFpMnR5Tm5qSEVYMUQxNnM1YUZDa2p6eFJabjhUTkxWMW5VUUc3VnprcjNmWDk1MWowdDgzX0U2RTRod0tQSl91TnlHMDBsYlZuT2lFdw?oc=5",
+   "published": "2026-12-15T15:13:29+00:00",
+   "news_date": "2026-12-15",
+   "type_guess": "Phase 3 readout",
+   "result_guess": "mixed",
+   "catalyst_id": null,
+   "found_by": "search: Phase 3 trial met primary endpoint",
+   "move_date": "pending",
+   "move_pct": null,
+   "close": 27.96
   },
   {
    "ticker": "MRK",
@@ -76,54 +241,24 @@
    "result_guess": "mixed",
    "catalyst_id": null,
    "found_by": "search: Phase 3 topline results",
-   "move_date": "intraday",
-   "move_pct": -2.4,
-   "close": 135.65
-  },
-  {
-   "ticker": "RLAY",
-   "title": "Relay Therapeutics Outlines Accelerated FDA Approval Path For Zovegalisib in Rare Vascular Conditions",
-   "publisher": "AOL.com",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNc3A2LXJfY1FHTnlCcmFOQmdSTDRSVUFVazkxbmJqZGR6Q2dkeWZjLTJlcHNCNXB1cFpqUnNtZ19GZElia0QtYU52TjR2MjhUeHYzWEIzYmltMmNjSVM0aTU2aDZYbThxZmQ4QU9YbHdGelZQbGdtNmRzeThsbHBMVFFCYmZKcE5WcVp5ekNsTFE?oc=5",
-   "published": "2026-12-15T14:33:49+00:00",
-   "news_date": "2026-12-15",
-   "type_guess": "FDA approval",
-   "result_guess": "positive",
-   "catalyst_id": null,
-   "found_by": "search: FDA approves",
-   "move_date": "intraday",
-   "move_pct": 17.19,
-   "close": 22.94
-  },
-  {
-   "ticker": "NVS",
-   "title": "Novartis' Khondaya drug gets FDA approval to treat Sj\u00f6gren's in adults",
-   "publisher": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNLWJRcXNFcHFFRmRkdnZHQ2Q5dGJkVjU2VndiNFNMdGNyWHBSdmwyVzJPSXR6Q1R0QW1qSmRKbjVUXzBBM0Ywa2dobWo0TGxqVVlFRE9BMDhZM0NKSHh3ejJNVE94MTFxOUR4aFAtZ1NzdnpKNWhZUkdEdzRveFNQXzJRVl9TQzZCQ1AwTTk1b255M3VvNmFYUE1MVlFLVU9Jei0ydzE1bVF0bEJxWWhwN2lXU1pPYjFrNFpMQVpIRHZ5djRKTDhtaElaNzdJQQ?oc=5",
-   "published": "2026-12-15T13:43:23+00:00",
-   "news_date": "2026-12-15",
-   "type_guess": "FDA approval",
-   "result_guess": "positive",
-   "catalyst_id": null,
-   "found_by": "search: FDA approves",
-   "move_date": "intraday",
-   "move_pct": -0.27,
-   "close": 149.12
+   "move_date": "pending",
+   "move_pct": null,
+   "close": 138.99
   },
   {
    "ticker": "NVS",
    "title": "Novartis wins FDA approval for Khondaya",
    "publisher": "The Pharma Letter",
    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRV85OEJsaXJjaFlyTFpCUlozUWtHTXJhM3hwMmxITnlvd2dnNlpEV2VTZDhDOE1EM0JrRUFKNkhPMDhXbWRUbUlNeXZvMTdGSFlwZlRwNWR0NTVLYTNhZndvY0lwUzJRM0NseHhLZEwwcklyWWVOOWpQcXFfbGFNdFpiMm5KNDVSWHhMLQ?oc=5",
-   "published": "2026-12-15T13:40:35+00:00",
+   "published": "2026-12-15T13:40:21+00:00",
    "news_date": "2026-12-15",
    "type_guess": "FDA approval",
    "result_guess": "positive",
    "catalyst_id": null,
    "found_by": "search: FDA approval biotech",
-   "move_date": "intraday",
-   "move_pct": -0.27,
-   "close": 149.12
+   "move_date": "pending",
+   "move_pct": null,
+   "close": 149.52
   },
   {
    "ticker": "NVS",
@@ -136,54 +271,9 @@
    "result_guess": "positive",
    "catalyst_id": null,
    "found_by": "search: site:biospace.com Phase 3 results",
-   "move_date": "intraday",
-   "move_pct": -0.27,
-   "close": 149.12
-  },
-  {
-   "ticker": "NVS",
-   "title": "FDA approves Novartis' Khondaya as first targeted Sj\u00f6gren's disease drug",
-   "publisher": "MLQ.ai",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQbHN1WTFreWdXNDh4TTA1R3M1MG9nQ2l6eExvcTNYNDRBLUxZM0FHNTdLTmNTcWxySFJKVThJNHRaNndEdUdtWS1tMjVWRmNUQlNRSWR4TmVPZEdIcDFfcXBQVFJ1R1RidkNzTDFCazAzX3B4QjY1MHRPQzJRbkoyTU9nMDRxb2JvZk53M1BJZTJzdV9sMGc?oc=5",
-   "published": "2026-12-15T12:29:05+00:00",
-   "news_date": "2026-12-15",
-   "type_guess": "FDA approval",
-   "result_guess": "positive",
-   "catalyst_id": null,
-   "found_by": "search: FDA approves",
-   "move_date": "intraday",
-   "move_pct": -0.27,
-   "close": 149.12
-  },
-  {
-   "ticker": "NVS",
-   "title": "FDA approves Novartis' Khondaya as first targeted Sj\u00f6gren's treatment",
-   "publisher": "FirstWord Pharma",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5DTEFadXFlRFpDb2ZraTVJNDQ1RURVWUg2MHhUQnAza3hZak9QWTd2M2tzQzN3Nzl6N0U2WW1zTDFSS0p1aGFTNncwOVp4dVpFX0FR?oc=5",
-   "published": "2026-12-15T12:03:16+00:00",
-   "news_date": "2026-12-15",
-   "type_guess": "FDA approval",
-   "result_guess": "positive",
-   "catalyst_id": null,
-   "found_by": "search: FDA approves",
-   "move_date": "intraday",
-   "move_pct": -0.27,
-   "close": 149.12
-  },
-  {
-   "ticker": "NVS",
-   "title": "FDA Approves Novartis Khondaya for Severe Sj\u00f6gren's Disease",
-   "publisher": "kalkine.com",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQcjBkd1FZSldyV0I4dmtFemMwZk5rLXRMX01JYV9KaGJCTUtlcGFzTzVna1l0S3hNNVk1Tkc2Y1FEczJoVDl4YW41VUozZkFmRTNFZkZSNEN2aENydzNDY19VcGYyZUlEdlpiOFVZYlBUQmhqSVhndHpNdW9VQVJ1MUpjTjBzQ1JJbjVwdkROM2ZPdFlGdmtvc1FNZ3FlZw?oc=5",
-   "published": "2026-12-15T11:11:36+00:00",
-   "news_date": "2026-12-15",
-   "type_guess": "FDA approval",
-   "result_guess": "positive",
-   "catalyst_id": null,
-   "found_by": "search: FDA approves",
-   "move_date": "intraday",
-   "move_pct": -0.27,
-   "close": 149.12
+   "move_date": "pending",
+   "move_pct": null,
+   "close": 149.52
   },
   {
    "ticker": "RLAY",
@@ -196,24 +286,9 @@
    "result_guess": "positive",
    "catalyst_id": null,
    "found_by": "search: FDA approval biotech",
-   "move_date": "intraday",
-   "move_pct": 17.19,
-   "close": 22.94
-  },
-  {
-   "ticker": "NVS",
-   "title": "Novartis stock in focus as FDA approves Khondaya for Sj\u00f6gren's",
-   "publisher": "AD HOC NEWS",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNYnVSME01cHlBWmZNRlJUT3hvTWhNLThhWmtnWTF6REgwM2hhamRnRkdmT2ppNWxGX0JDS2U2VVZMU1BlRjk4U0ZwRmxCaWc1WHltZXdjOElUbXZMQWQ5QnJ2aVJBMkVveUs4YmpzUDVDdl9TRmR5NVpJbFNpelI5Y2pBRjFjalhMVzF3c0FqWk92U2FFMmpWYlY0bUxXWUpteVlaSWNWLVhRenZ1MnN4Vl9PSGFpYWwtcndJc2t6ZmNmdDBL?oc=5",
-   "published": "2026-12-15T10:41:55+00:00",
-   "news_date": "2026-12-15",
-   "type_guess": "FDA approval",
-   "result_guess": "positive",
-   "catalyst_id": null,
-   "found_by": "search: FDA approves",
-   "move_date": "intraday",
-   "move_pct": -0.27,
-   "close": 149.12
+   "move_date": "pending",
+   "move_pct": null,
+   "close": 19.58
   },
   {
    "ticker": "ABBV",
@@ -226,24 +301,9 @@
    "result_guess": "mixed",
    "catalyst_id": null,
    "found_by": "search: Phase 3 trial met primary endpoint",
-   "move_date": "intraday",
-   "move_pct": -0.94,
-   "close": 283.88
-  },
-  {
-   "ticker": "BMRN",
-   "title": "FDA approves BioMarin's Pombiliti plus Opfolda for adolescents with late-onset Pompe",
-   "publisher": "AllSci",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxONHoxcExkT1lXZzRheDMyYkNJaUJuczB2enJpa1QtaE51UHZ4NTdNcEpzME5JcTJrb3JtTnZiT3ZBanZuSEEyb3FCT1hBZkllMHR2dW42VjIyZnFaQXhXY1VTODhMdm55MGdZN3dGX2FNRk51TDU0TmVRUk94cV9qcTNLbXBqdGQ0?oc=5",
-   "published": "2026-12-15T10:17:38+00:00",
-   "news_date": "2026-12-15",
-   "type_guess": "FDA approval",
-   "result_guess": "positive",
-   "catalyst_id": null,
-   "found_by": "search: FDA approves",
-   "move_date": "intraday",
-   "move_pct": -1.05,
-   "close": 67.55
+   "move_date": "pending",
+   "move_pct": null,
+   "close": 286.58
   },
   {
    "ticker": "NVS",
@@ -255,10 +315,25 @@
    "type_guess": "FDA approval",
    "result_guess": "positive",
    "catalyst_id": null,
-   "found_by": "search: FDA approves",
-   "move_date": "intraday",
-   "move_pct": -0.27,
-   "close": 149.12
+   "found_by": "search: FDA approval biotech",
+   "move_date": "pending",
+   "move_pct": null,
+   "close": 149.52
+  },
+  {
+   "ticker": "BMY",
+   "title": "Bristol Myers Squibb\u2019s Milvexian misses primary endpoint in Phase 3 Librexia stroke trial",
+   "publisher": "Indian Pharma Post",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNZUVTUmFhcFBYWW9DOE1keURPYU5tV01nRER3ZmFtam9JNmVxWFZ4S2lkMzR0UnhDOXBJUGUwaG9RN2ZFb3RkNlBTXzJPNHd4QWFhdXlQZ20yWERrUTJkQTBCOTRMX1R6QTF0OXpCZ0tWenJFbW44RGtuajZHQWdCVnJJbzJiOWhRbWJfYzQ4b3VRX2Q0bXNIeDVsUzFhcXNGT2JidGotbExEeUxtSUNTSkZCYWV3OGpBeXg5Ykw0ZkZ3bnBoRjU5ZS1DYkrSAeIBQVVfeXFMTTUyUU9VQjFXT0JqYzZ6eFZzbmVpc3NYWEZpZlB5QUNUWjRadE5HX1BPUkI0ZHpTeUdTMjJ1UXF2YkVsOUs5bnpfSERZdzJSS2NfX2E2Sk9hdndfMU5Eem1aNVA5QktVZzNuZjNfLTFlSVFPSVg3NVlDMnh4MW1pNzkwbTBsOHR5bmNRd2JqT3hLaHFTUUtBWU9FQVgzNDdpRmRNaGpfajhhWFNraDBTRXRybU83T09yVVFsWDJKNzFwZGMzTGhDeVkzMmdFY1Z2Z2psOEE0ZXhySk1PYzF1ZlFXQQ?oc=5",
+   "published": "2026-12-15T05:29:44+00:00",
+   "news_date": "2026-12-15",
+   "type_guess": "Phase 3 readout",
+   "result_guess": "mixed",
+   "catalyst_id": null,
+   "found_by": "search: Phase 3 did not meet primary endpoint",
+   "move_date": "pending",
+   "move_pct": null,
+   "close": 54.87
   },
   {
    "ticker": "JNJ",
@@ -271,9 +346,39 @@
    "result_guess": "mixed",
    "catalyst_id": null,
    "found_by": "search: Phase 2b results primary endpoint",
-   "move_date": "intraday",
-   "move_pct": -1.44,
-   "close": 255.8
+   "move_date": "pending",
+   "move_pct": null,
+   "close": 259.54
+  },
+  {
+   "ticker": "AMGN",
+   "title": "Amgen hits primary endpoint in Sj\u00f6gren's Phase 3 trial",
+   "publisher": "scanx.trade",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPYWNvdVk1NzlrdFc2aVhFeVVrdTFQOVF3Z0djU2dtQzRNemlJdGN6cWVobmhLQnhiWl92RjVwa0V0RG1FZVFWdkZiQm1ZU0c2Z0FqMFZ1RTlJTFUzT3JwbTNDTXJsSXktYURqR1dOVlhDUnFWZUZYc0pVNXdHZDhJT2wzdGwzcGk4d2hkZUNpcGVmOEJEaThZODJoZzltTS1wSHcxYjdob3ZqT2FZ?oc=5",
+   "published": "2026-12-15T02:19:29+00:00",
+   "news_date": "2026-12-14",
+   "type_guess": "Phase 3 readout",
+   "result_guess": "mixed",
+   "catalyst_id": null,
+   "found_by": "search: Phase 3 topline results",
+   "move_date": "pending",
+   "move_pct": null,
+   "close": 474.83
+  },
+  {
+   "ticker": "INCY",
+   "title": "Incyte secures EU approval for Povofortay in hidradenitis suppurativa",
+   "publisher": "scanx.trade",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQV0hWcU83aEZnWnZYVUxDSjRUakpvSXd4WEJZR1JpY2djMWdPNDMxcTBHaEtpLUhlWXljdXRONTNGdmRqd1lMVmpwbXVOUG16QUlEZC1vcGpxUW9OTkRVTGhsRWRocnR3RldZNDJvLURNU1BIMG56by1SZUJCek5tMjd0ZnpzT0JOOWJUbFJ2aGpYQ0R4YmJFVDFuWWNMNnctSDI3Y1JCcFZ3MjU4enpkQlBzUEk0dU5ZcXJN?oc=5",
+   "published": "2026-12-14T23:06:03+00:00",
+   "news_date": "2026-12-14",
+   "type_guess": "FDA approval",
+   "result_guess": "positive",
+   "catalyst_id": null,
+   "found_by": "search: Phase 3 trial met primary endpoint",
+   "move_date": "pending",
+   "move_pct": null,
+   "close": 123.46
   },
   {
    "ticker": "VNDA",
@@ -286,24 +391,9 @@
    "result_guess": "negative",
    "catalyst_id": null,
    "found_by": "search: complete response letter FDA",
-   "move_date": "intraday",
-   "move_pct": -0.14,
-   "close": 5.19
-  },
-  {
-   "ticker": "RLAY",
-   "title": "Relay touts plan for accelerated approval of vascular anomalies drug, shares data update",
-   "publisher": "Endpoints News",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPV2U3ckdWMl9vTS10enk1cl9PX3dnYzRtblB0Z2tYUjhuRHZfdlZiYzZ1azBNNkc2Zk9kWGZNWnRhUllkeV9YeTNyZVh4LUhzVjktUXhUZzNCRW5zUmJiMmRnZS1pSGhCcGdnN1EwRlNGOWtBLXo3S0pGWjdwcXp5bkRVSW9kMWxCTTRGLThkQ1ZYUDcwcl93SGVyS2NVeU0?oc=5",
-   "published": "2026-12-14T21:00:00+00:00",
-   "news_date": "2026-12-14",
-   "type_guess": "FDA approval",
-   "result_guess": "positive",
-   "catalyst_id": null,
-   "found_by": "search: FDA approval biotech",
-   "move_date": "intraday",
-   "move_pct": 17.15,
-   "close": 22.94
+   "move_date": "pending",
+   "move_pct": null,
+   "close": 5.2
   },
   {
    "ticker": "INCY",
@@ -315,10 +405,10 @@
    "type_guess": "Phase 3 readout",
    "result_guess": "mixed",
    "catalyst_id": null,
-   "found_by": "search: Phase 2b results primary endpoint",
+   "found_by": "search: Phase 3 topline results",
    "move_date": "2026-12-14",
    "move_pct": 5.9,
-   "close": 119.87
+   "close": 123.46
   },
   {
    "ticker": "VNDA",
@@ -333,7 +423,7 @@
    "found_by": "search: complete response letter FDA",
    "move_date": "2026-12-14",
    "move_pct": -10.65,
-   "close": 5.19
+   "close": 5.2
   },
   {
    "ticker": "REGN",
@@ -348,7 +438,7 @@
    "found_by": "search: Phase 2b results primary endpoint",
    "move_date": "2026-12-14",
    "move_pct": -0.64,
-   "close": 1025.84
+   "close": 1034.47
   },
   {
    "ticker": "SRPT",
@@ -363,22 +453,7 @@
    "found_by": "search: complete response letter FDA",
    "move_date": "2026-12-14",
    "move_pct": -7.49,
-   "close": 13.29
-  },
-  {
-   "ticker": "VNDA",
-   "title": "Vanda Pharmaceuticals stock falls after FDA rejects QUIMILZA over manufacturing",
-   "publisher": "Investing.com Australia",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOY0ZHZWtVc1cyYUdfdkgwc3Bva2xnOW16UGNJdkdzRzRfTV9vZzZjSHZqaEpGUHRoa1dMdnpIclhsSWxCUWpYQzFNV3g1LXJDUHlBSjY5SkFzVG1KT1kxMWtxemxvOWRSWGx2TmJfV2lwRGZtTFVJQVZXR3dDbjdGTmMtZnllTGJLYWdKN3RiaVZUeXBGY1c0LUhRbXZHb3FLZnZKWDRjUUJMUllfT0ZJMXVCNUdTVUdleTJab2ktX2VDUTNLQ2dpZnNIejdmdWpG?oc=5",
-   "published": "2026-12-14T15:24:55+00:00",
-   "news_date": "2026-12-14",
-   "type_guess": "CRL",
-   "result_guess": "negative",
-   "catalyst_id": null,
-   "found_by": "search: complete response letter FDA",
-   "move_date": "2026-12-14",
-   "move_pct": -10.65,
-   "close": 5.19
+   "close": 12.97
   },
   {
    "ticker": "VNDA",
@@ -393,7 +468,7 @@
    "found_by": "search: complete response letter FDA",
    "move_date": "2026-12-14",
    "move_pct": -10.65,
-   "close": 5.19
+   "close": 5.2
   },
   {
    "ticker": "CRVS",
@@ -408,7 +483,7 @@
    "found_by": "search: site:biospace.com Phase 3 results",
    "move_date": "2026-12-14",
    "move_pct": 2.2,
-   "close": 10.95
+   "close": 11.15
   },
   {
    "ticker": "VNDA",
@@ -423,22 +498,7 @@
    "found_by": "search: complete response letter FDA",
    "move_date": "2026-12-14",
    "move_pct": -10.65,
-   "close": 5.19
-  },
-  {
-   "ticker": "SRPT",
-   "title": "Sarepta Announces New Clinical Data from Multiple Ascending Dose Studies of Investigational Treatments for FSHD1 and DM1",
-   "publisher": "BioSpace",
-   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPWEctQVV0MHpvamNaZ1Q1Z3RENk11YjBVZ2h3c2VKS3lGQllOUThGbkdiSjdpR05UVDBLckhub2JpZmY0am52aTNTdVFSS1NpU1k2d3o4dU5OS2hUbGJKZnMycjBQVWh6dklGOFVSNTlzQlB5QVVBTk5qeGxvUThpOF9ZZHhoSWlENUJPN0xNRXlHSzR1ZWg4TkpoYVlPWngwVG5HTXRSSGNqY0EzZVpMVG9PYi0yZXF2bks4TWNNRlRTaENRcEk3N3k5WEFtMmc2UVNXU09RallSWnhweWh2R3gxazAzOFBFWWkzNUpUUm92Zw?oc=5",
-   "published": "2026-12-14T14:18:35+00:00",
-   "news_date": "2026-12-14",
-   "type_guess": "Trial readout",
-   "result_guess": "mixed",
-   "catalyst_id": null,
-   "found_by": "search: site:biospace.com Phase 3 results",
-   "move_date": "2026-12-14",
-   "move_pct": -7.49,
-   "close": 13.29
+   "close": 5.2
   },
   {
    "ticker": "CAPR",
@@ -453,7 +513,7 @@
    "found_by": "search: complete response letter FDA",
    "move_date": "2026-12-14",
    "move_pct": 2.09,
-   "close": 1.76
+   "close": 1.95
   },
   {
    "ticker": "ABBV",
@@ -468,7 +528,7 @@
    "found_by": "search: Phase 3 trial met primary endpoint",
    "move_date": "2026-12-14",
    "move_pct": -1.44,
-   "close": 283.88
+   "close": 286.58
   },
   {
    "ticker": "ABBV",
@@ -483,22 +543,7 @@
    "found_by": "search: Phase 3 topline results",
    "move_date": "2026-12-14",
    "move_pct": -1.44,
-   "close": 283.88
-  },
-  {
-   "ticker": "LLY",
-   "title": "FDA approves Eli Lilly\u2019s Foundayo pill for Type 2 diabetes, expanding its use beyond weight management: what changes for patients and when insurance coverage arrives",
-   "publisher": "El Cronista",
-   "link": "https://news.google.com/rss/articles/CBMirwJBVV95cUxPTjdfVHhPb2NIck1YU3VvVWVVd08wenhORmhKMTVONEloRC11X3M5QkFTcnliODE4RTFhQUgzeDBJMUtsTm9zaW41TVJXYklTMEpuYTlveUZ2cnJERlBMRE1rRXVGNTNKNzZCaUtYeWlxRXZIVi1GbVUxTElPdzFPRzhEVGYzamtBc182eWtKZmt1NjJIbTA1aGt4MHMxMnptNzRYNUN4LXV0VXJTdFljM09lNlNSdTBraDhBdmZ1T0FZOU1JY0RPVjRiZnM0RWxzV2RPQ2ttWEJTLWlHR0U2RnhKTk9PVUxLLTdJUlJHU2NnWHBha01wdUt0UElOeVpzY0ROODM4UXR0NjRLTVdaY0Fzbm1tTm9WWmlBdk9MLUt3REN5a3ZITEFPSUx6T2c?oc=5",
-   "published": "2026-12-14T13:47:52+00:00",
-   "news_date": "2026-12-14",
-   "type_guess": "FDA approval",
-   "result_guess": "positive",
-   "catalyst_id": null,
-   "found_by": "search: FDA approves",
-   "move_date": "2026-12-14",
-   "move_pct": -0.84,
-   "close": 1357.69
+   "close": 286.58
   },
   {
    "ticker": "ABBV",
@@ -513,7 +558,7 @@
    "found_by": "search: Phase 3 topline results",
    "move_date": "2026-12-14",
    "move_pct": -1.44,
-   "close": 283.88
+   "close": 286.58
   },
   {
    "ticker": "ORKA",
@@ -528,7 +573,7 @@
    "found_by": "search: site:biospace.com Phase 3 results",
    "move_date": "2026-12-14",
    "move_pct": 16.26,
-   "close": 109.07
+   "close": 109.37
   },
   {
    "ticker": "DSGN",
@@ -543,22 +588,7 @@
    "found_by": "search: Phase 2b results primary endpoint",
    "move_date": "2026-12-14",
    "move_pct": 2.99,
-   "close": 9.48
-  },
-  {
-   "ticker": "LLY",
-   "title": "Eli Lilly's weight loss pill wins FDA approval for Type 2 diabetes",
-   "publisher": "Quartz",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9NZUJqeFBCWjdybW5NSk9oVm1kem85bjJpQzNqUDZJTjRFS044TWNYYURMWEJrRzlCMVdHano3SlNrTFlPUWx0a0Fhc3B5TmlBMkFJbTJ6ekRVcHRGVndoMU1nb3NOQUNfSHFuczZ5ZFZXZnRPRlhXeQ?oc=5",
-   "published": "2026-12-14T12:56:56+00:00",
-   "news_date": "2026-12-14",
-   "type_guess": "FDA approval",
-   "result_guess": "positive",
-   "catalyst_id": null,
-   "found_by": "search: FDA approves",
-   "move_date": "2026-12-14",
-   "move_pct": -0.84,
-   "close": 1357.69
+   "close": 9.3
   },
   {
    "ticker": "RHHBY",
@@ -570,10 +600,10 @@
    "type_guess": "FDA approval",
    "result_guess": "positive",
    "catalyst_id": null,
-   "found_by": "search: FDA approves",
+   "found_by": "search: FDA approval biotech",
    "move_date": "2026-12-14",
    "move_pct": -1.89,
-   "close": 55.42
+   "close": 55.57
   },
   {
    "ticker": "BMY",
@@ -588,7 +618,7 @@
    "found_by": "search: Phase 3 topline results",
    "move_date": "2026-12-14",
    "move_pct": -8.4,
-   "close": 53.85
+   "close": 54.87
   },
   {
    "ticker": "BMY",
@@ -603,28 +633,28 @@
    "found_by": "search: Phase 3 did not meet primary endpoint",
    "move_date": "2026-12-14",
    "move_pct": -8.4,
-   "close": 53.86
+   "close": 54.87
   },
   {
-   "ticker": "BMY",
-   "title": "Bristol Myers Squibb (BMY) Says Milvexian Trial Missed Primary Endpoint",
-   "publisher": "TradingView",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOZnNMTEdSZHlaU2pabXU0SDJJR0o3RDBGcVNWeWRaQlduYllCVUdfZUN0T25GWGJzMEFuZ1BQRks4ZGZDNzBlazBKeTljNW5FeG9iWm9mOHRrT1ZpOTIyRkdLNFFKZG9iT3BHTTJLUHQ1U2JNR0pSdW41MTI2WlJ4bndoZEluZnJtSHdmM0lPbmp5RmZ4TnplRFBaUnN4RjE4SER2TGdVWjJtRDVxRDVvMHBXZlc2NzlRN0V3SmtvTldaZm1ZMHk3ckZxSQ?oc=5",
-   "published": "2026-12-14T11:59:00+00:00",
+   "ticker": "SRPT",
+   "title": "Sarepta Announces New Clinical Data from Multiple Ascending Dose Studies of Investigational Treatments for FSHD1 and DM1",
+   "publisher": "Business Wire",
+   "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPS1NrS0trOElMVzRVaXlSdFNkcER6YzA3aElzaFdWYmZXOTVfVmdJbUlvek9JQnZhVUI1dVA3ZjVBY25FQTVISkd6LUJPb0ZNemdhRkZteC1wdkNEZjFiMjAyWF9xVkZ3eGR0MGFyWkRWbldvVWt5STg0bko4ZnQwdmZBUjRIQllhdU1JVzFfVVpteXRaUWhGOVo0Sm9MMjNBWUVLWlVIalJ0VVdsUlpqUmZQTmdzWjRLMWRnZzhaYW5hQmprNUtuR2JKMldFSTN0R0dpM29oNTlzYlV6emgzY1UwZjBfand1amVfX3hfOG96LVpVMjFiSmNZOFpIZWlTbHZaVk4zd0s?oc=5",
+   "published": "2026-12-14T12:00:00+00:00",
    "news_date": "2026-12-14",
    "type_guess": "Trial readout",
-   "result_guess": "negative",
+   "result_guess": "mixed",
    "catalyst_id": null,
-   "found_by": "search: Phase 3 topline results",
+   "found_by": "search: site:businesswire.com topline results",
    "move_date": "2026-12-14",
-   "move_pct": -8.4,
-   "close": 53.85
+   "move_pct": -7.49,
+   "close": 12.97
   },
   {
    "ticker": "VNDA",
    "title": "FDA Rejects Vanda Pharmaceuticals Skin Drug Application",
-   "publisher": "Benzinga",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOWDU5RE5hNDF1b0VvTlFvUjJvT2Q5bjJOVUtuSmdEX0dBdnhTbGJUYkRXRWhkQVRtbHMxOUdVYnA1TGNEWHRpZ3ZZRmFWblhNdGVlOThqU0ZabDdiLUNLS1R6WjJXM2ZkLXVxR0Npa2RkaGF2Mk5ZQmxYTjNTOXQyYzM0TEN3MzdXN2kyUWVyVm9MNXBWS25RNmoyeGctMEVSdHVrT0kzWQ?oc=5",
+   "publisher": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNaFBZQmcwa3NJZUdvdGY5OXBiLURPTTR5anl0WVd4Z1pIeVJ4c25MbEJybktHcVU0d2xXMFdnVGd2UEliZktSZUtxS1l4cmRjWUxfTm9LSkpueTc0eHpQTlAxLTJLMFBjRzhrY0xSVUFvWjM5R3RWZkhuLW1Fd2FBbDU5OWRCZS11d3AyWWRELVZ0am14eDMzM0YxLXRndmJ1?oc=5",
    "published": "2026-12-14T11:21:13+00:00",
    "news_date": "2026-12-14",
    "type_guess": "CRL",
@@ -633,67 +663,7 @@
    "found_by": "search: complete response letter FDA",
    "move_date": "2026-12-14",
    "move_pct": -10.65,
-   "close": 5.19
-  },
-  {
-   "ticker": "VNDA",
-   "title": "FDA hits Vanda's Quimilza BLA for GPP with CRL over third-party manufacturing deficiencies",
-   "publisher": "AllSci",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPTjBrYzhCRk9kUkRyRExwNUdmRHdWRl90QURjNmVXcm5CcmRkWDdodThUUWVCQUx5Q2VqbkcwRlFTZW5QeTgyUGdUWmU3UWJWMTlKWlIwTGNTeVZHWlJNT1VMRzdibUQ2X096SGFDQ3FjWFlHQ2Vkdm1Jd08tdzk0Q2ttRnluek1DeGFEYUQxdzZtS3M3RkNQSHZrcHg?oc=5",
-   "published": "2026-12-14T08:19:52+00:00",
-   "news_date": "2026-12-14",
-   "type_guess": "CRL",
-   "result_guess": "negative",
-   "catalyst_id": null,
-   "found_by": "search: complete response letter FDA",
-   "move_date": "2026-12-14",
-   "move_pct": -10.65,
-   "close": 5.19
-  },
-  {
-   "ticker": "RHHBY",
-   "title": "FDA approves Roche\u2019s Gazyva/Gazyvaro for systemic lupus erythematosus",
-   "publisher": "SelectScience",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOQ1dSVFNJYkMxSXotUnlWY3ZLQk9tZXA3UUFNOTMzQXNqellTcllfRzlDRzI5b1NyWnVLSERWTGQ5TGsybktFRzJhckNITHV1STdieUpGLWVxQjljZHgxOTd1QjJ1QS1tUC15US1oVTVWSGhWbUNFcjdDNFRQenVCeGNKdTNhUkdHMWJVdVcwTW9DQ21EaW8wZmx4VmFoOTV5bUEybmt0b1RHU2M?oc=5",
-   "published": "2026-12-14T08:17:08+00:00",
-   "news_date": "2026-12-14",
-   "type_guess": "FDA approval",
-   "result_guess": "positive",
-   "catalyst_id": null,
-   "found_by": "search: FDA approves",
-   "move_date": "2026-12-14",
-   "move_pct": -1.89,
-   "close": 55.42
-  },
-  {
-   "ticker": "LLY",
-   "title": "Eli Lilly Secures FDA Approval for Once-Daily GLP-1 Pill Foundayo to Treat Type 2 Diabetes",
-   "publisher": "BioPharma APAC",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQOEkzd2Fod0pyT1hid0lDTWl1bk9kZm9ybnFwQUZVMzRaaWx5SEZ0TTU3RFlidVVSd3VlQnlOS1hDR0tfWlIxMUExSVBWWlJ5dUx4RGlCUk9RWW0yelNmaHBPRU9ZbXFDQ1ZPUG1mb29fU0lncWpyRDQtOTViUGUzc3BrVWxVSnExX1JvT1ZHaV8wT3NWOXZfQ04zN1V0VDltYkUzZHRVQmFYUEVVV2E5M0plLUMzbXNYem1ZYjV2bDBsNjAtSzZwOHFfOGpscjQ?oc=5",
-   "published": "2026-12-13T19:07:40+00:00",
-   "news_date": "2026-12-13",
-   "type_guess": "FDA approval",
-   "result_guess": "positive",
-   "catalyst_id": null,
-   "found_by": "search: FDA approves",
-   "move_date": "2026-12-14",
-   "move_pct": -0.84,
-   "close": 1357.69
-  },
-  {
-   "ticker": "PFE",
-   "title": "Pfizer announces Phase 3 study of Elrexfio met primary endpoint",
-   "publisher": "TipRanks",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZkxlazVsenpUSFM1bXpUVXQwdTVKWElET0JYVGFra3NidnNyM0E2RWp4WFhrYVpDXzl3ZkZLMTlIUUJxeUFNSzlURkZ5bEZOVFVNZ0N3cVFoVy0xZ3RyNTJrV2xGSGQxa2JQOGs1ajFYU1ZrTVkzS1lkODVyVHg5ZWdENE15UVZFdm14eDhaZ3d2UmFDS2t3emhuZ011MGpveWtJaU5IM0FiVTc0UUMzN2JLbw?oc=5",
-   "published": "2026-12-13T17:50:19+00:00",
-   "news_date": "2026-12-13",
-   "type_guess": "Phase 3 readout",
-   "result_guess": "positive",
-   "catalyst_id": null,
-   "found_by": "search: Phase 3 trial met primary endpoint",
-   "move_date": "2026-12-14",
-   "move_pct": 0.5,
-   "close": 26.74
+   "close": 5.2
   }
  ]
 }

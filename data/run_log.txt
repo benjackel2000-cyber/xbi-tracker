@@ -1,6 +1,6 @@
 
 1 Failed download:
-['CYTK']: OperationalError('database is locked')
+['VERA']: OperationalError('database is locked')
 Holdings download: HTTP 200, application/vnd.openxmlformats-officedocument.spreadsheetml.sheet, 29742 bytes
 First rows of holdings sheet:
                 0                                     1           2        3         4       5            6               7
@@ -13,8 +13,6 @@ First rows of holdings sheet:
 6      BIOGEN INC                                  BIIB   09062X103  2455965  2.067507       -       697046             USD
 7      INSMED INC                                  INSM   457669307  2614487  1.923695       -      1142581             USD
 Parsed 157 holdings; weights sum to 99.9%
-Retrying prices for: CYTK
-  BBOT: 0 search results, none recent and naming 'Bridgebio Oncology Therapeut'
-  CELC: 0 search results, none recent and naming 'Celcuity'
-Movers with headlines: 8/10 (news searches: 10 via Google, 0 via Bing, 0 failed)
-2026-12-15: 157/157 holdings priced; sum of contributions -21.2 bps vs XBI -0.31%
+Retrying prices for: VERA
+Movers with headlines: 12/12 (news searches: 12 via Google, 0 via Bing, 0 failed)
+2026-12-14: 157/157 holdings priced; sum of contributions -16.9 bps vs XBI -0.28%
