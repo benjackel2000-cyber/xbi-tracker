@@ -1,3 +1,4 @@
+Crumb fetch rate-limited (HTTP 429), continuing without crumb
 Holdings download: HTTP 200, application/vnd.openxmlformats-officedocument.spreadsheetml.sheet, 29742 bytes
 First rows of holdings sheet:
                 0                                     1           2        3         4       5            6               7
@@ -9,5 +10,4 @@ First rows of holdings sheet:
 5     MODERNA INC                                  MRNA   60770K107  BGSXTS3  2.430954       -      1083465             USD
 6      BIOGEN INC                                  BIIB   09062X103  2455965  2.067507       -       697046             USD
 7      INSMED INC                                  INSM   457669307  2614487  1.923695       -      1142581             USD
-  CELC: 0 search results, none recent and naming 'Celcuity'
-2026-12-15 12:17 PM PT: XBI 155.92 (+0.02%), 3 checkpoints, 12 movers (news searches: 3 via Google, 0 via Bing, 0 failed)
+Latest price bar is 2026-12-14, not today (2026-12-16) — market closed or not open yet. Nothing to do.
