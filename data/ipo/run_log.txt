@@ -1,18 +1,51 @@
-Nasdaq calendar 2026-01: 35 priced, 0 upcoming, 45 filed
-Nasdaq calendar 2026-02: 45 priced, 0 upcoming, 42 filed
-Nasdaq calendar 2026-03: 17 priced, 0 upcoming, 44 filed
-Nasdaq calendar 2026-04: 32 priced, 0 upcoming, 47 filed
-Nasdaq calendar 2026-05: 41 priced, 0 upcoming, 49 filed
-Nasdaq calendar 2026-06: 36 priced, 0 upcoming, 48 filed
-Nasdaq calendar 2026-07: 32 priced, 0 upcoming, 39 filed
-Nasdaq calendar 2026-08: 23 priced, 0 upcoming, 39 filed
-Nasdaq calendar 2026-09: 11 priced, 0 upcoming, 42 filed
-Nasdaq calendar 2026-10: 17 priced, 0 upcoming, 29 filed
-Nasdaq calendar 2026-11: 5 priced, 0 upcoming, 21 filed
-Nasdaq calendar 2026-12: 2 priced, 1 upcoming, 3 filed
-Nasdaq calendar 2027-01: 0 priced, 0 upcoming, 0 filed
-31 IPOs, 31 with tickers: ADRX AGMB AKTS ALMR APMD ASPE ATTO AVLN BBTX BLSM BRVE COAG CTY EIKN ETRA GENB IAM KARD KLRA LTGO LYCA MANE ODTX PBLS RTSN SCTX SGP SPTX TRXB VOGX WWB
-  filed BirchBioMed Inc.: {'deal_status': 'Filed', 'expected_trade_date': ''}
-  filed Rezera Inc.: {'deal_status': 'Filed', 'expected_trade_date': ''}
-  filed Kalohexis, Inc.: {'deal_status': 'Filed', 'expected_trade_date': ''}
-Prices through 2026-12-15: 31 priced IPOs with prices (16 above offer), 0 upcoming, 3 filed. Every IPO at offer: 39.74% vs same money in XBI 9.73%, IPO ETF -10.28%.
+$LYCA: Data doesn't exist for startDate = 1790049600, endDate = 1792641600
+$CTY: Data doesn't exist for startDate = 1789444800, endDate = 1792036800
+$IAM: Data doesn't exist for startDate = 1789358400, endDate = 1791950400
+$RTSN: Data doesn't exist for startDate = 1788840000, endDate = 1791432000
+$ADRX: Data doesn't exist for startDate = 1787630400, endDate = 1790222400
+$ETRA: Data doesn't exist for startDate = 1787025600, endDate = 1789617600
+$VOGX: Data doesn't exist for startDate = 1783828800, endDate = 1786420800
+$LTGO: Data doesn't exist for startDate = 1783396800, endDate = 1785988800
+$BLSM: Data doesn't exist for startDate = 1783396800, endDate = 1785988800
+$BRVE: Data doesn't exist for startDate = 1783310400, endDate = 1785902400
+$ATTO: Data doesn't exist for startDate = 1783224000, endDate = 1785816000
+$APMD: Data doesn't exist for startDate = 1782792000, endDate = 1785384000
+$SCTX: Data doesn't exist for startDate = 1782187200, endDate = 1784779200
+$PBLS: Data doesn't exist for startDate = 1778385600, endDate = 1780977600
+$SGP: Data doesn't exist for startDate = 1767675600, endDate = 1770267600
+$EIKN: Data doesn't exist for startDate = 1767589200, endDate = 1770181200
+$AKTS: Data doesn't exist for startDate = 1765256400, endDate = 1767848400
+Nasdaq calendar 2026-01: failed (HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=30))
+Nasdaq calendar 2026-02: failed (HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=30))
+Nasdaq calendar 2026-03: failed (HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=30))
+Nasdaq calendar 2026-04: failed (HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=30))
+Nasdaq calendar 2026-05: failed (HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=30))
+Nasdaq calendar 2026-06: failed (HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=30))
+Nasdaq calendar 2026-07: failed (HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=30))
+Nasdaq calendar 2026-08: failed (HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=30))
+Nasdaq calendar 2026-09: failed (HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=30))
+Nasdaq calendar 2026-10: failed (HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=30))
+Nasdaq calendar 2026-11: failed (HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=30))
+Nasdaq calendar 2026-12: failed (HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=30))
+Nasdaq calendar 2027-01: failed (HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=30))
+  Lycia Therapeutics: matched LYCA (Lycia Therapeutics, Inc.), first trade 2026-10-23
+  City Therapeutics: matched CTY (City Therapeutics, Inc.), first trade 2026-10-16
+  Iambic Therapeutics: matched IAM (Iambic Therapeutics, Inc.), first trade 2026-10-15
+  TRexBio: no ticker match on Yahoo
+  Retension Pharmaceuticals: matched RTSN (Retension Pharmaceuticals, Inc.), first trade 2026-10-09
+  ADARx Pharmaceuticals: matched ADRX (ADARx Pharmaceuticals, Inc.), first trade 2026-09-25
+  Electra Therapeutics: matched ETRA (Electra Therapeutics, Inc.), first trade 2026-09-18
+  Vogenx: matched VOGX (VOGENX INC), first trade 2026-08-12
+  Latigo Biotherapeutics: matched LTGO (Latigo Biotherapeutics, Inc.), first trade 2026-08-07
+  BlossomHill Therapeutics: matched BLSM (BlossomHill Therapeutics, Inc.), first trade 2026-08-07
+  Braveheart Bio: matched BRVE (Braveheart Bio, Inc.), first trade 2026-08-06
+  Attovia Therapeutics: matched ATTO (Attovia Therapeutics, Inc.), first trade 2026-08-05
+  Apnimed: matched APMD (Apnimed, Inc.), first trade 2026-07-31
+  Scribe Therapeutics: matched SCTX (Scribe Therapeutics Inc.), first trade 2026-07-27
+  Parabilis Medicines: matched PBLS (Parabilis Medicines, Inc.), first trade 2026-06-10
+  SpyGlass Pharma: matched SGP (SpyGlass Pharma, Inc.), first trade 2026-02-06
+  Eikon Therapeutics: matched EIKN (Eikon Therapeutics, Inc.), first trade 2026-02-05
+  Aktis Oncology: matched AKTS (Aktis Oncology, Inc.), first trade 2026-01-09
+31 IPOs, 30 with tickers: ADRX AGMB AKTS ALMR APMD ASPE ATTO AVLN BBTX BLSM BRVE COAG CTY EIKN ETRA GENB IAM KARD KLRA LTGO LYCA MANE ODTX PBLS RTSN SCTX SGP SPTX VOGX WWB
+Prices through 2026-12-16: 30 priced IPOs with prices (15 above offer), 0 upcoming, 0 filed. Every IPO at offer: 42.39% vs same money in XBI 10.99%, IPO ETF -7.1%.
+No ticker found for: TRexBio
