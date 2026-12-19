@@ -1,0 +1,1924 @@
+{
+ "date": "2026-12-18",
+ "holdings_as_of": "17-dec-2026",
+ "generated_at": "2026-12-19T00:49:10+00:00",
+ "xbi_close": 158.43,
+ "xbi_return_pct": -1.3,
+ "sum_contribution_bps": -131.7,
+ "holdings_count": 157,
+ "priced_count": 157,
+ "missing_tickers": [],
+ "source": {
+  "holdings": "https://www.ssga.com/us/en/intermediary/library-content/products/fund-data/etfs/us/holdings-daily-us-en-xbi.xlsx",
+  "prices": "Yahoo Finance via yfinance",
+  "news": "Google News RSS search"
+ },
+ "movers": [
+  {
+   "ticker": "PRAX",
+   "name": "Praxis Precision Medicines I",
+   "return_pct": -13.1,
+   "contribution_bps": -19.35,
+   "headlines": [
+    {
+     "title": "Rosen Law Firm Encourages Praxis Precision Medicines, Inc. Investors to Inquire About Securities Class Action Investigation - PRAX",
+     "publisher": "Business Wire",
+     "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQZHVzM2lyLWxMYlZLdGRSVjYxNF9ZQTh4M2RRcVpoT1RQNWhlcDdwTlFreDA2aTNmeWxkRkhjMDRCZHVuWnRWZW9jZFU0bEVRZmNkWHZpbWV0OEpzMFdIZG8tWkRKcW05ZkpJV1RWeHZ5bHlqUUxxcmo2Y0phcHV4b096RWhNZ0NKeXhJN1FzVGlISS1uYnFuMWdqRHRaU1BNakl3Q3RVa3ppaWFCY21oMURaTkpHWnJENy1FYnY2dUtBd2RUeU4tei1CVnZUdlEwd1k5OVIyQ1E5Mi1mQnNQRHh3LVhybjEybDRTaW1GNVFYTWZSejVCaFZNcFBIalZoWll0Ymxrek55dVY3OVFRSXc0X2s?oc=5",
+     "published": "2026-12-19T00:26:00+00:00"
+    },
+    {
+     "title": "PRAX Stock Set For Worst Day In Six Months As FDA Details Epilepsy Drug Rejection; Analyst Says EMERALD \u2018Was Always The Bigger Prize\u2019",
+     "publisher": "Stocktwits",
+     "link": "https://news.google.com/rss/articles/CBMipAJBVV95cUxPeDg2U3FkbVF5Z083SnIyTVFmMnMyZXZmeTlOb0NMV0RCN21aY3FEMXlxN0hkTV9CQWEyZnFWeTFDZUlaeHNnbTFrdUQwcGFzV2hsWVZXU2ZvbVlLSW02VS1oWVVWZGlkeWJGeWZ2aUs1Zi1RUWVJOV9iMzZHWlNOR091U0ltYjNseHd1dG9HSTdGWmdibzNLWWxTNkNuUDBqb0UtODFSWjRYMTh4Q1EzaHRhRnJrN0lGLUFiRXJtb1hJOG94TEc3cGlnM09nb1dkNW83X08xSGw3SktyeEd3aGVGa0h6dmF2UUloWm1fSXh5MUtLV1NKTXBUYnItRXhqQnE3STg2WlBoS1hJZUtZdDRpbUUzUExuYWEwdjR0SGxjeV9L?oc=5",
+     "published": "2026-12-18T23:39:17+00:00"
+    },
+    {
+     "title": "Why Is Praxis Precision Medicines (PRAX) Stock Down Today? FDA Rejects Relutrigine",
+     "publisher": "GuruFocus",
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOelNhSWxmWXBVeW41TjFVc0dHNnRKbDNQRkJ4c0hxenRGMDhBYTJYWmd0VnhUNUZFWlk1WjBONDJQbno4LXlxUXBjMl9tbXVlbzJPTmFlaUZOSjR0Yk44MzNXZTR0UjAwMjR1TE4yRHdqVTduN0IxMzFtbnFyWUdmdzhpYmYxdU5OSU8xODloekM5U1Zyc01rN1FVRURIOWF4bFFDVWVjZHgzbVZMSDMweVJka2Z2NVRWNkE?oc=5",
+     "published": "2026-12-18T18:07:33+00:00"
+    },
+    {
+     "title": "PRAX Stock Falls 12% as FDA Rejects Relutrigine Application",
+     "publisher": "GuruFocus",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOdkctYlZGT0RINmJvT2JGYUFFV2ZMRDhPbnlDaW02SHJGUms0RjVYQ1NjRHRxYkZmOVFaMmJzdlNDbGVLNG9BN2RIaWZEYXRDMS1lVVZHNWttX0ZRQ3lMNWJmOExJV3llQXoteGx4QzFrMWQxbTd3dXVLX3FvSjVUU1dBblAzY3NLbU1qZ0tTbWhYVzdjWUt0Tk53QjEydw?oc=5",
+     "published": "2026-12-18T18:07:33+00:00"
+    },
+    {
+     "title": "Praxis Precision Medicines, Inc. (NASDAQ: PRAX) Investors: Bronst",
+     "publisher": "The National Law Review",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxORDl0VXA2d2NTRnBjbGs2anY5d0ZJVEdzd09fLUQzbTY3Mjl0QXVGbkpkSW03U0hFMmliZW1uSTdDdmZITUNSWUJUbkdncFJ3WDFyMEszSWl5bkFKZFZFNmoxZHAzR3Y1a0Y3T25JaDRVSDdfcGJZS0hSeGVaOWVzNG5YNGhkMHhfdFRYckNTMTBvUzl4aHI1TkVUbUFtVHdCYjMtamdPZThTSGFXQlFN?oc=5",
+     "published": "2026-12-18T16:49:58+00:00"
+    }
+   ]
+  },
+  {
+   "ticker": "ANNX",
+   "name": "Annexon Inc",
+   "return_pct": -12.0,
+   "contribution_bps": -1.17,
+   "headlines": [
+    {
+     "title": "Annexon (ANNX) Stock Jumps 11.4% Today in Broad Market Rally",
+     "publisher": "GuruFocus",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQWEExblRLQV84dFplQ3pjelc2VW5JZ0tqUktJVTlBMEZjTlh1b1Y3Y0JzTEk5bEU2X1ZzWUNiMjRFRlJPN0VqWWExanRBRDVuQVJJaTNvQlExeGU3bHRhcFJWa2VSUm12dEVBWkxkUUM3Z2g4cy16MDBHaXROR25ycUdUSkJJSnVhT1JuTWFKOG1EOVhrUXR2cDdraw?oc=5",
+     "published": "2026-12-17T21:09:25+00:00"
+    },
+    {
+     "title": "Annexon Reports Inducement Grants to New Employees Under Nasdaq Listing Rule 5635(c)(4)",
+     "publisher": "GlobeNewswire",
+     "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOVUpfdS14S0hBaXpQS0pZTlVqaHNEU1ZtUm5VN1FDTUM1NFBJZElpeW1HTVZpMV9HWjJXa05VYTNHeEVWcl9GWTRpTjhXV1ZLdWQ0OHdjRGp0X3g5d2JyNjZIbjJtOWJRUmhEbXgxbkVDWnVPY2hNYXVVaGxjd09fbHRJVXRWaWF6ek9QVDhTY29OZzVQOWRscWlZd3Noakgxd05rN1FvaHZGbUFhNUFINnR6OEhlaFZUaTRXVG5oa3ZVLWVwUDZvVnJ6bjhISUR5MEZhSTZJRy1hNmg3Mkt6MllWRUNnR3dvckVTSjJn?oc=5",
+     "published": "2026-12-17T21:01:00+00:00"
+    },
+    {
+     "title": "What Drove Annexon (NASDAQ:ANNX) Down 44% to USD 1.54 After an Earlier 24% Slide on December 8?",
+     "publisher": "kalkine.com",
+     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPTUY5b3dHYlRQSWpWekNFOGFPVjZuMlYtSER1RUJPbjg4Rjk5TXBpSlNSWk5CbEJXY0tCdGlVTWQ4TnQ5NFFHN2hyWlFKalRnQ2htN0lXYjk5Wnp1UmdUZkNSbFhFUFh1ajB4djQ3Rk1YMzZvZHZFMzNyZWFpMkhYelZGWU5sMGN6QXVHNUVNb3FuRkl1Tnd1ajFvZEdwd1dkbGltbG5MWlR4V3dSb3hnTWVsZG9HM0d2NFIwZVd2NWhaZw?oc=5",
+     "published": "2026-12-17T16:12:00+00:00"
+    },
+    {
+     "title": "What Sent Annexon (NASDAQ:ANNX) Sliding 44% to USD 1.54 After Its 24% Fall on December 8?",
+     "publisher": "kalkine.ca",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxORkxUeF9TT0gxRUpOZXNxNXI4V3pOaFVsSzNaZ3pHM3IzR09QbE1qSy1qZWpWZnhfSXVoT0FLMUtUR3hsNE1BWGo3S29rM0kyVE1DOUMzQUJ0R0thOHBDMmV4RnlEYTJUbGpVMUxmUTVXVkJTLVJsX1FDek5yQjliUWdpY1N3TVdYSl8tUU9GVlBzSjVqUlJWODZubXhjYm0tUGNTQ1ZISlNPVkdiYWdVOXVjdVd3RENP?oc=5",
+     "published": "2026-12-17T16:10:00+00:00"
+    },
+    {
+     "title": "Why Has Annexon (NASDAQ:ANNX) Tumbled 44% to USD 1.54 Following a 24% Slump on December 8?",
+     "publisher": "Kalkine",
+     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOcmpjV3pTOWNxOWIxRzcyY09iOUs2dlBTdWhlZkM0bHRxa3VVMERUaW9feGRhLXVpX0kzbWpETEZueDQxMW44RVFzTUMxYzR3WU1RZVFyMWJiUTFoMXV1M1Bqc2JHQ3cxcXJ0OHJMWEFWME8tSkJ3U1RxbjNuTjhLRWFFbjlzYUYtb2RZSFVTS09BV2RhRFZPU19RU2FMNDE5NzJUYUJHZDRYcDh2dDFnWmVSeUJNMmk5MC1aRmFhdw?oc=5",
+     "published": "2026-12-17T16:08:00+00:00"
+    }
+   ]
+  },
+  {
+   "ticker": "KOD",
+   "name": "Kodiak Sciences Inc",
+   "return_pct": -9.91,
+   "contribution_bps": -16.31,
+   "headlines": [
+    {
+     "title": "KOD: Kodiak Sciences Inc filed SEC Form 8-K: Other Events, Financial Statements and Exhibits",
+     "publisher": "Quantisnow",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQXVBck4wMnR5VUw5V0hSRnM2Mnluam53R080ZEQwUVlCSUQ1RnBnalNlUHZJSlktbDVhVlYwam1CWlRjSWpKOEhjNGVXZC1JMTFGWGcwM0NZQl9OajBfVXp3YkNfOGlPZzh2UUFvdlBDXzdmTGZ5U09iX2ZmRHV6V053YWJhUk9ydnN3dW84OWJxbXRLQ2owYmtPNFd2ekxHLXc?oc=5",
+     "published": "2026-12-18T21:41:33+00:00"
+    },
+    {
+     "title": "Kodiak Sciences closes $504M public stock offering",
+     "publisher": "Investing.com",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdUNEMnZ6MGdXSnZDMXN3Z2NfTFZBZzhyTjVBbGxSY2VTbTZqTlF1ZDI2bWFOZlRXVHhtYjNraFFjLWZnNUJfOGx4cVBLRk11MUtuTEdGRWhyTkwzUXU4V3ZOS05ZYjFwOWFaV2RTNk5KNlJrbnJQVWdHT214NV9hNlVGbldYSXRDWUMtUVYyNVNsVGRhdVNVYmhZWWVEUUtSbHJBNDVvaHlBQQ?oc=5",
+     "published": "2026-12-18T21:34:31+00:00"
+    },
+    {
+     "title": "Kodiak Sciences closes $504M public stock offering By Investing.com",
+     "publisher": "Investing.com India",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxObDRESGUyaTlUVE9ENkplclkzOG9Td2ctdERyRWdKZldIRTlaMmhsdkNfT3dONm91SkM5MWZUVzl1eDhOSHdhN0xFQkdReDRRU1VzSnl0OXVmSE41NkJSVzFpZXo5U0NSOGhWR1FydThoUmU0SklFUlh1LXpjeG95OGtEdFBsRDR5OGM1U0V0SzRJT25JRmYwd1BtYjB1UGJaLVRNVDR4OTJWV2NSNHlj?oc=5",
+     "published": "2026-12-18T21:17:21+00:00"
+    },
+    {
+     "title": "Kodiak Sciences Announces Closing of $504 Million Public Offering of Common Stock and Full Exercise of Underwriters' Option to Purchase Additional Shares",
+     "publisher": "TradingView",
+     "link": "https://news.google.com/rss/articles/CBMitwJBVV95cUxPQ19qTjh2WWJzcXpZRVAwZUQtQ2hZRnJmTEFRUUJZV19Lc3FrY1FxX3VUeVlrVEQyZEtCTGZ5RzlIOXVIYWRKUVBhNzBFR2RreHlDa3BHdzNDdmpaNnNHcld3LVdtYngwS1RfNkhrcHE5enBLZTVZS3JGeTZ1c0plWGs1RHRpYkM5NUs0alBOalIwZnVnbS10cW9UUjduX181bmhGRzJSaDlIR1JWU1JMRUdHclFJbTNOVU1BRlNBRzI3R2Ryd0VmckxOUU1icVd3UmszUXI4QXFTSHJZU0hBQjBpS0RYTVZ6T3VoQ3ZQSmVHb0ZRWFh2SzBzQXV1ZmxXRkVMRWljNzNOTzhlZzJQXzFPX1VETUtCRDZYRW8yT1pEamNJVTlualVlRkZZSDlFalhFTmhGNA?oc=5",
+     "published": "2026-12-18T21:00:00+00:00"
+    },
+    {
+     "title": "Kodiak Sciences Closes $504 Million Common Stock Offering",
+     "publisher": "StockTitan",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxORGptTm9EWW4zR1hMSzRON0FnZHFrQlJzbDNmOGxTeHpmb0QzYW1ycWxHVEhOS1dHeUlDUVQ5eWNqNUxwUm5qUjUzZDRxa0pYTEZhNjlJcFJIaEstdXFrU2lRVXBMSmFwU1prN3JId191czJxU2UtdmpSbm9zY1Rud0Q4d0pjc0E3REpNWlRRV2ZhS01EbmR4TVF3N0UwMnNSQmxxaFROemlFSldmaDdnOGpHMDQ4dzl2d1ZObjNB?oc=5",
+     "published": "2026-12-18T21:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "ticker": "AKTS",
+   "name": "Aktis Oncology Inc",
+   "return_pct": -8.2,
+   "contribution_bps": -0.75,
+   "headlines": [
+    {
+     "title": "Aktis Oncology (AKTS) Stock Falls 12% Today Despite Market Rally",
+     "publisher": "GuruFocus",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdGdvbk1QbjhGTUE4dWVNOUFCTVBpVWt1enVoODloRHczWE5zRW8zVVpZd1YwNjlGVVlHQnpRa3NnOExMU0xRUlFOaWN1TjBYWjNHczBMQ0tVTFFDMjI2Q3BmOTl0ckt4LWx5TDVBT0ZBZHhZNVhoM1JnRVRveExtLXh4eEJ5b3loRWU2aVBBclZvVDhuVTlhLVVLaXItTWR5RlE?oc=5",
+     "published": "2026-12-18T21:18:10+00:00"
+    },
+    {
+     "title": "Aktis Oncology (NASDAQ:AKTS) Shares Down 6.6% - Time to Sell?",
+     "publisher": "MarketBeat",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVGJuNEFNQU1RYm1zS1dJMzJHd2QwbUVrLUViMGpVRmJDY0s0TmhNeFVvWUtKS1ltRmZpdjIyWUJ4aFJVbGpOcjRqcjdXakFmQkIxWnlWYmFzTExhYWpKZ3JteEZNMEt1ZTltMlFxRlUxNDRUSGpZbkJ4aFRDRGR6TXFZcHNodXgxUE50cm5GSnpYUDRFUVpuenlOVkkydUYtNkhYUGRyUkVjenlxNEJWeGNpMlA?oc=5",
+     "published": "2026-12-18T17:52:02+00:00"
+    },
+    {
+     "title": "What You Need To Know About The Aktis Oncology, Inc. (NASDAQ:AKTS) Analyst Downgrade Today",
+     "publisher": "Simply Wall St",
+     "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPejVYYmJTQXJpNG9OVEJjOGpfTmR6elFSQm10bXN3OHYtTGI5Rk9FVmdzbjlNc0pKenBoQ2JsX1hCMUwyaGE5LVFIT1RrVEFSZHhKZ0FYNnJ4UWRXM1RfSTAwLTF4SDJnN05MaHdkemtpQzJaUWdTYTFkNGxOeGFpTWhHV0VBMVhwTnJEMkdNOXhsLURiSkJqN1MweFBVTXZ1cGc1MEpGWGRQaU8tai1odmhXcV9FVUdqeWp4MzZvOU4tUXREc3VJQnNDTGNsRmhEUHllR19FSVBCcHN0dHVKSVZB0gHnAUFVX3lxTE0waE9JZWV5MVZkc3VJR1JnZll3NkhTbXZlYktUTUpyYWx2b3VqWFF4S3l4ZmwtTVpFTlVzQjJkVDktQ00zQ25tS29yXzVVTWhHLWVHYzk3Sm1ReFBnT2NJZ0xiZzM4ay1IS004ZzRkd1ltSzZrODFFOVdtcFd2TEoySTJ4VXBhVEVDN29TcXotMS1td3JUZTFMX0NVWXFMbXp2amVmS0hDbW1ZLTZQWEhmZ0pabTdJOXpCRFVvZ1A2RnY0MTlNQVZPNUZsVF9aVHMtUWdCdzNna0pCNjZydldvSzVKTURtZw?oc=5",
+     "published": "2026-12-17T13:55:13+00:00"
+    },
+    {
+     "title": "What Does FDA Fast Track Status Mean for Aktis Oncology (NASDAQ:AKTS) and Its AKY-2519 Program?",
+     "publisher": "Kalkine",
+     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOMkctQlJwYURqVVhlU18yajljX2pfempnYWtpQ0JQQW4ySXFNSXlwNVFCNm8tY2MzSjZTdENYTENad09VeUZHYTJ1TnNTS0NxOWhpVzd0Nl9rVUY5ZG5jTGM4Q1U5enFlVEc2RGxScDdwUDBCNGNNRGNNblk4a2hxYWZfSGpHUE82ZldWZEY5ald2Qy03MUtTb19IdTBWM1lvaGtRMm0teEtsWlNHR2oxeUlJV3hyUTdxQ0RQN2FyVlFsRnJ6OE15bTl3?oc=5",
+     "published": "2026-12-17T06:25:00+00:00"
+    }
+   ]
+  },
+  {
+   "ticker": "AVTX",
+   "name": "Avalo Therapeutics Inc",
+   "return_pct": -7.76,
+   "contribution_bps": -0.9,
+   "headlines": []
+  },
+  {
+   "ticker": "CLYM",
+   "name": "Climb Bio Inc",
+   "return_pct": -7.63,
+   "contribution_bps": -1.03,
+   "headlines": [
+    {
+     "title": "Deutsche Bank initiates Climb Bio with Buy rating, sets $28 target",
+     "publisher": "scanx.trade",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVzQ3aHFkMzJxSW1SaDFpV2s5SzRGc2x2S1RtVldyTGdCa214Y1cybzZfWS1vLVh3c0pNdC1YTnFUam5hXzdiaU5aTUZpNzhYZXByS2R5ekVDRnRnaXpQajVJX09BZzYzN1VLVmYwZDl2aVg1VFJiTU1zVnROaUZ4VnE3U3h0VXZLQWp0bEFqRjlNUkdxM1JEWnJmbFJOMHlKRGtFaVB2WXpWN3pMSlZEVDNJMFMxNW8?oc=5",
+     "published": "2026-12-17T17:46:39+00:00"
+    },
+    {
+     "title": "Climb Bio, Inc. Enters Into Amended and Restated License Agreement",
+     "publisher": "Nasdaq",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOVkFyZlhybVlEVC1iWXNFNjVFV2JaS3EwQzdCd0NWdEVPTFFRNnhCbmhHQ2c0VWJQQXcwV0J1UjhwZ2ZwcjRnc2ctNWxfbWJGUFVZakM4VEZnNG5vMTJvYjk1S3hGbmRBeUxkXzZoTlFZbU1pNzFIeG5EMTNOdnVLTlB4SGZubm9kaVgxaUkwZS01TjlFS1E?oc=5",
+     "published": "2026-12-17T14:29:00+00:00"
+    },
+    {
+     "title": "Form 8K Climb Bio Inc For: 17 December By Investing.com",
+     "publisher": "Investing.com India",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQOFV0M21NNXM1ajBqSkRVMVBNVFZySXF0T0x2cUUxbHZZVkt4RWQ1Y2IxUjZzQjBBWktueVRBWGl0bm9jTi1lX1NPNFhkVzFfMmREUVVCT2FxVTNWMkd0SnR6cVJzYnhGUHZNUG9rdFlVYTRac2w2cmVlZkdCLS11bE9fT3FtQ1ZFd2JLWHdFems0b0tIMUNOdFpSVEFGODg?oc=5",
+     "published": "2026-12-17T12:45:17+00:00"
+    }
+   ]
+  },
+  {
+   "ticker": "OCGN",
+   "name": "Ocugen Inc",
+   "return_pct": 7.61,
+   "contribution_bps": 0.62,
+   "headlines": [
+    {
+     "title": "Ocugen stock meeting reset lowers proposed share increase",
+     "publisher": "AD HOC NEWS",
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNc2xSSEtlM0IzRUpCMG5jZXc0Z0JQVm0yOWF2RU81MW40ZTNEWnMtYUZHTDVuZ0lGbXNSaGVfdnJYNnVhbUJmQkhTN3BfU3ZzX3ZUUlByeC1Fb2xXX3JGUWV4OTVURXJuT0hHUkZGZ0EwOVp1dk16d2s0Qk9WRHl4dHdKWlhkNWFwcVU1TkFyRnVGYjRVY0FOUGFRNmlaMFoxOURmanMzcjdLWkhaTm5GeEFNNHloY0RKWHhQcw?oc=5",
+     "published": "2026-12-18T21:52:46+00:00"
+    },
+    {
+     "title": "Ocugen Inc. stock rises Thursday, still underperforms market",
+     "publisher": "MarketWatch",
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNZHBid0dJTE1MQzU5bzFUSnFRQW5MaEFGZjlCRUJVdDZhOFRCLXhEcDhQR2xTVWZRYlRYVmVOa3R4QVF5d2JnTUZMNzE3Q2dybktkaGY2ejNnQXZnVWpta2pVcTdjM1VTeldrbnJOM2lLcXJEQkx2QlE4QmRsSDFNUF9EVGNaUTdndVA5R1BFaExuLXBlUDNzNXBVTkJwbjJhM1lyMENKUm91aUl1anFZRFBfVVpoaU1KM1E?oc=5",
+     "published": "2026-12-17T22:28:00+00:00"
+    }
+   ]
+  },
+  {
+   "ticker": "FDMT",
+   "name": "4D Molecular Therapeutics In",
+   "return_pct": -7.26,
+   "contribution_bps": -0.88,
+   "headlines": []
+  },
+  {
+   "ticker": "TWST",
+   "name": "Twist Bioscience Corp",
+   "return_pct": 6.61,
+   "contribution_bps": 9.08,
+   "headlines": [
+    {
+     "title": "Twist Bioscience Stock Enters Bigger Russell Indexes So What Changes Now",
+     "publisher": "Yahoo Finance",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQVDBoVzdMWWdUS2JseDJiaFZqaWJSeVdWMlFHZFZHY2Rrek5lXzd6SXVWQlVwMXdVWll6S2w1dnY3WEZidVQyTDZBekZINUlMTnNJTUNaSTFCdnZFSWFOYXUyS0YzT1p3Ylg4TWtpN0lka0R1TzhSOE0yUEFSMngwQnVZeWc4MnRDcEVtaGFQVTJfVm9COHFzTmd5TjZVMVVyN2hZ?oc=5",
+     "published": "2026-12-18T05:19:00+00:00"
+    },
+    {
+     "title": "Twist Bioscience CFO Laponis Gifts 1,500 Shares to Charity",
+     "publisher": "kalkine.com",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVnVrRlBuRERJWGJ0OVd0ODdYaW04OS1QR2t1LUx0WlFCM3lEelNLcGo4SWp4ZmtPMzNfdjcwNThhWW1KWUs0RWpGQUFYVEc1SFlhV0dKREE3VnptWUp5azVNRXN5dkpKUFA5R1VwSUVXVFdNZ1FEbGpHOGhucE5CSkVjZDdNR3pxMmhwWmFyNXVBSHE4eC0waC1DS18?oc=5",
+     "published": "2026-12-17T21:10:30+00:00"
+    },
+    {
+     "title": "Twist Bioscience CFO Laponis Gifts 1,500 Shares",
+     "publisher": "StockTitan",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOT3NRcmRtTVRGVU9zR0RJdGc2RnVPUGVFeHlJQ1F5X0tZZS1tODQxTlJ5WXlYYlJNdjJfWHpXS2ZGcFFtSXdGOHNENmRXdnJVYWdXazI1WGNZcjgySXZVVlEtSjBkb2JfZWxQZXJ5cDdTSTg4Qlpndl9TeHFtbU51MENmdEF2bWdBMnJhM1pXel94VFVkYXFXaDU2VVN0SF81d1NYc1ZwMXM5UVZtb1NXR3Qyc0lzUQ?oc=5",
+     "published": "2026-12-17T21:05:58+00:00"
+    },
+    {
+     "title": "Twist Bioscience to Present at J.P. Morgan 2027 Healthcare Conference",
+     "publisher": "Business Wire",
+     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOZnhWTDZNbTBVWDQ5TDgwZWV2aHNNaUhtUXZ0YmdwUHR0V3A5TXo4d0hJQzl2SWNxNlJ0X0x3eFhQenJZRlRsT3FHSUt2V0FzQ1lfaHN3ZnRCYjBLVlM4dDJPa3dERHlSVlI0QzhsQWkzUV9RTkx6eTlyUlB4RkVDT0hjMHV2ZlljUVVsdlFSS3VWWTNlWmpOempjQjVPTUh4WC11LVRQanVWUkwtVUljbHdReGJYZHRkbmhvbWlrOXJQNmdF?oc=5",
+     "published": "2026-12-17T13:00:00+00:00"
+    },
+    {
+     "title": "Twist Bioscience raises FY26 sales guidance to $456M-$457M",
+     "publisher": "scanx.trade",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQeDZqTnlCMDRlTmttRmdQcDBzSV9rM1U4RDBMeGtSNlR1czhacXMyaTIzYzJMSDZkbkczNTFzVlJBRGpGZkVUMUotTldIY19CZVdvNkhQTENFaTZ6NDBXYWFmUjFIWlFNTmdldWR3djJ0RW9jV05fSXE0ZUl0T0hWMW9KUzZQLV9lb1VlMjdjSDRsZGFwQVNKckZqZjMzOXZ1NS1TaGwtZ3pieTlLQWw1MXl1UVdZdw?oc=5",
+     "published": "2026-12-16T20:50:35+00:00"
+    }
+   ]
+  },
+  {
+   "ticker": "ORKA",
+   "name": "Oruka Therapeutics Inc",
+   "return_pct": 2.66,
+   "contribution_bps": 4.78,
+   "headlines": [
+    {
+     "title": "Biotech Outlier in a Broad Advance: Oruka Therapeutics (NASDAQ:ORKA) Drifts Lower",
+     "publisher": "kalkine.com",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNWWp3QUthVno3cTRqRWZjNGhmM19MS01GX3JkeklFRGx1SDRzVDluNktjVUZiajZneEcxM3d0OEtrYWRxN09sUlhyN05NMWhUSThjb1lIYWFRcmtYdFYweDBsUWdJQS1aR0tRUDFVT0FTSEF1ZWlWRXY4bEUwbUpuMUVEYURaaGFieTJiMG9UaU9FMEVBTzNzOG02Q2VaYmhITkFZSUoyZDAxRG9Wd1VmblVhSQ?oc=5",
+     "published": "2026-12-18T09:40:00+00:00"
+    },
+    {
+     "title": "Oruka Therapeutics Announces Closing of Upsized $920",
+     "publisher": "GlobeNewswire",
+     "link": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxQMVVUNlBRYUo2OUY3RDl3X1hnWmNlSE5ROTZ1WFpacUZhVEtCWVdwd1gwRjJSRWJxUmVIU0JkQnpkV2ozZ0J2UFltal9nUHRmNHl3S211cnV4Nm1MRUlaMnRDamR0UC1Md2R0OXEzRW1YRDBNdnVKQ1VWRDE0SmRIVmhIRk5lRjVEUS0xdk5ISFJ4ZFhQVG1oVmJPUGtwTmY2RFpuX0t0am1PZHZwN1czZnhHTEpLZlpYQmdPaTktQWJpblRXT1FvcmMyV2FaM2w4RklvclJwWlp0WmM2X2R6ZFBBWnp0dE1fNm5aZjlpUjdjMk5pWThhclU0QzJQeTJOSGpwSnBLNzllSDBQSHRNZURIN0NEOXNfV1RXLXd1Znkxck1HVGhHRlNrSmdaNmNsckJPTlBWYkEzT2hxNEhlOTFVaG9PeFhKWGdoSm9SbGsxWjhVSDAxNw?oc=5",
+     "published": "2026-12-17T21:05:25+00:00"
+    },
+    {
+     "title": "Oruka Therapeutics COO sells $99,614 in common stock",
+     "publisher": "Investing.com",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQaUl6U3FNaVpTVzYtS09uWFdGWUsxQktjZTF3aWFUNUF1OVZLQUx6OEhjcDdqa21RNzQxWkItSkZLRXJlenFXMVkzUXJCbXdjR3dWX2ZvWWlKamVZYjMyQ1J6TEZIcDZ5cDZjaktzeUtfRVo3Rm04TGdEZ3pCVGo4SFhJdzB2TlhhS1V5WXFsRFRjWS1LVXFoMVJzWFFUZmZESndCLUtUOUtVWXJMTEtaRkxua1ZkQQ?oc=5",
+     "published": "2026-12-17T05:14:44+00:00"
+    },
+    {
+     "title": "Oruka Therapeutics chief medical officer sells $861,141 in stock",
+     "publisher": "Investing.com",
+     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOMjNrUEo1RlpUaXZ0S3VkcV9vbWM2RW1mMU9oNzYxLWVLMVhBaGpjSV90ekx2ZWIybEUwdUFyMGhKYzBLX2drcUMwSUlZOUYtMWlLUm1DZmZkdk8xOE15RzdIQ0Q3QVBEdXlTdVliUnlYLTQtdFdtamxPUktZT29tLWFhV0IyUThtZ2s4d3hnMGtHNHRHRW9JOGJ0QTVfN2ZfTW0tb3prYlFXcVdNb1JURUpHUzdfZGZkMUVEVTBNUGpmRjJRaUE?oc=5",
+     "published": "2026-12-17T05:09:44+00:00"
+    },
+    {
+     "title": "Oruka Therapeutics CEO sells $269,597 in stock for tax withholding",
+     "publisher": "Investing.com",
+     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNM2tUMWkwX2ZsMXIyOUd1d3Q4OU9neVpxNFR5X0ZlSUJ6NF95QUxDVXNGLXNtOHNyalFaM0ppelhOTU90NEhZc2ZKREtoTkNBU3NBQWRidjRuaEN1a2xTb3VNUzFuWENaYnJURnRpYVVMT1pkSUxqQWZLX1ZiQWMycjFzOVA4MFA0RTI3VGs0Z0lpX1p6TjV1enFfM2VfTTdKUkQ5bjU1a1M2V1JXcWtjcWhHVFdtMmNLSnA5YVhuR1VPMlEySHRSVg?oc=5",
+     "published": "2026-12-17T05:09:43+00:00"
+    }
+   ]
+  },
+  {
+   "ticker": "RXRX",
+   "name": "Recursion Pharmaceuticals A",
+   "return_pct": 7.26,
+   "contribution_bps": 3.49,
+   "headlines": [
+    {
+     "title": "Recursion Pharmaceuticals Stock Faces Questions Over Clinical Progress and Pipeline Prospects",
+     "publisher": "Yahoo Finance",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMWtfSUVoY054SlgxQ2VvbjFIMU5SWC1KNl9uVTlBbm0tRHF2ZjFPUUo2WUNuc212WENaeFZfUUVPcnVqZzhpR2hJbFRFUUJjZHo5bmZWRWRwNHFybkx4Y05iMDRKM3RSTF9lQnNXOWl2UzBIbU1GQnpma0pnVmxNbjZDSGhRNU1oblV5MXl5QXAxd2U3ajlFVG5INk13NGQweFNQLVFpYkVkbTdp?oc=5",
+     "published": "2026-12-18T23:16:31+00:00"
+    },
+    {
+     "title": "Recursion Pharmaceuticals (RXRX) Advances REC 4881, Is The Stock Still Below Fair Value?",
+     "publisher": "Simply Wall St",
+     "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQVmxkc0VsRVQxSEJCd0g3aGY2MEdLS2NraHg4cDhkNmVsMS1XSzB6T1hrSVBnbFpNMlFBN0pVeTJKTl9JV2dhdHVONnFZSVI5elkyLUFxMzlVTlM2U0h2aVhjelVIT0hlRHc2ZHZTRXVfa0lBam5uYXQxWUhES1pJTkduak00OGNKdnRJcll4MFZROVBDUzk0V0JIUjdCYko4Ni1uNkg0bHU3aUh3YWZCQjFtWU56Mlg3SlY2THR6VDFJRG5QV0JtY2xrM1pCYmJBVkcydjEtM2s4MnJ6aFJsdmFadnR1Rm9SckVibXZFN0U?oc=5",
+     "published": "2026-12-18T02:11:02+00:00"
+    },
+    {
+     "title": "Recursion (RXRX) Stock Jumps 13.4% Today in Broad Market Rally",
+     "publisher": "GuruFocus",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxObWpJUng0SGNjMVVqdVhUbmMzeVg2eEdCa0xWOVZKMGY4TGo5emxPVVhDbUUtcUVpd0dDYUVYREtkdDR3UGExSk9uaXJaTXhuaWpkY2QtNEUycERPcWJqMExxdUJwa1VVLUpLaXhxQ0IzY08tQjltU0laaUlGbkp2SVlLRmlOU2d3M0luUmlLXzNCeU5rOV9SMlE0cmZCdw?oc=5",
+     "published": "2026-12-17T21:17:24+00:00"
+    },
+    {
+     "title": "Recursion Pharmaceuticals climbs 10%, rebounding from five-session slide (RXRX)",
+     "publisher": "Seeking Alpha",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQYkQ4OHNhZmhOYVRPTUpuYnQyZHVoVXFVaHllR1hPWVJIdjBXMlpQbjNmd0NZeERxZmo1YlJyZ0NxRmdEbEJEQXhBb0o5cXpScmVrSDROallOYWY2MkJTUXpiLUJ3T0hVanduWkJid1pWQnloOVZSZGZkMnV6aFNKdnBMeU1kN3BJempwajVuakRXY2swZG1jOUtoTkMwLVNNUXNSV08yWFgtSGN0SWg5SHZ3SHJoT0E?oc=5",
+     "published": "2026-12-17T16:23:38+00:00"
+    },
+    {
+     "title": "Recursion Pharmaceuticals Rises 9% As Biotech Stocks Rally",
+     "publisher": "Timothy Sykes",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPclRROHRWRkVZbV9yNktWVTlOY0MzMml3N0phV2RzLXFzX2dnLXYwVENhcjJ6S1FPMTA2M3l5MEtURHZSRS1kQXJ1Y1FwYVFtendNUmVvbnlma3loYzhHT2lkMTVjWmZCSXpBUmc5d25xNENrRDg5YWZQS3JaX3NYNXBwdkQ3ZFF1bFNBMjFn?oc=5",
+     "published": "2026-12-17T14:40:00+00:00"
+    }
+   ]
+  },
+  {
+   "ticker": "SYRE",
+   "name": "Spyre Therapeutics Inc",
+   "return_pct": -3.78,
+   "contribution_bps": -6.79,
+   "headlines": [
+    {
+     "title": "Spyre Therapeutics Slides 3.8% as Traders Digest Recent Insider Sales and Financing Overhang",
+     "publisher": "Quiver Quantitative",
+     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPbTkzZ210Y1hCckVLSXdZRVBxYzdBVFZxLXdBcGh0dmFVSmJKWjdkYmxJWDV4M0JMNlhaY1piQ2dqcTRlZDlYRjlLMmZLbDFkWFlmTGxGaFBpQnZyVGE2ZUIzUi1HcHczeGEtX0lNMHhKRkE2cG5mNEtjXzhyWVpKeXBvUTg3NmpPOFpHVVpZWTh4bVBOelBYa1U1X2pYcWtSaFd6cC1jT1pQc2I2bDVycFd5OGVFZ3kwZjVUa1FKNS1menhvOGc?oc=5",
+     "published": "2026-12-18T21:21:00+00:00"
+    }
+   ]
+  }
+ ],
+ "rows": [
+  {
+   "id": "TWST-2026-12-18",
+   "date": "2026-12-18",
+   "ticker": "TWST",
+   "name": "Twist Bioscience Corp",
+   "weight_pct": 1.375,
+   "close": 130.38,
+   "return_pct": 6.61,
+   "contribution_bps": 9.08
+  },
+  {
+   "id": "ORKA-2026-12-18",
+   "date": "2026-12-18",
+   "ticker": "ORKA",
+   "name": "Oruka Therapeutics Inc",
+   "weight_pct": 1.7968,
+   "close": 119.61,
+   "return_pct": 2.66,
+   "contribution_bps": 4.78
+  },
+  {
+   "id": "RXRX-2026-12-18",
+   "date": "2026-12-18",
+   "ticker": "RXRX",
+   "name": "Recursion Pharmaceuticals A",
+   "weight_pct": 0.4806,
+   "close": 3.25,
+   "return_pct": 7.26,
+   "contribution_bps": 3.49
+  },
+  {
+   "id": "ERAS-2026-12-18",
+   "date": "2026-12-18",
+   "ticker": "ERAS",
+   "name": "Erasca Inc",
+   "weight_pct": 1.5375,
+   "close": 19.63,
+   "return_pct": 2.19,
+   "contribution_bps": 3.36
+  },
+  {
+   "id": "RLAY-2026-12-18",
+   "date": "2026-12-18",
+   "ticker": "RLAY",
+   "name": "Relay Therapeutics Inc",
+   "weight_pct": 1.1378,
+   "close": 25.01,
+   "return_pct": 2.08,
+   "contribution_bps": 2.37
+  },
+  {
+   "id": "GILD-2026-12-18",
+   "date": "2026-12-18",
+   "ticker": "GILD",
+   "name": "Gilead Sciences Inc",
+   "weight_pct": 1.4975,
+   "close": 156.56,
+   "return_pct": 1.29,
+   "contribution_bps": 1.94
+  },
+  {
+   "id": "AGIO-2026-12-18",
+   "date": "2026-12-18",
+   "ticker": "AGIO",
+   "name": "Agios Pharmaceuticals Inc",
+   "weight_pct": 0.471,
+   "close": 30.04,
+   "return_pct": 3.77,
+   "contribution_bps": 1.77
+  },
+  {
+   "id": "ALKS-2026-12-18",
+   "date": "2026-12-18",
+   "ticker": "ALKS",
+   "name": "Alkermes Plc",
+   "weight_pct": 2.145,
+   "close": 69.58,
+   "return_pct": 0.83,
+   "contribution_bps": 1.77
+  },
+  {
+   "id": "RARE-2026-12-18",
+   "date": "2026-12-18",
+   "ticker": "RARE",
+   "name": "Ultragenyx Pharmaceutical In",
+   "weight_pct": 0.9582,
+   "close": 20.0,
+   "return_pct": 1.57,
+   "contribution_bps": 1.51
+  },
+  {
+   "id": "BIIB-2026-12-18",
+   "date": "2026-12-18",
+   "ticker": "BIIB",
+   "name": "Biogen Inc",
+   "weight_pct": 1.9822,
+   "close": 298.74,
+   "return_pct": 0.75,
+   "contribution_bps": 1.48
+  },
+  {
+   "id": "ZBIO-2026-12-18",
+   "date": "2026-12-18",
+   "ticker": "ZBIO",
+   "name": "Zenas Biopharma Inc",
+   "weight_pct": 0.2484,
+   "close": 26.53,
+   "return_pct": 5.82,
+   "contribution_bps": 1.45
+  },
+  {
+   "id": "VCEL-2026-12-18",
+   "date": "2026-12-18",
+   "ticker": "VCEL",
+   "name": "Vericel Corp",
+   "weight_pct": 0.6505,
+   "close": 63.04,
+   "return_pct": 2.12,
+   "contribution_bps": 1.38
+  },
+  {
+   "id": "AMGN-2026-12-18",
+   "date": "2026-12-18",
+   "ticker": "AMGN",
+   "name": "Amgen Inc",
+   "weight_pct": 1.6991,
+   "close": 475.54,
+   "return_pct": 0.76,
+   "contribution_bps": 1.29
+  },
+  {
+   "id": "REGN-2026-12-18",
+   "date": "2026-12-18",
+   "ticker": "REGN",
+   "name": "Regeneron Pharmaceuticals",
+   "weight_pct": 1.7887,
+   "close": 1029.9,
+   "return_pct": 0.6,
+   "contribution_bps": 1.08
+  },
+  {
+   "id": "EXEL-2026-12-18",
+   "date": "2026-12-18",
+   "ticker": "EXEL",
+   "name": "Exelixis Inc",
+   "weight_pct": 1.6451,
+   "close": 68.42,
+   "return_pct": 0.62,
+   "contribution_bps": 1.02
+  },
+  {
+   "id": "VCYT-2026-12-18",
+   "date": "2026-12-18",
+   "ticker": "VCYT",
+   "name": "Veracyte Inc",
+   "weight_pct": 0.7494,
+   "close": 34.07,
+   "return_pct": 1.25,
+   "contribution_bps": 0.94
+  },
+  {
+   "id": "UTHR-2026-12-18",
+   "date": "2026-12-18",
+   "ticker": "UTHR",
+   "name": "United Therapeutics Corp",
+   "weight_pct": 1.551,
+   "close": 561.23,
+   "return_pct": 0.57,
+   "contribution_bps": 0.89
+  },
+  {
+   "id": "PURR-2026-12-18",
+   "date": "2026-12-18",
+   "ticker": "PURR",
+   "name": "Hyperliquid Strategies",
+   "weight_pct": 0.4589,
+   "close": 8.16,
+   "return_pct": 1.75,
+   "contribution_bps": 0.8
+  },
+  {
+   "id": "ALNY-2026-12-18",
+   "date": "2026-12-18",
+   "ticker": "ALNY",
+   "name": "Alnylam Pharmaceuticals Inc",
+   "weight_pct": 0.9366,
+   "close": 172.37,
+   "return_pct": 0.67,
+   "contribution_bps": 0.63
+  },
+  {
+   "id": "OCGN-2026-12-18",
+   "date": "2026-12-18",
+   "ticker": "OCGN",
+   "name": "Ocugen Inc",
+   "weight_pct": 0.0814,
+   "close": 0.85,
+   "return_pct": 7.61,
+   "contribution_bps": 0.62
+  },
+  {
+   "id": "PVLA-2026-12-18",
+   "date": "2026-12-18",
+   "ticker": "PVLA",
+   "name": "Palvella Therapeutics Inc",
+   "weight_pct": 0.6258,
+   "close": 182.49,
+   "return_pct": 0.9,
+   "contribution_bps": 0.56
+  },
+  {
+   "id": "REPL-2026-12-18",
+   "date": "2026-12-18",
+   "ticker": "REPL",
+   "name": "Replimune Group Inc",
+   "weight_pct": 0.5609,
+   "close": 23.78,
+   "return_pct": 0.72,
+   "contribution_bps": 0.4
+  },
+  {
+   "id": "KYMR-2026-12-18",
+   "date": "2026-12-18",
+   "ticker": "KYMR",
+   "name": "Kymera Therapeutics Inc",
+   "weight_pct": 1.6248,
+   "close": 159.3,
+   "return_pct": 0.19,
+   "contribution_bps": 0.31
+  },
+  {
+   "id": "IMVT-2026-12-18",
+   "date": "2026-12-18",
+   "ticker": "IMVT",
+   "name": "Immunovant Inc",
+   "weight_pct": 0.7134,
+   "close": 35.6,
+   "return_pct": 0.42,
+   "contribution_bps": 0.3
+  },
+  {
+   "id": "ABSI-2026-12-18",
+   "date": "2026-12-18",
+   "ticker": "ABSI",
+   "name": "Absci Corp",
+   "weight_pct": 0.4195,
+   "close": 8.94,
+   "return_pct": 0.68,
+   "contribution_bps": 0.28
+  },
+  {
+   "id": "IRWD-2026-12-18",
+   "date": "2026-12-18",
+   "ticker": "IRWD",
+   "name": "Ironwood Pharmaceuticals Inc",
+   "weight_pct": 0.1966,
+   "close": 6.28,
+   "return_pct": 1.29,
+   "contribution_bps": 0.25
+  },
+  {
+   "id": "GERN-2026-12-18",
+   "date": "2026-12-18",
+   "ticker": "GERN",
+   "name": "Geron Corp",
+   "weight_pct": 0.1666,
+   "close": 0.98,
+   "return_pct": 1.4,
+   "contribution_bps": 0.23
+  },
+  {
+   "id": "VNDA-2026-12-18",
+   "date": "2026-12-18",
+   "ticker": "VNDA",
+   "name": "Vanda Pharmaceuticals Inc",
+   "weight_pct": 0.0866,
+   "close": 5.18,
+   "return_pct": 2.17,
+   "contribution_bps": 0.19
+  },
+  {
+   "id": "EBS-2026-12-18",
+   "date": "2026-12-18",
+   "ticker": "EBS",
+   "name": "Emergent Biosolutions Inc",
+   "weight_pct": 0.0753,
+   "close": 5.0,
+   "return_pct": 2.46,
+   "contribution_bps": 0.19
+  },
+  {
+   "id": "NKTR-2026-12-18",
+   "date": "2026-12-18",
+   "ticker": "NKTR",
+   "name": "Nektar Therapeutics",
+   "weight_pct": 0.265,
+   "close": 28.65,
+   "return_pct": 0.65,
+   "contribution_bps": 0.17
+  },
+  {
+   "id": "ALT-2026-12-18",
+   "date": "2026-12-18",
+   "ticker": "ALT",
+   "name": "Altimmune Inc",
+   "weight_pct": 0.0578,
+   "close": 1.4,
+   "return_pct": 2.94,
+   "contribution_bps": 0.17
+  },
+  {
+   "id": "ABBV-2026-12-18",
+   "date": "2026-12-18",
+   "ticker": "ABBV",
+   "name": "Abbvie Inc",
+   "weight_pct": 1.5994,
+   "close": 285.17,
+   "return_pct": 0.1,
+   "contribution_bps": 0.16
+  },
+  {
+   "id": "ABUS-2026-12-18",
+   "date": "2026-12-18",
+   "ticker": "ABUS",
+   "name": "Arbutus Biopharma Corp",
+   "weight_pct": 0.1086,
+   "close": 4.13,
+   "return_pct": 1.47,
+   "contribution_bps": 0.16
+  },
+  {
+   "id": "CMPX-2026-12-18",
+   "date": "2026-12-18",
+   "ticker": "CMPX",
+   "name": "Compass Therapeutics Inc",
+   "weight_pct": 0.0344,
+   "close": 0.78,
+   "return_pct": 4.0,
+   "contribution_bps": 0.14
+  },
+  {
+   "id": "INSM-2026-12-18",
+   "date": "2026-12-18",
+   "ticker": "INSM",
+   "name": "Insmed Inc",
+   "weight_pct": 1.866,
+   "close": 170.4,
+   "return_pct": 0.06,
+   "contribution_bps": 0.11
+  },
+  {
+   "id": "SPRY-2026-12-18",
+   "date": "2026-12-18",
+   "ticker": "SPRY",
+   "name": "Ars Pharmaceuticals Inc",
+   "weight_pct": 0.0794,
+   "close": 3.87,
+   "return_pct": 1.31,
+   "contribution_bps": 0.1
+  },
+  {
+   "id": "CABA-2026-12-18",
+   "date": "2026-12-18",
+   "ticker": "CABA",
+   "name": "Cabaletta Bio Inc",
+   "weight_pct": 0.0171,
+   "close": 0.38,
+   "return_pct": 4.41,
+   "contribution_bps": 0.08
+  },
+  {
+   "id": "BMRN-2026-12-18",
+   "date": "2026-12-18",
+   "ticker": "BMRN",
+   "name": "Biomarin Pharmaceutical Inc",
+   "weight_pct": 1.4315,
+   "close": 65.35,
+   "return_pct": 0.02,
+   "contribution_bps": 0.02
+  },
+  {
+   "id": "CADL-2026-12-18",
+   "date": "2026-12-18",
+   "ticker": "CADL",
+   "name": "Candel Therapeutics Inc",
+   "weight_pct": 0.0552,
+   "close": 2.66,
+   "return_pct": 0.38,
+   "contribution_bps": 0.02
+  },
+  {
+   "id": "MNKD-2026-12-18",
+   "date": "2026-12-18",
+   "ticker": "MNKD",
+   "name": "Mannkind Corp",
+   "weight_pct": 0.299,
+   "close": 4.37,
+   "return_pct": 0.0,
+   "contribution_bps": 0.0
+  },
+  {
+   "id": "SMMT-2026-12-18",
+   "date": "2026-12-18",
+   "ticker": "SMMT",
+   "name": "Summit Therapeutics Inc",
+   "weight_pct": 0.8137,
+   "close": 23.44,
+   "return_pct": 0.0,
+   "contribution_bps": 0.0
+  },
+  {
+   "id": "AURA-2026-12-18",
+   "date": "2026-12-18",
+   "ticker": "AURA",
+   "name": "Aura Biosciences Inc",
+   "weight_pct": 0.0634,
+   "close": 7.07,
+   "return_pct": -0.14,
+   "contribution_bps": -0.01
+  },
+  {
+   "id": "BBOT-2026-12-18",
+   "date": "2026-12-18",
+   "ticker": "BBOT",
+   "name": "Bridgebio Oncology Therapeut",
+   "weight_pct": 0.0103,
+   "close": 1.59,
+   "return_pct": -2.45,
+   "contribution_bps": -0.03
+  },
+  {
+   "id": "MYGN-2026-12-18",
+   "date": "2026-12-18",
+   "ticker": "MYGN",
+   "name": "Myriad Genetics Inc",
+   "weight_pct": 0.1615,
+   "close": 5.96,
+   "return_pct": -0.17,
+   "contribution_bps": -0.03
+  },
+  {
+   "id": "ARQT-2026-12-18",
+   "date": "2026-12-18",
+   "ticker": "ARQT",
+   "name": "Arcutis Biotherapeutics Inc",
+   "weight_pct": 0.9547,
+   "close": 33.09,
+   "return_pct": -0.03,
+   "contribution_bps": -0.03
+  },
+  {
+   "id": "CAPR-2026-12-18",
+   "date": "2026-12-18",
+   "ticker": "CAPR",
+   "name": "Capricor Therapeutics Inc",
+   "weight_pct": 0.0284,
+   "close": 1.64,
+   "return_pct": -1.8,
+   "contribution_bps": -0.05
+  },
+  {
+   "id": "SANA-2026-12-18",
+   "date": "2026-12-18",
+   "ticker": "SANA",
+   "name": "Sana Biotechnology Inc",
+   "weight_pct": 0.1184,
+   "close": 2.26,
+   "return_pct": -0.44,
+   "contribution_bps": -0.05
+  },
+  {
+   "id": "HALO-2026-12-18",
+   "date": "2026-12-18",
+   "ticker": "HALO",
+   "name": "Halozyme Therapeutics Inc",
+   "weight_pct": 1.3398,
+   "close": 101.92,
+   "return_pct": -0.04,
+   "contribution_bps": -0.05
+  },
+  {
+   "id": "SLDB-2026-12-18",
+   "date": "2026-12-18",
+   "ticker": "SLDB",
+   "name": "Solid Biosciences Inc",
+   "weight_pct": 0.1218,
+   "close": 7.25,
+   "return_pct": -0.55,
+   "contribution_bps": -0.07
+  },
+  {
+   "id": "ARDX-2026-12-18",
+   "date": "2026-12-18",
+   "ticker": "ARDX",
+   "name": "Ardelyx Inc",
+   "weight_pct": 0.2222,
+   "close": 3.19,
+   "return_pct": -0.31,
+   "contribution_bps": -0.07
+  },
+  {
+   "id": "FTH-2026-12-18",
+   "date": "2026-12-18",
+   "ticker": "FTH",
+   "name": "Faeth Therapeutics Inc",
+   "weight_pct": 0.0143,
+   "close": 6.6,
+   "return_pct": -5.71,
+   "contribution_bps": -0.08
+  },
+  {
+   "id": "ASMB-2026-12-18",
+   "date": "2026-12-18",
+   "ticker": "ASMB",
+   "name": "Assembly Biosciences Inc",
+   "weight_pct": 0.0686,
+   "close": 23.52,
+   "return_pct": -1.22,
+   "contribution_bps": -0.08
+  },
+  {
+   "id": "DSGN-2026-12-18",
+   "date": "2026-12-18",
+   "ticker": "DSGN",
+   "name": "Design Therapeutics Inc",
+   "weight_pct": 0.0839,
+   "close": 9.28,
+   "return_pct": -1.28,
+   "contribution_bps": -0.11
+  },
+  {
+   "id": "BBIO-2026-12-18",
+   "date": "2026-12-18",
+   "ticker": "BBIO",
+   "name": "Bridgebio Pharma Inc",
+   "weight_pct": 1.7085,
+   "close": 92.05,
+   "return_pct": -0.07,
+   "contribution_bps": -0.11
+  },
+  {
+   "id": "PRTA-2026-12-18",
+   "date": "2026-12-18",
+   "ticker": "PRTA",
+   "name": "Prothena Corp Plc",
+   "weight_pct": 0.0683,
+   "close": 7.77,
+   "return_pct": -1.77,
+   "contribution_bps": -0.12
+  },
+  {
+   "id": "LXEO-2026-12-18",
+   "date": "2026-12-18",
+   "ticker": "LXEO",
+   "name": "Lexeo Therapeutics Inc",
+   "weight_pct": 0.0511,
+   "close": 3.26,
+   "return_pct": -3.55,
+   "contribution_bps": -0.18
+  },
+  {
+   "id": "AVBP-2026-12-18",
+   "date": "2026-12-18",
+   "ticker": "AVBP",
+   "name": "Arrivent Biopharma Inc",
+   "weight_pct": 0.1026,
+   "close": 11.48,
+   "return_pct": -1.88,
+   "contribution_bps": -0.19
+  },
+  {
+   "id": "ALLO-2026-12-18",
+   "date": "2026-12-18",
+   "ticker": "ALLO",
+   "name": "Allogene Therapeutics Inc",
+   "weight_pct": 0.072,
+   "close": 0.79,
+   "return_pct": -2.74,
+   "contribution_bps": -0.2
+  },
+  {
+   "id": "MNPR-2026-12-18",
+   "date": "2026-12-18",
+   "ticker": "MNPR",
+   "name": "Monopar Therapeutics Inc",
+   "weight_pct": 0.1047,
+   "close": 78.27,
+   "return_pct": -2.04,
+   "contribution_bps": -0.21
+  },
+  {
+   "id": "ADMA-2026-12-18",
+   "date": "2026-12-18",
+   "ticker": "ADMA",
+   "name": "Adma Biologics Inc",
+   "weight_pct": 0.5555,
+   "close": 12.78,
+   "return_pct": -0.39,
+   "contribution_bps": -0.22
+  },
+  {
+   "id": "MDXG-2026-12-18",
+   "date": "2026-12-18",
+   "ticker": "MDXG",
+   "name": "Mimedx Group Inc",
+   "weight_pct": 0.0526,
+   "close": 2.92,
+   "return_pct": -4.58,
+   "contribution_bps": -0.24
+  },
+  {
+   "id": "STTK-2026-12-18",
+   "date": "2026-12-18",
+   "ticker": "STTK",
+   "name": "Shattuck Labs Inc",
+   "weight_pct": 0.0768,
+   "close": 4.25,
+   "return_pct": -3.19,
+   "contribution_bps": -0.24
+  },
+  {
+   "id": "COAG-2026-12-18",
+   "date": "2026-12-18",
+   "ticker": "COAG",
+   "name": "Hemab Therapeutics Holdings",
+   "weight_pct": 0.2445,
+   "close": 49.2,
+   "return_pct": -1.05,
+   "contribution_bps": -0.26
+  },
+  {
+   "id": "NGNE-2026-12-18",
+   "date": "2026-12-18",
+   "ticker": "NGNE",
+   "name": "Neurogene Inc",
+   "weight_pct": 0.0537,
+   "close": 20.03,
+   "return_pct": -4.85,
+   "contribution_bps": -0.26
+  },
+  {
+   "id": "GLUE-2026-12-18",
+   "date": "2026-12-18",
+   "ticker": "GLUE",
+   "name": "Monte Rosa Therapeutics Inc",
+   "weight_pct": 0.2061,
+   "close": 10.1,
+   "return_pct": -1.46,
+   "contribution_bps": -0.3
+  },
+  {
+   "id": "OVID-2026-12-18",
+   "date": "2026-12-18",
+   "ticker": "OVID",
+   "name": "Ovid Therapeutics Inc",
+   "weight_pct": 0.075,
+   "close": 2.71,
+   "return_pct": -4.06,
+   "contribution_bps": -0.3
+  },
+  {
+   "id": "RYTM-2026-12-18",
+   "date": "2026-12-18",
+   "ticker": "RYTM",
+   "name": "Rhythm Pharmaceuticals Inc",
+   "weight_pct": 1.4457,
+   "close": 127.55,
+   "return_pct": -0.21,
+   "contribution_bps": -0.31
+  },
+  {
+   "id": "QUIT-2026-12-18",
+   "date": "2026-12-18",
+   "ticker": "QUIT",
+   "name": "Achieve Life Sciences Inc",
+   "weight_pct": 0.1031,
+   "close": 4.99,
+   "return_pct": -3.11,
+   "contribution_bps": -0.32
+  },
+  {
+   "id": "CBIO-2026-12-18",
+   "date": "2026-12-18",
+   "ticker": "CBIO",
+   "name": "Crescent Biopharma Inc",
+   "weight_pct": 0.0758,
+   "close": 22.81,
+   "return_pct": -4.48,
+   "contribution_bps": -0.34
+  },
+  {
+   "id": "TYRA-2026-12-18",
+   "date": "2026-12-18",
+   "ticker": "TYRA",
+   "name": "Tyra Biosciences Inc",
+   "weight_pct": 0.292,
+   "close": 26.17,
+   "return_pct": -1.17,
+   "contribution_bps": -0.34
+  },
+  {
+   "id": "JANX-2026-12-18",
+   "date": "2026-12-18",
+   "ticker": "JANX",
+   "name": "Janux Therapeutics Inc",
+   "weight_pct": 0.1135,
+   "close": 10.16,
+   "return_pct": -3.05,
+   "contribution_bps": -0.35
+  },
+  {
+   "id": "NRIX-2026-12-18",
+   "date": "2026-12-18",
+   "ticker": "NRIX",
+   "name": "Nurix Therapeutics Inc",
+   "weight_pct": 0.3402,
+   "close": 16.08,
+   "return_pct": -1.05,
+   "contribution_bps": -0.36
+  },
+  {
+   "id": "IDYA-2026-12-18",
+   "date": "2026-12-18",
+   "ticker": "IDYA",
+   "name": "Ideaya Biosciences Inc",
+   "weight_pct": 0.4209,
+   "close": 27.54,
+   "return_pct": -0.86,
+   "contribution_bps": -0.36
+  },
+  {
+   "id": "EDIT-2026-12-18",
+   "date": "2026-12-18",
+   "ticker": "EDIT",
+   "name": "Editas Medicine Inc",
+   "weight_pct": 0.0755,
+   "close": 1.77,
+   "return_pct": -5.35,
+   "contribution_bps": -0.4
+  },
+  {
+   "id": "DMRA-2026-12-18",
+   "date": "2026-12-18",
+   "ticker": "DMRA",
+   "name": "Damora Therapeutics Inc",
+   "weight_pct": 0.2347,
+   "close": 33.27,
+   "return_pct": -2.03,
+   "contribution_bps": -0.48
+  },
+  {
+   "id": "PTCT-2026-12-18",
+   "date": "2026-12-18",
+   "ticker": "PTCT",
+   "name": "Ptc Therapeutics Inc",
+   "weight_pct": 1.2842,
+   "close": 61.26,
+   "return_pct": -0.37,
+   "contribution_bps": -0.48
+  },
+  {
+   "id": "CTMX-2026-12-18",
+   "date": "2026-12-18",
+   "ticker": "CTMX",
+   "name": "Cytomx Therapeutics Inc",
+   "weight_pct": 0.1115,
+   "close": 2.2,
+   "return_pct": -4.35,
+   "contribution_bps": -0.48
+  },
+  {
+   "id": "GRAL-2026-12-18",
+   "date": "2026-12-18",
+   "ticker": "GRAL",
+   "name": "Grail Inc",
+   "weight_pct": 0.8498,
+   "close": 90.33,
+   "return_pct": -0.59,
+   "contribution_bps": -0.5
+  },
+  {
+   "id": "RGNX-2026-12-18",
+   "date": "2026-12-18",
+   "ticker": "RGNX",
+   "name": "Regenxbio Inc",
+   "weight_pct": 0.1381,
+   "close": 7.03,
+   "return_pct": -3.7,
+   "contribution_bps": -0.51
+  },
+  {
+   "id": "RIGL-2026-12-18",
+   "date": "2026-12-18",
+   "ticker": "RIGL",
+   "name": "Rigel Pharmaceuticals Inc",
+   "weight_pct": 0.1775,
+   "close": 38.11,
+   "return_pct": -2.88,
+   "contribution_bps": -0.51
+  },
+  {
+   "id": "JBIO-2026-12-18",
+   "date": "2026-12-18",
+   "ticker": "JBIO",
+   "name": "Jade Biosciences Inc",
+   "weight_pct": 0.2918,
+   "close": 17.5,
+   "return_pct": -1.8,
+   "contribution_bps": -0.52
+  },
+  {
+   "id": "CGEM-2026-12-18",
+   "date": "2026-12-18",
+   "ticker": "CGEM",
+   "name": "Cullinan Therapeutics Inc",
+   "weight_pct": 0.1094,
+   "close": 8.88,
+   "return_pct": -4.93,
+   "contribution_bps": -0.54
+  },
+  {
+   "id": "TSHA-2026-12-18",
+   "date": "2026-12-18",
+   "ticker": "TSHA",
+   "name": "Taysha Gene Therapies Inc",
+   "weight_pct": 0.2022,
+   "close": 4.01,
+   "return_pct": -2.67,
+   "contribution_bps": -0.54
+  },
+  {
+   "id": "SNDX-2026-12-18",
+   "date": "2026-12-18",
+   "ticker": "SNDX",
+   "name": "Syndax Pharmaceuticals Inc",
+   "weight_pct": 0.2048,
+   "close": 8.18,
+   "return_pct": -2.85,
+   "contribution_bps": -0.58
+  },
+  {
+   "id": "PRME-2026-12-18",
+   "date": "2026-12-18",
+   "ticker": "PRME",
+   "name": "Prime Medicine Inc",
+   "weight_pct": 0.1496,
+   "close": 4.16,
+   "return_pct": -3.93,
+   "contribution_bps": -0.59
+  },
+  {
+   "id": "KURA-2026-12-18",
+   "date": "2026-12-18",
+   "ticker": "KURA",
+   "name": "Kura Oncology Inc",
+   "weight_pct": 0.1735,
+   "close": 6.91,
+   "return_pct": -3.43,
+   "contribution_bps": -0.59
+  },
+  {
+   "id": "NBIX-2026-12-18",
+   "date": "2026-12-18",
+   "ticker": "NBIX",
+   "name": "Neurocrine Biosciences Inc",
+   "weight_pct": 1.4735,
+   "close": 161.34,
+   "return_pct": -0.41,
+   "contribution_bps": -0.6
+  },
+  {
+   "id": "TNGX-2026-12-18",
+   "date": "2026-12-18",
+   "ticker": "TNGX",
+   "name": "Tango Therapeutics Inc",
+   "weight_pct": 1.0533,
+   "close": 26.95,
+   "return_pct": -0.66,
+   "contribution_bps": -0.7
+  },
+  {
+   "id": "SVRA-2026-12-18",
+   "date": "2026-12-18",
+   "ticker": "SVRA",
+   "name": "Savara Inc",
+   "weight_pct": 0.1286,
+   "close": 4.0,
+   "return_pct": -5.44,
+   "contribution_bps": -0.7
+  },
+  {
+   "id": "KLRA-2026-12-18",
+   "date": "2026-12-18",
+   "ticker": "KLRA",
+   "name": "Kailera Therapeutics Inc",
+   "weight_pct": 0.1687,
+   "close": 13.85,
+   "return_pct": -4.22,
+   "contribution_bps": -0.71
+  },
+  {
+   "id": "SRPT-2026-12-18",
+   "date": "2026-12-18",
+   "ticker": "SRPT",
+   "name": "Sarepta Therapeutics Inc",
+   "weight_pct": 0.3971,
+   "close": 13.8,
+   "return_pct": -1.81,
+   "contribution_bps": -0.72
+  },
+  {
+   "id": "IMMX-2026-12-18",
+   "date": "2026-12-18",
+   "ticker": "IMMX",
+   "name": "Immix Biopharma Inc",
+   "weight_pct": 0.1277,
+   "close": 6.13,
+   "return_pct": -5.69,
+   "contribution_bps": -0.73
+  },
+  {
+   "id": "BCAX-2026-12-18",
+   "date": "2026-12-18",
+   "ticker": "BCAX",
+   "name": "Bicara Therapeutics Inc",
+   "weight_pct": 0.1065,
+   "close": 9.51,
+   "return_pct": -6.86,
+   "contribution_bps": -0.73
+  },
+  {
+   "id": "IRON-2026-12-18",
+   "date": "2026-12-18",
+   "ticker": "IRON",
+   "name": "Disc Medicine Inc",
+   "weight_pct": 0.5798,
+   "close": 83.26,
+   "return_pct": -1.29,
+   "contribution_bps": -0.75
+  },
+  {
+   "id": "AKTS-2026-12-18",
+   "date": "2026-12-18",
+   "ticker": "AKTS",
+   "name": "Aktis Oncology Inc",
+   "weight_pct": 0.0914,
+   "close": 17.24,
+   "return_pct": -8.2,
+   "contribution_bps": -0.75
+  },
+  {
+   "id": "SGMT-2026-12-18",
+   "date": "2026-12-18",
+   "ticker": "SGMT",
+   "name": "Sagimet Biosciences Inc A",
+   "weight_pct": 0.1284,
+   "close": 9.98,
+   "return_pct": -6.25,
+   "contribution_bps": -0.8
+  },
+  {
+   "id": "FDMT-2026-12-18",
+   "date": "2026-12-18",
+   "ticker": "FDMT",
+   "name": "4D Molecular Therapeutics In",
+   "weight_pct": 0.1205,
+   "close": 9.96,
+   "return_pct": -7.26,
+   "contribution_bps": -0.88
+  },
+  {
+   "id": "QURE-2026-12-18",
+   "date": "2026-12-18",
+   "ticker": "QURE",
+   "name": "Uniqure Nv",
+   "weight_pct": 0.4007,
+   "close": 20.19,
+   "return_pct": -2.23,
+   "contribution_bps": -0.89
+  },
+  {
+   "id": "AVTX-2026-12-18",
+   "date": "2026-12-18",
+   "ticker": "AVTX",
+   "name": "Avalo Therapeutics Inc",
+   "weight_pct": 0.1159,
+   "close": 7.61,
+   "return_pct": -7.76,
+   "contribution_bps": -0.9
+  },
+  {
+   "id": "VRTX-2026-12-18",
+   "date": "2026-12-18",
+   "ticker": "VRTX",
+   "name": "Vertex Pharmaceuticals Inc",
+   "weight_pct": 1.4307,
+   "close": 524.96,
+   "return_pct": -0.64,
+   "contribution_bps": -0.92
+  },
+  {
+   "id": "VOR-2026-12-18",
+   "date": "2026-12-18",
+   "ticker": "VOR",
+   "name": "Vor Biopharma Inc",
+   "weight_pct": 0.2398,
+   "close": 22.1,
+   "return_pct": -3.91,
+   "contribution_bps": -0.94
+  },
+  {
+   "id": "IONS-2026-12-18",
+   "date": "2026-12-18",
+   "ticker": "IONS",
+   "name": "Ionis Pharmaceuticals Inc",
+   "weight_pct": 0.7003,
+   "close": 27.42,
+   "return_pct": -1.37,
+   "contribution_bps": -0.96
+  },
+  {
+   "id": "ORIC-2026-12-18",
+   "date": "2026-12-18",
+   "ticker": "ORIC",
+   "name": "Oric Pharmaceuticals Inc",
+   "weight_pct": 0.2112,
+   "close": 8.73,
+   "return_pct": -4.59,
+   "contribution_bps": -0.97
+  },
+  {
+   "id": "INBX-2026-12-18",
+   "date": "2026-12-18",
+   "ticker": "INBX",
+   "name": "Inhibrx Biosciences Inc",
+   "weight_pct": 0.2381,
+   "close": 73.62,
+   "return_pct": -4.1,
+   "contribution_bps": -0.98
+  },
+  {
+   "id": "CLYM-2026-12-18",
+   "date": "2026-12-18",
+   "ticker": "CLYM",
+   "name": "Climb Bio Inc",
+   "weight_pct": 0.1346,
+   "close": 12.1,
+   "return_pct": -7.63,
+   "contribution_bps": -1.03
+  },
+  {
+   "id": "OLMA-2026-12-18",
+   "date": "2026-12-18",
+   "ticker": "OLMA",
+   "name": "Olema Oncology Inc",
+   "weight_pct": 0.1616,
+   "close": 7.37,
+   "return_pct": -6.59,
+   "contribution_bps": -1.07
+  },
+  {
+   "id": "VSTM-2026-12-18",
+   "date": "2026-12-18",
+   "ticker": "VSTM",
+   "name": "Verastem Inc",
+   "weight_pct": 0.1841,
+   "close": 8.08,
+   "return_pct": -5.83,
+   "contribution_bps": -1.07
+  },
+  {
+   "id": "MLYS-2026-12-18",
+   "date": "2026-12-18",
+   "ticker": "MLYS",
+   "name": "Mineralys Therapeutics Inc",
+   "weight_pct": 0.1884,
+   "close": 12.64,
+   "return_pct": -5.88,
+   "contribution_bps": -1.11
+  },
+  {
+   "id": "DYN-2026-12-18",
+   "date": "2026-12-18",
+   "ticker": "DYN",
+   "name": "Dyne Therapeutics Inc",
+   "weight_pct": 0.7925,
+   "close": 18.81,
+   "return_pct": -1.42,
+   "contribution_bps": -1.12
+  },
+  {
+   "id": "INCY-2026-12-18",
+   "date": "2026-12-18",
+   "ticker": "INCY",
+   "name": "Incyte Corp",
+   "weight_pct": 1.3254,
+   "close": 117.35,
+   "return_pct": -0.85,
+   "contribution_bps": -1.13
+  },
+  {
+   "id": "ANNX-2026-12-18",
+   "date": "2026-12-18",
+   "ticker": "ANNX",
+   "name": "Annexon Inc",
+   "weight_pct": 0.0977,
+   "close": 1.54,
+   "return_pct": -12.0,
+   "contribution_bps": -1.17
+  },
+  {
+   "id": "CLDX-2026-12-18",
+   "date": "2026-12-18",
+   "ticker": "CLDX",
+   "name": "Celldex Therapeutics Inc",
+   "weight_pct": 0.445,
+   "close": 28.29,
+   "return_pct": -2.68,
+   "contribution_bps": -1.19
+  },
+  {
+   "id": "CRVS-2026-12-18",
+   "date": "2026-12-18",
+   "ticker": "CRVS",
+   "name": "Corvus Pharmaceuticals Inc",
+   "weight_pct": 0.1891,
+   "close": 10.21,
+   "return_pct": -6.59,
+   "contribution_bps": -1.25
+  },
+  {
+   "id": "IOVA-2026-12-18",
+   "date": "2026-12-18",
+   "ticker": "IOVA",
+   "name": "Iovance Biotherapeutics Inc",
+   "weight_pct": 0.6715,
+   "close": 6.13,
+   "return_pct": -1.92,
+   "contribution_bps": -1.29
+  },
+  {
+   "id": "NTLA-2026-12-18",
+   "date": "2026-12-18",
+   "ticker": "NTLA",
+   "name": "Intellia Therapeutics Inc",
+   "weight_pct": 0.4101,
+   "close": 9.7,
+   "return_pct": -3.19,
+   "contribution_bps": -1.31
+  },
+  {
+   "id": "VIR-2026-12-18",
+   "date": "2026-12-18",
+   "ticker": "VIR",
+   "name": "Vir Biotechnology Inc",
+   "weight_pct": 0.24,
+   "close": 9.33,
+   "return_pct": -5.47,
+   "contribution_bps": -1.31
+  },
+  {
+   "id": "MRNA-2026-12-18",
+   "date": "2026-12-18",
+   "ticker": "MRNA",
+   "name": "Moderna Inc",
+   "weight_pct": 2.515,
+   "close": 240.76,
+   "return_pct": -0.53,
+   "contribution_bps": -1.34
+  },
+  {
+   "id": "NVAX-2026-12-18",
+   "date": "2026-12-18",
+   "ticker": "NVAX",
+   "name": "Novavax Inc",
+   "weight_pct": 0.3297,
+   "close": 7.19,
+   "return_pct": -4.13,
+   "contribution_bps": -1.36
+  },
+  {
+   "id": "TGTX-2026-12-18",
+   "date": "2026-12-18",
+   "ticker": "TGTX",
+   "name": "Tg Therapeutics Inc",
+   "weight_pct": 1.6926,
+   "close": 65.02,
+   "return_pct": -0.81,
+   "contribution_bps": -1.37
+  },
+  {
+   "id": "CYTK-2026-12-18",
+   "date": "2026-12-18",
+   "ticker": "CYTK",
+   "name": "Cytokinetics Inc",
+   "weight_pct": 0.9738,
+   "close": 50.38,
+   "return_pct": -1.49,
+   "contribution_bps": -1.45
+  },
+  {
+   "id": "PGEN-2026-12-18",
+   "date": "2026-12-18",
+   "ticker": "PGEN",
+   "name": "Precigen Inc",
+   "weight_pct": 0.2422,
+   "close": 4.19,
+   "return_pct": -6.26,
+   "contribution_bps": -1.52
+  },
+  {
+   "id": "BHVN-2026-12-18",
+   "date": "2026-12-18",
+   "ticker": "BHVN",
+   "name": "Biohaven Ltd",
+   "weight_pct": 0.4985,
+   "close": 13.68,
+   "return_pct": -3.05,
+   "contribution_bps": -1.52
+  },
+  {
+   "id": "STOK-2026-12-18",
+   "date": "2026-12-18",
+   "ticker": "STOK",
+   "name": "Stoke Therapeutics Inc",
+   "weight_pct": 0.4334,
+   "close": 33.31,
+   "return_pct": -3.73,
+   "contribution_bps": -1.62
+  },
+  {
+   "id": "VERA-2026-12-18",
+   "date": "2026-12-18",
+   "ticker": "VERA",
+   "name": "Vera Therapeutics Inc",
+   "weight_pct": 0.5437,
+   "close": 30.11,
+   "return_pct": -3.0,
+   "contribution_bps": -1.63
+  },
+  {
+   "id": "IMNM-2026-12-18",
+   "date": "2026-12-18",
+   "ticker": "IMNM",
+   "name": "Immunome Inc",
+   "weight_pct": 0.2782,
+   "close": 14.05,
+   "return_pct": -5.89,
+   "contribution_bps": -1.64
+  },
+  {
+   "id": "TVTX-2026-12-18",
+   "date": "2026-12-18",
+   "ticker": "TVTX",
+   "name": "Travere Therapeutics Inc",
+   "weight_pct": 1.2786,
+   "close": 59.23,
+   "return_pct": -1.28,
+   "contribution_bps": -1.64
+  },
+  {
+   "id": "VRDN-2026-12-18",
+   "date": "2026-12-18",
+   "ticker": "VRDN",
+   "name": "Viridian Therapeutics Inc",
+   "weight_pct": 0.9675,
+   "close": 39.88,
+   "return_pct": -1.77,
+   "contribution_bps": -1.72
+  },
+  {
+   "id": "XNCR-2026-12-18",
+   "date": "2026-12-18",
+   "ticker": "XNCR",
+   "name": "Xencor Inc",
+   "weight_pct": 0.4992,
+   "close": 38.7,
+   "return_pct": -3.46,
+   "contribution_bps": -1.72
+  },
+  {
+   "id": "BCRX-2026-12-18",
+   "date": "2026-12-18",
+   "ticker": "BCRX",
+   "name": "Biocryst Pharmaceuticals Inc",
+   "weight_pct": 0.4903,
+   "close": 7.18,
+   "return_pct": -3.62,
+   "contribution_bps": -1.78
+  },
+  {
+   "id": "CDNA-2026-12-18",
+   "date": "2026-12-18",
+   "ticker": "CDNA",
+   "name": "Caredx Inc",
+   "weight_pct": 1.1295,
+   "close": 88.1,
+   "return_pct": -1.59,
+   "contribution_bps": -1.79
+  },
+  {
+   "id": "ANAB-2026-12-18",
+   "date": "2026-12-18",
+   "ticker": "ANAB",
+   "name": "Anaptysbio Inc",
+   "weight_pct": 0.315,
+   "close": 48.51,
+   "return_pct": -5.82,
+   "contribution_bps": -1.83
+  },
+  {
+   "id": "ACAD-2026-12-18",
+   "date": "2026-12-18",
+   "ticker": "ACAD",
+   "name": "Acadia Pharmaceuticals Inc",
+   "weight_pct": 0.4545,
+   "close": 18.47,
+   "return_pct": -4.05,
+   "contribution_bps": -1.84
+  },
+  {
+   "id": "CGON-2026-12-18",
+   "date": "2026-12-18",
+   "ticker": "CGON",
+   "name": "Cg Oncology Inc",
+   "weight_pct": 1.1567,
+   "close": 77.29,
+   "return_pct": -1.63,
+   "contribution_bps": -1.88
+  },
+  {
+   "id": "ROIV-2026-12-18",
+   "date": "2026-12-18",
+   "ticker": "ROIV",
+   "name": "Roivant Sciences Ltd",
+   "weight_pct": 1.4277,
+   "close": 41.68,
+   "return_pct": -1.47,
+   "contribution_bps": -2.09
+  },
+  {
+   "id": "COGT-2026-12-18",
+   "date": "2026-12-18",
+   "ticker": "COGT",
+   "name": "Cogent Biosciences Inc",
+   "weight_pct": 1.0036,
+   "close": 26.37,
+   "return_pct": -2.12,
+   "contribution_bps": -2.12
+  },
+  {
+   "id": "TRAX-2026-12-18",
+   "date": "2026-12-18",
+   "ticker": "TRAX",
+   "name": "First Tracks Biotherapeu W/I",
+   "weight_pct": 0.4294,
+   "close": 48.89,
+   "return_pct": -4.96,
+   "contribution_bps": -2.13
+  },
+  {
+   "id": "CRSP-2026-12-18",
+   "date": "2026-12-18",
+   "ticker": "CRSP",
+   "name": "Crispr Therapeutics Ag",
+   "weight_pct": 1.0903,
+   "close": 41.2,
+   "return_pct": -1.97,
+   "contribution_bps": -2.15
+  },
+  {
+   "id": "RCUS-2026-12-18",
+   "date": "2026-12-18",
+   "ticker": "RCUS",
+   "name": "Arcus Biosciences Inc",
+   "weight_pct": 0.3398,
+   "close": 16.05,
+   "return_pct": -6.58,
+   "contribution_bps": -2.23
+  },
+  {
+   "id": "SRRK-2026-12-18",
+   "date": "2026-12-18",
+   "ticker": "SRRK",
+   "name": "Scholar Rock Holding Corp",
+   "weight_pct": 0.8001,
+   "close": 44.66,
+   "return_pct": -2.81,
+   "contribution_bps": -2.25
+  },
+  {
+   "id": "IBRX-2026-12-18",
+   "date": "2026-12-18",
+   "ticker": "IBRX",
+   "name": "Immunitybio Inc",
+   "weight_pct": 0.4442,
+   "close": 3.77,
+   "return_pct": -5.16,
+   "contribution_bps": -2.29
+  },
+  {
+   "id": "DNLI-2026-12-18",
+   "date": "2026-12-18",
+   "ticker": "DNLI",
+   "name": "Denali Therapeutics Inc",
+   "weight_pct": 0.6775,
+   "close": 22.39,
+   "return_pct": -3.57,
+   "contribution_bps": -2.42
+  },
+  {
+   "id": "DNTH-2026-12-18",
+   "date": "2026-12-18",
+   "ticker": "DNTH",
+   "name": "Dianthus Therapeutics Inc",
+   "weight_pct": 1.3857,
+   "close": 103.12,
+   "return_pct": -1.89,
+   "contribution_bps": -2.62
+  },
+  {
+   "id": "MDGL-2026-12-18",
+   "date": "2026-12-18",
+   "ticker": "MDGL",
+   "name": "Madrigal Pharmaceuticals Inc",
+   "weight_pct": 1.1999,
+   "close": 454.33,
+   "return_pct": -2.27,
+   "contribution_bps": -2.72
+  },
+  {
+   "id": "ARWR-2026-12-18",
+   "date": "2026-12-18",
+   "ticker": "ARWR",
+   "name": "Arrowhead Pharmaceuticals In",
+   "weight_pct": 0.7933,
+   "close": 44.77,
+   "return_pct": -3.62,
+   "contribution_bps": -2.87
+  },
+  {
+   "id": "PCVX-2026-12-18",
+   "date": "2026-12-18",
+   "ticker": "PCVX",
+   "name": "Vaxcyte Inc",
+   "weight_pct": 0.9381,
+   "close": 47.7,
+   "return_pct": -3.34,
+   "contribution_bps": -3.14
+  },
+  {
+   "id": "MIRM-2026-12-18",
+   "date": "2026-12-18",
+   "ticker": "MIRM",
+   "name": "Mirum Pharmaceuticals Inc",
+   "weight_pct": 1.301,
+   "close": 108.04,
+   "return_pct": -2.53,
+   "contribution_bps": -3.3
+  },
+  {
+   "id": "VKTX-2026-12-18",
+   "date": "2026-12-18",
+   "ticker": "VKTX",
+   "name": "Viking Therapeutics Inc",
+   "weight_pct": 1.3106,
+   "close": 38.78,
+   "return_pct": -2.66,
+   "contribution_bps": -3.49
+  },
+  {
+   "id": "SLS-2026-12-18",
+   "date": "2026-12-18",
+   "ticker": "SLS",
+   "name": "Sellas Life Sciences Group I",
+   "weight_pct": 0.6201,
+   "close": 10.81,
+   "return_pct": -5.67,
+   "contribution_bps": -3.52
+  },
+  {
+   "id": "CELC-2026-12-18",
+   "date": "2026-12-18",
+   "ticker": "CELC",
+   "name": "Celcuity Inc",
+   "weight_pct": 0.7227,
+   "close": 59.78,
+   "return_pct": -5.43,
+   "contribution_bps": -3.93
+  },
+  {
+   "id": "BEAM-2026-12-18",
+   "date": "2026-12-18",
+   "ticker": "BEAM",
+   "name": "Beam Therapeutics Inc",
+   "weight_pct": 0.9406,
+   "close": 27.36,
+   "return_pct": -4.39,
+   "contribution_bps": -4.12
+  },
+  {
+   "id": "RVMD-2026-12-18",
+   "date": "2026-12-18",
+   "ticker": "RVMD",
+   "name": "Revolution Medicines Inc",
+   "weight_pct": 1.2335,
+   "close": 175.43,
+   "return_pct": -3.36,
+   "contribution_bps": -4.14
+  },
+  {
+   "id": "KRYS-2026-12-18",
+   "date": "2026-12-18",
+   "ticker": "KRYS",
+   "name": "Krystal Biotech Inc",
+   "weight_pct": 1.4483,
+   "close": 346.5,
+   "return_pct": -3.01,
+   "contribution_bps": -4.36
+  },
+  {
+   "id": "NTRA-2026-12-18",
+   "date": "2026-12-18",
+   "ticker": "NTRA",
+   "name": "Natera Inc",
+   "weight_pct": 1.3856,
+   "close": 313.08,
+   "return_pct": -3.46,
+   "contribution_bps": -4.79
+  },
+  {
+   "id": "PTGX-2026-12-18",
+   "date": "2026-12-18",
+   "ticker": "PTGX",
+   "name": "Protagonist Therapeutics Inc",
+   "weight_pct": 1.4801,
+   "close": 147.62,
+   "return_pct": -3.47,
+   "contribution_bps": -5.13
+  },
+  {
+   "id": "SYRE-2026-12-18",
+   "date": "2026-12-18",
+   "ticker": "SYRE",
+   "name": "Spyre Therapeutics Inc",
+   "weight_pct": 1.7941,
+   "close": 106.34,
+   "return_pct": -3.78,
+   "contribution_bps": -6.79
+  },
+  {
+   "id": "KOD-2026-12-18",
+   "date": "2026-12-18",
+   "ticker": "KOD",
+   "name": "Kodiak Sciences Inc",
+   "weight_pct": 1.6453,
+   "close": 121.08,
+   "return_pct": -9.91,
+   "contribution_bps": -16.31
+  },
+  {
+   "id": "PRAX-2026-12-18",
+   "date": "2026-12-18",
+   "ticker": "PRAX",
+   "name": "Praxis Precision Medicines I",
+   "weight_pct": 1.4776,
+   "close": 314.19,
+   "return_pct": -13.1,
+   "contribution_bps": -19.35
+  }
+ ]
+}
