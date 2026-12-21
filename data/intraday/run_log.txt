@@ -1,3 +1,6 @@
+
+1 Failed download:
+['NVAX']: OperationalError('database is locked')
 Holdings download: HTTP 200, application/vnd.openxmlformats-officedocument.spreadsheetml.sheet, 29214 bytes
 First rows of holdings sheet:
                         0                                     1           2        3         4       5            6               7
@@ -9,7 +12,8 @@ First rows of holdings sheet:
 5            ALKERMES PLC                                  ALKS   G01767105  B3P6D26  1.870136       -      2857190             USD
 6  ORUKA THERAPEUTICS INC                                  ORKA   687604108  BKVF0J2  1.754653       -      1559459             USD
 7   TWIST BIOSCIENCE CORP                                  TWST   90184D100  BGKG6G7   1.65454       -      1349014             USD
-  ANNX: 1 search results, none recent and naming 'Annexon' (e.g. 'Annexon, Inc. (ANNX) Stock Price, News, Quote & History')
+Retrying prices for: NVAX
+  IBRX: 4 search results, none recent and naming 'Immunitybio' (e.g. 'Immunitybio Stock Price Forecast. Should You Buy IBRX?')
   CDNA: 5 search results, none recent and naming 'Caredx' (e.g. 'CareDx, Inc. (CDNA) Stock Price, News, Quote & History')
   TVTX: 2 search results, none recent and naming 'Travere Therapeutics' (e.g. 'Travere Therapeutics appoints Bradley Campbell as next CEO')
-2026-12-21 8:21 AM PT: XBI 159.4 (+0.61%), 1 checkpoints, 14 movers (news searches: 14 via Google, 0 via Bing, 0 failed)
+2026-12-21 10:21 AM PT: XBI 158.7 (+0.17%), 2 checkpoints, 14 movers (news searches: 5 via Google, 0 via Bing, 0 failed)
