@@ -1,13 +1,15 @@
-Holdings download: HTTP 200, application/vnd.openxmlformats-officedocument.spreadsheetml.sheet, 29725 bytes
+Holdings download: HTTP 200, application/vnd.openxmlformats-officedocument.spreadsheetml.sheet, 29214 bytes
 First rows of holdings sheet:
-                0                                     1           2        3         4       5            6               7
-0      Fund Name:  State Street® SPDR® S&P® Biotech ETF         NaN      NaN       NaN     NaN          NaN             NaN
-1  Ticker Symbol:                                   XBI         NaN      NaN       NaN     NaN          NaN             NaN
-2       Holdings:                     As of 17-Dec-2026         NaN      NaN       NaN     NaN          NaN             NaN
-3             NaN                                   NaN         NaN      NaN       NaN     NaN          NaN             NaN
-4            Name                                Ticker  Identifier    SEDOL    Weight  Sector  Shares Held  Local Currency
-5     MODERNA INC                                  MRNA   60770K107  BGSXTS3  2.515006       -      1086384             USD
-6    ALKERMES PLC                                  ALKS   G01767105  B3P6D26   2.14501       -      3249876             USD
-7      BIOGEN INC                                  BIIB   09062X103  2455965  1.982155       -       698929             USD
-  AVTX: 3 search results, none recent and naming 'Avalo Therapeutics' (e.g. 'Avalo Therapeutics Stock Price Forecast. Should You Buy AVTX?')
-2026-12-18 2:18 PM PT: XBI 158.43 (-1.30%), 5 checkpoints, 14 movers (news searches: 5 via Google, 0 via Bing, 0 failed)
+                        0                                     1           2        3         4       5            6               7
+0              Fund Name:  State Street® SPDR® S&P® Biotech ETF         NaN      NaN       NaN     NaN          NaN             NaN
+1          Ticker Symbol:                                   XBI         NaN      NaN       NaN     NaN          NaN             NaN
+2               Holdings:                     As of 18-Dec-2026         NaN      NaN       NaN     NaN          NaN             NaN
+3                     NaN                                   NaN         NaN      NaN       NaN     NaN          NaN             NaN
+4                    Name                                Ticker  Identifier    SEDOL    Weight  Sector  Shares Held  Local Currency
+5            ALKERMES PLC                                  ALKS   G01767105  B3P6D26  1.870136       -      2857190             USD
+6  ORUKA THERAPEUTICS INC                                  ORKA   687604108  BKVF0J2  1.754653       -      1559459             USD
+7   TWIST BIOSCIENCE CORP                                  TWST   90184D100  BGKG6G7   1.65454       -      1349014             USD
+  ANNX: 1 search results, none recent and naming 'Annexon' (e.g. 'Annexon, Inc. (ANNX) Stock Price, News, Quote & History')
+  CDNA: 5 search results, none recent and naming 'Caredx' (e.g. 'CareDx, Inc. (CDNA) Stock Price, News, Quote & History')
+  TVTX: 2 search results, none recent and naming 'Travere Therapeutics' (e.g. 'Travere Therapeutics appoints Bradley Campbell as next CEO')
+2026-12-21 8:21 AM PT: XBI 159.4 (+0.61%), 1 checkpoints, 14 movers (news searches: 14 via Google, 0 via Bing, 0 failed)
