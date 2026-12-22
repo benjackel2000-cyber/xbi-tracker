@@ -35,7 +35,7 @@ Nasdaq calendar 2027-01: failed (HTTPSConnectionPool(host='api.nasdaq.com', port
   Retension Pharmaceuticals: matched RTSN (Retension Pharmaceuticals, Inc.), first trade 2026-10-09
   ADARx Pharmaceuticals: matched ADRX (ADARx Pharmaceuticals, Inc.), first trade 2026-09-25
   Electra Therapeutics: matched ETRA (Electra Therapeutics, Inc.), first trade 2026-09-18
-  Vogenx: matched VOGX (VOGENX INC), first trade 2026-08-12
+  Vogenx: matched VOGX (Vogenx Inc), first trade 2026-08-12
   Latigo Biotherapeutics: matched LTGO (Latigo Biotherapeutics, Inc.), first trade 2026-08-07
   BlossomHill Therapeutics: matched BLSM (BlossomHill Therapeutics, Inc.), first trade 2026-08-07
   Braveheart Bio: matched BRVE (Braveheart Bio, Inc.), first trade 2026-08-06
@@ -47,5 +47,5 @@ Nasdaq calendar 2027-01: failed (HTTPSConnectionPool(host='api.nasdaq.com', port
   Eikon Therapeutics: matched EIKN (Eikon Therapeutics, Inc.), first trade 2026-02-05
   Aktis Oncology: matched AKTS (Aktis Oncology, Inc.), first trade 2026-01-09
 31 IPOs, 30 with tickers: ADRX AGMB AKTS ALMR APMD ASPE ATTO AVLN BBTX BLSM BRVE COAG CTY EIKN ETRA GENB IAM KARD KLRA LTGO LYCA MANE ODTX PBLS RTSN SCTX SGP SPTX VOGX WWB
-Prices through 2026-12-17: 30 priced IPOs with prices (20 above offer), 0 upcoming, 0 filed. Every IPO at offer: 54.28% vs same money in XBI 13.84%, IPO ETF -2.84%.
+Prices through 2026-12-21: 30 priced IPOs with prices (17 above offer), 0 upcoming, 0 filed. Every IPO at offer: 50.47% vs same money in XBI 12.14%, IPO ETF -1.63%.
 No ticker found for: TRexBio
