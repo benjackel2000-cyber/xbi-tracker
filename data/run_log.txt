@@ -1,18 +1,15 @@
-
-1 Failed download:
-['TRAX']: OperationalError('database is locked')
-Holdings download: HTTP 200, application/vnd.openxmlformats-officedocument.spreadsheetml.sheet, 29219 bytes
+Holdings download: HTTP 200, application/vnd.openxmlformats-officedocument.spreadsheetml.sheet, 29171 bytes
 First rows of holdings sheet:
                         0                                     1           2        3         4       5            6               7
 0              Fund Name:  State Street® SPDR® S&P® Biotech ETF         NaN      NaN       NaN     NaN          NaN             NaN
 1          Ticker Symbol:                                   XBI         NaN      NaN       NaN     NaN          NaN             NaN
-2               Holdings:                     As of 21-Dec-2026         NaN      NaN       NaN     NaN          NaN             NaN
+2               Holdings:                     As of 22-Dec-2026         NaN      NaN       NaN     NaN          NaN             NaN
 3                     NaN                                   NaN         NaN      NaN       NaN     NaN          NaN             NaN
 4                    Name                                Ticker  Identifier    SEDOL    Weight  Sector  Shares Held  Local Currency
-5            ALKERMES PLC                                  ALKS   G01767105  B3P6D26  1.800218       -      3006830             USD
-6   TWIST BIOSCIENCE CORP                                  TWST   90184D100  BGKG6G7  1.774424       -      1419734             USD
-7  ORUKA THERAPEUTICS INC                                  ORKA   687604108  BKVF0J2  1.742073       -      1641149             USD
+5  ORUKA THERAPEUTICS INC                                  ORKA   687604108  BKVF0J2  1.804218       -      1644647             USD
+6            ALKERMES PLC                                  ALKS   G01767105  B3P6D26  1.795564       -      3013238             USD
+7   TWIST BIOSCIENCE CORP                                  TWST   90184D100  BGKG6G7  1.634432       -      1422758             USD
 Parsed 150 holdings; weights sum to 99.9%
-Retrying prices for: TRAX
-Movers with headlines: 11/11 (news searches: 11 via Google, 0 via Bing, 0 failed)
-2026-12-21: 150/150 holdings priced; sum of contributions -1.2 bps vs XBI -0.2%
+  PRME: 1 search results, none recent and naming 'Prime Medicine' (e.g. 'EDIT: Editas Medicine Inc. filed SEC Form 8-K: Leadership Update')
+Movers with headlines: 11/12 (news searches: 12 via Google, 0 via Bing, 0 failed)
+2026-12-22: 150/150 holdings priced; sum of contributions -148.3 bps vs XBI -1.66%
