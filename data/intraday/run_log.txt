@@ -1,3 +1,6 @@
+
+1 Failed download:
+['IBRX']: OperationalError('database is locked')
 Holdings download: HTTP 200, application/vnd.openxmlformats-officedocument.spreadsheetml.sheet, 29180 bytes
 First rows of holdings sheet:
                         0                                     1           2        3         4       5            6               7
@@ -9,4 +12,5 @@ First rows of holdings sheet:
 5  ORUKA THERAPEUTICS INC                                  ORKA   687604108  BKVF0J2  1.805663       -      1601505             USD
 6            ALKERMES PLC                                  ALKS   G01767105  B3P6D26  1.802748       -      2934206             USD
 7   TWIST BIOSCIENCE CORP                                  TWST   90184D100  BGKG6G7   1.60394       -      1385462             USD
+Retrying prices for: IBRX
 Latest price bar is 2026-12-24, not today (2026-12-25) — market closed or not open yet. Nothing to do.
