@@ -1,25 +1,245 @@
 {
- "generated_at": "2026-12-27T18:03:09+00:00",
- "covers_since": "2026-12-24T18:02:54+00:00",
+ "generated_at": "2026-12-28T22:24:52+00:00",
+ "covers_since": "2026-12-25T22:24:37+00:00",
  "sources": {
   "BioPharma Dive": "10 items, 0 kept",
   "Fierce Biotech": "failed: HTTPError",
-  "PR Newswire (health)": "20 items, 0 kept",
+  "PR Newswire (health)": "20 items, 1 kept",
   "Google News: site:endpts.com deal OR licensing OR acquire OR raises": "0 items, 0 kept",
-  "Google News: site:globenewswire.com therapeutics license agreement OR acquisition OR financing": "0 items, 0 kept",
-  "Google News: site:businesswire.com therapeutics license agreement OR acquisition OR financing": "3 items, 0 kept",
-  "Google News: site:biospace.com deal OR acquisition OR financing": "18 items, 2 kept",
-  "Google News: biotech license agreement upfront milestone": "1 items, 1 kept",
-  "Google News: pharma to acquire biotech per share": "56 items, 5 kept",
+  "Google News: site:globenewswire.com therapeutics license agreement OR acquisition OR financing": "6 items, 2 kept",
+  "Google News: site:businesswire.com therapeutics license agreement OR acquisition OR financing": "9 items, 0 kept",
+  "Google News: site:biospace.com deal OR acquisition OR financing": "26 items, 3 kept",
+  "Google News: biotech license agreement upfront milestone": "8 items, 7 kept",
+  "Google News: pharma to acquire biotech per share": "52 items, 3 kept",
   "Google News: biotech collaboration agreement upfront": "0 items, 0 kept",
-  "Google News: biotech Series A financing": "6 items, 0 kept",
-  "Google News: biotech Series B financing": "0 items, 0 kept",
+  "Google News: biotech Series A financing": "11 items, 2 kept",
+  "Google News: biotech Series B financing": "1 items, 1 kept",
   "Google News: biotech Series C financing": "0 items, 0 kept",
-  "Google News: biotech IPO prices": "11 items, 1 kept",
-  "Google News: biotech raises million financing": "10 items, 0 kept"
+  "Google News: biotech IPO prices": "12 items, 4 kept",
+  "Google News: biotech raises million financing": "6 items, 2 kept"
  },
- "count": 9,
+ "count": 22,
  "items": [
+  {
+   "title": "Rockville Company Secures Cancer Drug Licensing Deal Worth Up to $880 Million",
+   "publisher": "The MoCo Show -",
+   "feed": "Google News: biotech license agreement upfront milestone",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOcG9DUEE3WE1XMl8tT01xb1hMMzVlbkg0UEMxcXhBWkV6dDJuR0FVSmMxOGpBbnhNOEtlVU1HSHBUX1FrX205WnJNbEllLUxaSFVNYkFULWs2TTFlbnJnUEtYN0hMakxSZ19HSjRBaXNHLVp4NFNHZTBCeWpuWmFnTzA1QkFDOEtyd3JVbmF2cjBYbnRlb2c3M055cTZReU5uWGg1UERERVE4T296b2c?oc=5",
+   "published": "2026-12-28T19:00:01+00:00",
+   "summary": "Rockville Company Secures Cancer Drug Licensing Deal Worth Up to $880 Million &nbsp;&nbsp; The MoCo Show -",
+   "kinds": [
+    "deal"
+   ]
+  },
+  {
+   "title": "ACROBiosystems and bioSeedin Jointly Launch the \"Design to Deal\" Global AI Protein Drug Design Challenge",
+   "publisher": "PR Newswire (health)",
+   "feed": "PR Newswire (health)",
+   "link": "https://www.prnewswire.com/news-releases/acrobiosystems-and-bioseedin-jointly-launch-the-design-to-deal-global-ai-protein-drug-design-challenge-302975227.html",
+   "published": "2026-12-28T18:05:00+00:00",
+   "summary": "SAN DIEGO, Dec. 28, 2026 /PRNewswire/ -- The \"Design to Deal\" Global AI Protein Drug Design Challenge has officially launched. The challenge is jointly introduced by ACROBiosystems and bioSeedin, and was announced on December 9 at the 2026 AIDD Innovation Conference (ADIC). Guided by the...",
+   "kinds": [
+    "deal"
+   ]
+  },
+  {
+   "title": "Boston biotech revives IPO plans after shelving $200M offering over market conditions",
+   "publisher": "The Business Journals",
+   "feed": "Google News: biotech Series A financing",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQdWItZUNSQ2hWWXppb1lPX3VzVWNMOXpKWnl3X2tFdDd3bkZLT3BLYzNWSVFHWHAyZTBualo0N2FCQTNILTRmal9waDVIdnRKVGJNczhKNnA3TEVZempMenJSLWF3UmxzZHFVQ3RXT2QtdEJ4WFNBVFZTei16UW5nS3BhcnZBN1ZwLWNLcWNLb0V1ODA5S0lB?oc=5",
+   "published": "2026-12-28T17:31:00+00:00",
+   "summary": "Boston biotech revives IPO plans after shelving $200M offering over market conditions &nbsp;&nbsp; The Business Journals",
+   "kinds": [
+    "funding"
+   ]
+  },
+  {
+   "title": "Johnson & Johnson Completes Acquisition of Ollin Biosciences Strengthening Ophthalmology Pipeline",
+   "publisher": "BioSpace",
+   "feed": "Google News: site:biospace.com deal OR acquisition OR financing",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxORERPRzZMMnY0VzdXOXE3QlFGMUJyTllod2RpRGcxWVhyZFVoSGFySTRaanIyZGZPeXFoQmtiNGppWDNCN1pKZkRGRGpwd2p3N0daRTVUOWFMMlNBVnZndzd3ZTd0aHBwR0tMSmIxeDJWSzRXem5tbW9LS0tuRkhUOThQTldkd1ZrWTBaMmhTR0Z5eHlRWUdvaUk3MFR3WFh6Qjk3QzV4bF9sNWJTZEZLemtkTGJWaVdEal9wZmczS01aN2JTMkNtQXBlYk80eG9l?oc=5",
+   "published": "2026-12-28T15:48:28+00:00",
+   "summary": "Johnson & Johnson Completes Acquisition of Ollin Biosciences Strengthening Ophthalmology Pipeline &nbsp;&nbsp; BioSpace",
+   "kinds": [
+    "deal"
+   ]
+  },
+  {
+   "title": "Synkrino Development Company Announces Collaboration with Mayo Clinic",
+   "publisher": "BioSpace",
+   "feed": "Google News: site:biospace.com deal OR acquisition OR financing",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNQzNVQUhZbTNEM1c2dFVlck5uZl81SnZZcDFHbExlNmcyRmFLcGlxTXVtaGx0NGZhRVQxZFZQekpnX01tdnRrY3R5UFk0aV9iVFpsVXp5dGpWVzU4ekgzSXgtTkl2cXZmQXhGWWdsOE9zcGZXVDJjaHBWMnVydzNZdlNtU09UcklRLWI2UkZWYURtclRUVGg0czROZUprSGhiYWtpYzc2ajU3M2l3RVE?oc=5",
+   "published": "2026-12-28T15:48:28+00:00",
+   "summary": "Synkrino Development Company Announces Collaboration with Mayo Clinic &nbsp;&nbsp; BioSpace",
+   "kinds": [
+    "deal"
+   ]
+  },
+  {
+   "title": "How an Obesity-Drug Licensing Deal Put AbbVie (NYSE:ABBV) in the S&P 500 Spotlight",
+   "publisher": "kalkine.com",
+   "feed": "Google News: biotech license agreement upfront milestone",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNMFRWZmxLNWVTNnU1Q2ZaSE9WbWRac2EtVFdocW4xbVE1azFQeFVGX2h4MDNCUEJoUXA1S0lNV1FGNHlGYVJRYm05cjRvdHFMU09QWElIRUJZcTEwTmNMdU9pS1FnR3lWeUdqUnVCTlJjQ0pxZUI2d0lVTXB5emttYVRPWkl3NndhQk1PODBDcGZJdHNqM1dvOG9xUGFhazF1aVZaXzJxb1p4ekQxdDV6N0trVDc?oc=5",
+   "published": "2026-12-28T13:44:00+00:00",
+   "summary": "How an Obesity-Drug Licensing Deal Put AbbVie (NYSE:ABBV) in the S&P 500 Spotlight &nbsp;&nbsp; kalkine.com",
+   "kinds": [
+    "deal"
+   ]
+  },
+  {
+   "title": "Wedbush raises Dianthus Therapeutics price target to $132, maintains Outperform rating",
+   "publisher": "Business Upturn",
+   "feed": "Google News: biotech raises million financing",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNZl9aVGlySDZ4WVpfcG5YOHJyQUJhamtJUEl1SXY1M0tkVkVsdDBldlBlZjN6eEMyUmxHNTZPdExUYnNlVno0eEtQTkVhcWVYX0VZRy05ekNoVHRiLXIwbGxlQWo0MjY3RzFkQ1piMW9jcC10UDJvVEI2Mjd6RHMzWGNLRDlpT3d5OGtjb2twRXJvaDI3QmhoWFgzb0RHOE44ZnN1cGQxUEZzZW1PellIZHB4b0xCTGlDbzQ1VkM4NUFCMmxTbDhEVWFQcUQzUQ?oc=5",
+   "published": "2026-12-28T13:39:00+00:00",
+   "summary": "Wedbush raises Dianthus Therapeutics price target to $132, maintains Outperform rating &nbsp;&nbsp; Business Upturn",
+   "kinds": [
+    "funding"
+   ]
+  },
+  {
+   "title": "Fairmount Biotech IPO Closes at $75M on December 21",
+   "publisher": "kalkine.com",
+   "feed": "Google News: biotech IPO prices",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQdjIyMWdQd0NPX1hYOUd4ZjdKNVNoRThHU3E2eE85WGJVNEZfWXR2bTgyN05tZnI4TUlwTGlJelRYQml0bUdSLXE5R1dSelh3cVc3WWR2TXRmUjhpS0loS2otVVdHUURYTktzMFBicjVjalNtV09BOVRobXJaUWpTSTU0OUtCVUMzQ1JiY08zWkpYOUE?oc=5",
+   "published": "2026-12-28T13:03:28+00:00",
+   "summary": "Fairmount Biotech IPO Closes at $75M on December 21 &nbsp;&nbsp; kalkine.com",
+   "kinds": [
+    "funding"
+   ]
+  },
+  {
+   "title": "Fairmount Biotech Opportunities Completes $75 Million IPO",
+   "publisher": "TradingView",
+   "feed": "Google News: biotech IPO prices",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOQ3R5Wk9jOFBuNzF4QmdYTFk5UW9Ec0xsc2ZIekpZYWZhSHN6cHpndXhkTDVUc2Z1MHZUcTZtRzRtempLZDVVSkduLUpWXzRKb05aWm5aYnBMNmltLVNZZ1JMWVVsZ1RiNVJsZThwR0IydGRzWXR6TDRTeVRNb1RJR01XNV9WVXFHbGJka0ZPT0lxOWpkbDB1bF9vVzN6NzJpcl9jb2hGUmR6OXNoUEJmU0JPUFZIRFh1SkE?oc=5",
+   "published": "2026-12-28T13:01:00+00:00",
+   "summary": "Fairmount Biotech Opportunities Completes $75 Million IPO &nbsp;&nbsp; TradingView",
+   "kinds": [
+    "funding"
+   ]
+  },
+  {
+   "title": "Fairmount Biotech Opportunities Completes $75M IPO",
+   "publisher": "StockTitan",
+   "feed": "Google News: biotech IPO prices",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTDItYUlqVm0tbmt0Y1doT09MdlRxNUl5TUtlaWE3bEJoeGU3UXh1X2pQT251djdWTUs3VW40RUtKOE1obU9tOWhWbng1dWVwZGtNaUFEM2xxNjZRUENXSG1Kbm1tT1lNQi1RRDlQQ3lRbE9OWUdwRHE0UGNWUW9teGtXVHRXem5WZFEydERYSU5MczI3WXFnMHRrbXJWOEpDZzZVZ1pKTncyRWFuZjBjVVRyTThua0dkLTc4T09QYkxrdw?oc=5",
+   "published": "2026-12-28T13:00:54+00:00",
+   "summary": "Fairmount Biotech Opportunities Completes $75M IPO &nbsp;&nbsp; StockTitan",
+   "kinds": [
+    "funding"
+   ]
+  },
+  {
+   "title": "Psyence BioMed Signs Definitive Agreement Securing U.S. Ibogaine License, Supply and Distribution Rights",
+   "publisher": "GlobeNewswire",
+   "feed": "Google News: site:globenewswire.com therapeutics license agreement OR acquisition OR financing",
+   "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNcTR4UGFid1F5aWptNFgyYlV3S0tEZVVSWnpDNUNfNjg3LWtwOUFRTndKZm5vN2kwOWdmWXBhUEUxN0FfNk1KeVdYMHg3MjE1R0I3Z2hnSWhiR2sxVkJzS3oteFJkQ1ZIRm0zUkJSNVdHMTEzU2laQ0dUUlB3VWlnZHZjVTlLYU42TndvUGRlWmptZ2c1b05UeHM3TEV3Q1RCMFZvUEZsQ19VdnhQQ09NUzljaHpEMXF2d1lwcGlPTC11ZlJIQ3VDa3BnbkRzYkVYVnJwOUs2VTdXekhnZWd0R3lLVGtyZzZteGtpOV83bXN4dHJtTVUwRjhTNk1nWXozQ2d6RQ?oc=5",
+   "published": "2026-12-28T12:00:00+00:00",
+   "summary": "Psyence BioMed Signs Definitive Agreement Securing U.S. Ibogaine License, Supply and Distribution Rights &nbsp;&nbsp; GlobeNewswire",
+   "kinds": [
+    "deal"
+   ]
+  },
+  {
+   "title": "The largest pharma acquisition since 2023: Here are the year's most notable deals",
+   "publisher": "MedWatch",
+   "feed": "Google News: pharma to acquire biotech per share",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9selVKU296cFdfOFU2Y0RUTGcxdFdSeHRDNTM0Tzd2WEtYRjBrM3lfSXV3NTA5a1JBRDlBRU9CNVhCSkdyMkhZWGowQ0FSZGRfa0VZYWFCWDFpc1p4eHhCREdmVHVkZF80TDJJ?oc=5",
+   "published": "2026-12-28T11:46:54+00:00",
+   "summary": "The largest pharma acquisition since 2023: Here are the year's most notable deals &nbsp;&nbsp; MedWatch",
+   "kinds": [
+    "deal"
+   ]
+  },
+  {
+   "title": "Korean drugmaker Yuhan licenses three allergy candidates from GI Innovation",
+   "publisher": "\ub354\ud30c\ub9c8\ub274\uc2a4",
+   "feed": "Google News: biotech license agreement upfront milestone",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1lZmJvNzE4ckxHNlNwcEFMdmNPSmdaUjhfSlBhU0FYdW8zdG55UzlTNUdBaFFCNTJIR04zUzNNOVVZa0FMN0gwbm5yRURSNUpGNGNPZnNtcUluMFJLcmFPcXBFbl9DeDZRZkFkZEVaaWUzSEFO?oc=5",
+   "published": "2026-12-28T10:10:41+00:00",
+   "summary": "Korean drugmaker Yuhan licenses three allergy candidates from GI Innovation &nbsp;&nbsp; \ub354\ud30c\ub9c8\ub274\uc2a4",
+   "kinds": [
+    "deal"
+   ]
+  },
+  {
+   "title": "Santhera\u2019s Licensing Partner, Nxera Pharma Announces AGAMREE\u00ae (Vamorolone) has received Orphan Drug Designation in Japan for the Treatment of Duchenne Muscular Dystrophy",
+   "publisher": "BioSpace",
+   "feed": "Google News: site:biospace.com deal OR acquisition OR financing",
+   "link": "https://news.google.com/rss/articles/CBMirAJBVV95cUxPdGhWUDBTc2JSWHg5TkNoYjlLZllCeWxfYkc4WVRha3FPRUYyemxIeGZDTUc5MUlXa3k1eVNhc1B2N0cxZWplVjk2WjJMOFB4QWdOV2FDVWR4WnZFeVRNTDFaTHBjRjJsNEtMdFZ6WGVMblF4ZmoyVFp6MEZqRDlTRzhVZUJmUXl4THRtajRleDhfRjM0SWtRSVl6bE81V0ZQdTdhWUpXVGI2TnlncDRyWTdkYW94aGFqOXZlSnlxaWVUMkMzeUV5Ty1iY3dVZTFHWFV0UjZVMzJualAySlJMSk5QTGxzaldPYzBhejNYeFA2NVh1QnVndnd0T2ZoZG42c3FEajAxTjJNVTlESTRFcHhFZUZMdERUT2VaSmViRXpYZC1ZbFdWaS1vMmw?oc=5",
+   "published": "2026-12-28T10:02:51+00:00",
+   "summary": "Santhera\u2019s Licensing Partner, Nxera Pharma Announces AGAMREE\u00ae (Vamorolone) has received Orphan Drug Designation in Japan for the Treatment of Duchenne Muscular Dystrophy &nbsp;&nbsp; BioSpace",
+   "kinds": [
+    "deal"
+   ]
+  },
+  {
+   "title": "Yuhan Licenses Three More Allergy Drug Candidates in Deal Worth Up to 503.5 Billion Won",
+   "publisher": "Seoul Economic Daily",
+   "feed": "Google News: biotech license agreement upfront milestone",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOREpiOVdpMlN1UTRHUFdSVGR5eko1SXNzYV8tejYwR2VSbDZDYkpQSThER19nczQtdnluVmd0dTJWNld5Y1BKWS1uQXBvNENWWVJxMTlLcmNBSnlsdTZtUm1hYnVhQXh0SmdzcGhUTTJvcWV2QWdaY2drazZGUk12WmpFUF8xSnZxUEJlbE83RHpSMC1zNmVFOWRwbFhRMFdVaGc?oc=5",
+   "published": "2026-12-28T09:42:39+00:00",
+   "summary": "Yuhan Licenses Three More Allergy Drug Candidates in Deal Worth Up to 503.5 Billion Won &nbsp;&nbsp; Seoul Economic Daily",
+   "kinds": [
+    "deal"
+   ]
+  },
+  {
+   "title": "GI Innovation licenses allergy drug candidates to Yuhan for up to 503.5 billion won",
+   "publisher": "Chosunbiz",
+   "feed": "Google News: biotech license agreement upfront milestone",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOdlNUaHZ0TmttclJ3ams2VVdNdkh2eWEwam9kQk5yU1hWeE9xVm1kbi1ZbXdBS19tSWdmbFlNODBiVHY1Q1BITzlGOFNmd2pIMURSbllKZHl4dV9uUjgtbnhNWHhELTJRbXRHeEVoak1rZTlvb3I0ZjFqT1BNa05ZRNIBlAFBVV95cUxQR20xWk9tM3lWUkZkRGlNUmxFa1YyUnVZeTlvNDR0YWRuRjNfMVN2Q3pNc2hCTlRlMldLaHlUQ3M0ZklYdnVPQl9uNzdiOE1yZWpvUWRid21uRFFOQlVCdjBYT0ZiWmZiWjlLQWVpckNMb0Z2eVZlbVlkQTNuTUZjcXo2MHhUUDhtUjN3ZHVDeXBpMlo3?oc=5",
+   "published": "2026-12-28T09:17:00+00:00",
+   "summary": "GI Innovation licenses allergy drug candidates to Yuhan for up to 503.5 billion won &nbsp;&nbsp; Chosunbiz",
+   "kinds": [
+    "deal"
+   ]
+  },
+  {
+   "title": "Chinese biotech Lannacheng licenses PET diagnostic LNC1007 for up to $236.25 million",
+   "publisher": "\ub354\ud30c\ub9c8\ub274\uc2a4",
+   "feed": "Google News: biotech license agreement upfront milestone",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQWUZtWktfVXdSaVpWWUhSYnlLM3NWSUdWd3ZqaG9CLU1BX0VnNFRlaUwzUmt0RzktTHlSZTlJU1psS2ZJeE1tSHlfMFVmTk9QWEN3NVNiRDBWUGt2VkFZQ0NWZzVXaHJMWXp2TGQzcWE5UnRySzJ5SGdqNFZic1BsQmxUTERQZ1U?oc=5",
+   "published": "2026-12-28T07:20:41+00:00",
+   "summary": "Chinese biotech Lannacheng licenses PET diagnostic LNC1007 for up to $236.25 million &nbsp;&nbsp; \ub354\ud30c\ub9c8\ub274\uc2a4",
+   "kinds": [
+    "deal"
+   ]
+  },
+  {
+   "title": "Santhera\u2019s Licensing Partner, Nxera Pharma Announces",
+   "publisher": "GlobeNewswire",
+   "feed": "Google News: site:globenewswire.com therapeutics license agreement OR acquisition OR financing",
+   "link": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxNeFVUckNkUjVTX0JpNklvZkstc1VVQU1BZm52bFk3X01PR3Z1b3JyWld2VTZBY21mRWZEQ2p4WFdzUTJmZWVFMUZjX0w0bzA0VlZZWFFWYkJVQVlGWTJWMjZCUU5zakdBYUxOMFhCVWR0RUZnV3NKWDYzaEdTbmduY3ZpRHZXRUpUREpMT2d0aFVNeUNtVVZjSXBRV083QU0wOE5HZ2hpTjBXdFZPRUJUUGJnSzROOW1RZmd1LUo2cE5PeENqcTYzZTkyYllXbmFOS0QxaDNsZGh3Z3lwUGRLY3AxVGQ5clRQWGg5eXlldHJHWFJEMFJ0UU9UWXFVbllBNEhvQnhCSkJiMEJYM3c3azllT0xtVy14UHFFZ3JDU28waENBSE02d2hkSXJyQUprN0NfZXRMbzhxeXdXbjMyaVVWejB6Yi1aNjZPWTdaWDg3QkFuTjh5dQ?oc=5",
+   "published": "2026-12-28T06:00:00+00:00",
+   "summary": "Santhera\u2019s Licensing Partner, Nxera Pharma Announces &nbsp;&nbsp; GlobeNewswire",
+   "kinds": [
+    "deal"
+   ]
+  },
+  {
+   "title": "Behind the $100 Billion Out-Licensing Deals: Upfront Payments Just 6.3% as China's Innovative Drugs Enter a Realization-Rate Race",
+   "publisher": "BigGo Finance",
+   "feed": "Google News: biotech license agreement upfront milestone",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9WSXYtN3hZQm9DYTB4T0pCODFZUHNiejY3b1pnRHRUMjV0OVRuYzR1ZEtYT2V1dkZwb0QxRDA5NjEyeElhaF9qSWFETndsVl9uUDQ3VEdrUlpUYm5fVW1yLU1wa2Y3R0hvRGpsZm5XNnBEQmdzd3c?oc=5",
+   "published": "2026-12-28T01:56:00+00:00",
+   "summary": "Behind the $100 Billion Out-Licensing Deals: Upfront Payments Just 6.3% as China's Innovative Drugs Enter a Realization-Rate Race &nbsp;&nbsp; BigGo Finance",
+   "kinds": [
+    "deal"
+   ]
+  },
+  {
+   "title": "VKTX Stock Rallies On AbbVie Buzz \u2014 But 9 Biotech Takeover Bets In 2026 Show Why Investors Should Be Careful",
+   "publisher": "NewsBreak: Local News & Alerts",
+   "feed": "Google News: pharma to acquire biotech per share",
+   "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQcFFEeEZCdzdEQ0F4Qi1peC1uX3pQRW55ZFVSaWpCLXpqNG5nZFF5WEl0Z1RTejdjcGFINFJDdW91Ml9reEpMS01WaFdVdnRMQlJ1Z3dVQzVIang4bWhSX3NSb1p0TVJrcngzOHR4MkQ0S1pBVmZRVXFncm4wcmNibzBWVmVyTHdYaEFzcS1YQm5nZ3FVeURkUlZLZngwaU1ESUdJODRFOV9LNFhRN1NLUnRpckVKQkhjdXVKX1JMV0dhelZNYVZvQm9uRkxWVl9ORGpNbExnTXlMXzhybi1NbXRuTDktYy1BQUItNXlZcy1aUDBxNXRtdkZ5Zw?oc=5",
+   "published": "2026-12-27T21:01:14+00:00",
+   "summary": "VKTX Stock Rallies On AbbVie Buzz \u2014 But 9 Biotech Takeover Bets In 2026 Show Why Investors Should Be Careful &nbsp;&nbsp; NewsBreak: Local News & Alerts",
+   "kinds": [
+    "deal"
+   ]
+  },
   {
    "title": "Ionis Pharmaceuticals (IONS) Ended Its Wainua Collaboration With A Partner",
    "publisher": "Simply Wall St",
@@ -40,83 +260,6 @@
    "summary": "Lunit and MBD Diverge Amid Overhang Concerns: Lunit Plunges 24% as MBD Reclaims IPO Price[K-Bio P... &nbsp;&nbsp; edaily.co.kr",
    "kinds": [
     "funding"
-   ]
-  },
-  {
-   "title": "Royalty Pharma, Zealand Pharma close $100M rusfertide royalty deal",
-   "publisher": "scanx.trade",
-   "feed": "Google News: pharma to acquire biotech per share",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxORWdoRWZyTkJwWnIySGxpcGliWjNIaENkVjRWU0dVNVhoMGJFRVhsMHJ5MGRuckRPOGVSdUFLU01Mblo5UnJpN0ViSkxpMk5xanpiNmRIV1FKX1lEbUZkcHh6VWswN1p5N0VTV1Y1R205V1MzQ2o2ZGJXOFM0LTZJY0g3a0lJU3ZHWkN3bTNGSEpyOFJhbUpmU1FYNS1fOEpzUlZSalZ0LUFlZWZFZ2dQM2Z0WWZVOWRTRGN5SGdlUHJVWUU?oc=5",
-   "published": "2026-12-25T10:17:02+00:00",
-   "summary": "Royalty Pharma, Zealand Pharma close $100M rusfertide royalty deal &nbsp;&nbsp; scanx.trade",
-   "kinds": [
-    "deal"
-   ]
-  },
-  {
-   "title": "Eos SENOLYTIX Completes Merger with Pulmatrix and Receives Nasdaq Initial Listing Approval",
-   "publisher": "BioSpace",
-   "feed": "Google News: site:biospace.com deal OR acquisition OR financing",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOR1NNemFRVk10QjZGREN3cWJDUVF4QTFPVk43dFNpQlhZRHh5aW9rUW51LTZoRDluczR5QWljUUttaldhT3RXMUpWMzk3MThyb1hEWEE0WW5yM0hSMzhvLUxvXzc4bXk3bFNzY2VmRlNMYzFxamcxLWFjOTF6aHJ2RWx4VjBZVm9kQzZQVk8zdmV2M1NGM3paYXJhX0lZNHgwc2VSLWdKSW1qeUJDUXJnbzg4X2FzX3NoT2ZXUndBdWN4NXZpZVVwdWFn?oc=5",
-   "published": "2026-12-25T02:02:11+00:00",
-   "summary": "Eos SENOLYTIX Completes Merger with Pulmatrix and Receives Nasdaq Initial Listing Approval &nbsp;&nbsp; BioSpace",
-   "kinds": [
-    "deal"
-   ]
-  },
-  {
-   "title": "Tiziana Life Sciences Announces Acquisition of Shares by Chief Executive Officer",
-   "publisher": "BioSpace",
-   "feed": "Google News: site:biospace.com deal OR acquisition OR financing",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQb3ExdTZYN1dUanBfaDF3UllBMHFTMW56eHdzcjZDcE11XzVOZXpBaVJ5NkxYT2JyaUMtNGtGQXpmY1FXQ18yNl82WldyV1FjS056MldCMG81VTZwNmloeWVheEVQRlVxNVdiNVhwNzZCdXgzWGpjWkFOakZaRmJRaElxLWpSLTB2MnNybXNoTlNlMk0wejNXZmZLX0NGbzluRVZUT1lDaFVKMHV0NjRGc0RRUFc5dkEtb2JZZg?oc=5",
-   "published": "2026-12-25T01:09:09+00:00",
-   "summary": "Tiziana Life Sciences Announces Acquisition of Shares by Chief Executive Officer &nbsp;&nbsp; BioSpace",
-   "kinds": [
-    "deal"
-   ]
-  },
-  {
-   "title": "Milestone Pharmaceuticals Stock Price Forecast. Should You Buy MIST?",
-   "publisher": "StockInvest.us",
-   "feed": "Google News: pharma to acquire biotech per share",
-   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5zUTVyeWV6X0VGTXVPaFZNai0xOXhJOUthTk1iNFRlcTN5T1BxeERuZ1VyUTcxMm96d0VsVThhLURNOTBJY0dlOQ?oc=5",
-   "published": "2026-12-24T22:28:25+00:00",
-   "summary": "Milestone Pharmaceuticals Stock Price Forecast. Should You Buy MIST? &nbsp;&nbsp; StockInvest.us",
-   "kinds": [
-    "deal"
-   ]
-  },
-  {
-   "title": "Global UAV Closes Biotech Deal, Renames as Nexus Peptide Sciences",
-   "publisher": "StockTitan",
-   "feed": "Google News: pharma to acquire biotech per share",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNOHJURlV4X3piUG9Fak1RdzF0dGxpZ1ZQU3VHemxQazFxTmVTMkRtV3haN083R2RsVG9fcFIxRi1jZEltRDFCejZfSmJSaVJKSW45WV9TM2dzb3ZRTUFjSXVjd1VyLVMzMHZlaGF3bkExZDFPM3FBVWNzVThqQ1NIcG5mMkFRXzNKN2lrYzlGT0pMYUc0X0VnM3RPWWxBS2VCYVMxV2xzWVZmYXg2eVpNTWxLd2VTU1hBbzZN?oc=5",
-   "published": "2026-12-24T21:51:00+00:00",
-   "summary": "Global UAV Closes Biotech Deal, Renames as Nexus Peptide Sciences &nbsp;&nbsp; StockTitan",
-   "kinds": [
-    "deal"
-   ]
-  },
-  {
-   "title": "Royalty Pharma PLC (RPRX) Stock Price, Quote, News & History",
-   "publisher": "Benzinga",
-   "feed": "Google News: pharma to acquire biotech per share",
-   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5acmJtTWM3NzA4enU4Wm5DLXB4aklJM3U5Qk9HNVlkVTB3RzZpZHU5QkNKNU5LX3pKdjRzUlBpcXJHNmY1LVhxTW01cw?oc=5",
-   "published": "2026-12-24T20:38:00+00:00",
-   "summary": "Royalty Pharma PLC (RPRX) Stock Price, Quote, News & History &nbsp;&nbsp; Benzinga",
-   "kinds": [
-    "deal"
-   ]
-  },
-  {
-   "title": "Antengene Triggers USD 20 Million Milestone Payment Under UCB Licensing Agreement",
-   "publisher": "BioPharma APAC",
-   "feed": "Google News: biotech license agreement upfront milestone",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxObTBUQ0pTYlhzQU16d2JEc0lvbnFoR1NMRzlyWVIyMDB1aE5RbXEyODRDWG9KTklEMkNVMkQyZVJmVGNSYm15RElIdUJmNWRWZ2x4b2ZiRDVWRDBYTERYS1JERVFQenpmdkRfRnljZHhsMFNuRUZpeklyT051Sm5rdU5mQTY4SjBGUWRxTG9GdTF2WkFZVVZzbzk0TlVsYnU4VTdoS2sxMHVGT1RNSUVfd1hxMVBRdGp5ZVZ4VmRMX1RGeWV6?oc=5",
-   "published": "2026-12-24T18:34:40+00:00",
-   "summary": "Antengene Triggers USD 20 Million Milestone Payment Under UCB Licensing Agreement &nbsp;&nbsp; BioPharma APAC",
-   "kinds": [
-    "deal"
    ]
   }
  ]
