@@ -1,19 +1,17 @@
-Holdings download: HTTP 200, application/vnd.openxmlformats-officedocument.spreadsheetml.sheet, 29154 bytes
+Holdings download: HTTP 200, application/vnd.openxmlformats-officedocument.spreadsheetml.sheet, 29150 bytes
 First rows of holdings sheet:
                         0                                     1           2        3         4       5            6               7
 0              Fund Name:  State Street® SPDR® S&P® Biotech ETF         NaN      NaN       NaN     NaN          NaN             NaN
 1          Ticker Symbol:                                   XBI         NaN      NaN       NaN     NaN          NaN             NaN
-2               Holdings:                     As of 24-Dec-2026         NaN      NaN       NaN     NaN          NaN             NaN
+2               Holdings:                     As of 28-Dec-2026         NaN      NaN       NaN     NaN          NaN             NaN
 3                     NaN                                   NaN         NaN      NaN       NaN     NaN          NaN             NaN
 4                    Name                                Ticker  Identifier    SEDOL    Weight  Sector  Shares Held  Local Currency
-5            ALKERMES PLC                                  ALKS   G01767105  B3P6D26  1.820208       -      2920322             USD
-6  ORUKA THERAPEUTICS INC                                  ORKA   687604108  BKVF0J2  1.783513       -      1593926             USD
-7   TWIST BIOSCIENCE CORP                                  TWST   90184D100  BGKG6G7  1.567827       -      1378910             USD
-  SANA: 3 search results, none recent and naming 'Sana Biotechnology' (e.g. 'Sana Opens Trial of Gene-Edited Pancreatic Islets')
+5            ALKERMES PLC                                  ALKS   G01767105  B3P6D26  1.838173       -      2905370             USD
+6  ORUKA THERAPEUTICS INC                                  ORKA   687604108  BKVF0J2  1.794772       -      1585764             USD
+7   TWIST BIOSCIENCE CORP                                  TWST   90184D100  BGKG6G7  1.576431       -      1371854             USD
+  KRSA: 1 search results, none recent and naming 'Korsana Biosciences' (e.g. 'KRSA 13D / 13G Filings - Korsana Biosciences, Inc. SEC 13D / 13G')
   TSHA: 0 search results, none recent and naming 'Taysha Gene Therapies'
-  ANNX: 0 search results, none recent and naming 'Annexon'
-  ALNY: 2 search results, none recent and naming 'Alnylam Pharmaceuticals' (e.g. "Will Phase 1 Bleeding Disorder Data Change Alnylam Stock's Narrative")
-  AGIO: 0 search results, none recent and naming 'Agios Pharmaceuticals'
-  BBIO: 1 search results, none recent and naming 'Bridgebio Pharma' (e.g. 'BridgeBio Pharma, Inc. (2CL.DE) stock price, news, quote and history')
-  PCVX: 0 search results, none recent and naming 'Vaxcyte'
-2026-12-28 3:34 PM PT: XBI 155.3 (-1.17%), 4 checkpoints, 14 movers (news searches: 7 via Google, 0 via Bing, 0 failed)
+  BMRN: 0 search results, none recent and naming 'Biomarin Pharmaceutical'
+  ROIV: 0 search results, none recent and naming 'Roivant Sciences'
+  ALNY: 1 search results, none recent and naming 'Alnylam Pharmaceuticals' (e.g. "Will Phase 1 Bleeding Disorder Data Change Alnylam Stock's Narrative")
+2026-12-29 8:21 AM PT: XBI 155.1 (-0.13%), 1 checkpoints, 13 movers (news searches: 13 via Google, 0 via Bing, 0 failed)
