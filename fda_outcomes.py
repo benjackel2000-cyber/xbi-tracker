@@ -190,6 +190,14 @@ def reaction(px: pd.Series, published: pd.Timestamp | None, pdufa: pd.Timestamp,
     return out
 
 
+def needs_recheck(prev: dict, ev: dict) -> bool:
+    """A finished or hand-corrected (manual) outcome is never overwritten, unless it only recorded
+    an extension and the event has since moved to a later date: that new date is a new decision."""
+    if prev.get("outcome") == "Extended" and ev["date"] > (prev.get("pdufa_date") or ""):
+        return True
+    return not (prev.get("final") or prev.get("manual"))
+
+
 def main() -> int:
     events = json.loads(EVENTS.read_text())
     saved = {o["id"]: o for o in json.loads(OUT.read_text())} if OUT.exists() else {}
@@ -201,8 +209,8 @@ def main() -> int:
             continue
         prev = saved.get(ev["id"])
         own, sibling = distinct_terms(ev, events)
-        if prev and (prev.get("final") or prev.get("manual")):
-            continue  # manual = corrected by hand; never overwritten
+        if prev and not needs_recheck(prev, ev):
+            continue
         start = (pdufa - pd.Timedelta(days=BEFORE_DAYS)).tz_localize("UTC")
         end = min(pdufa + pd.Timedelta(days=AFTER_DAYS), today).tz_localize("UTC")
         items = headlines(ev["company"], ev["ticker"], ev["drug"], start, end)
