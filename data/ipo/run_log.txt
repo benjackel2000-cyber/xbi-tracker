@@ -15,19 +15,53 @@ $PBLS: Data doesn't exist for startDate = 1778385600, endDate = 1780977600
 $SGP: Data doesn't exist for startDate = 1767675600, endDate = 1770267600
 $EIKN: Data doesn't exist for startDate = 1767589200, endDate = 1770181200
 $AKTS: Data doesn't exist for startDate = 1765256400, endDate = 1767848400
-Nasdaq calendar 2026-01: failed (HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=30))
-Nasdaq calendar 2026-02: failed (HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=30))
-Nasdaq calendar 2026-03: failed (HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=30))
-Nasdaq calendar 2026-04: failed (HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=30))
-Nasdaq calendar 2026-05: failed (HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=30))
-Nasdaq calendar 2026-06: failed (HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=30))
-Nasdaq calendar 2026-07: failed (HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=30))
-Nasdaq calendar 2026-08: failed (HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=30))
-Nasdaq calendar 2026-09: failed (HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=30))
-Nasdaq calendar 2026-10: failed (HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=30))
-Nasdaq calendar 2026-11: failed (HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=30))
-Nasdaq calendar 2026-12: failed (HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=30))
+$EIKN: Invalid input - start date cannot be after end date. startDate = 1798779600, endDate = 1798771361
+$BBTX: Invalid input - start date cannot be after end date. startDate = 1798779600, endDate = 1798771362
+$CTY: Invalid input - start date cannot be after end date. startDate = 1798779600, endDate = 1798771362
+$XBI: Invalid input - start date cannot be after end date. startDate = 1798779600, endDate = 1798771362
+$LYCA: Invalid input - start date cannot be after end date. startDate = 1798779600, endDate = 1798771362
+$COAG: Invalid input - start date cannot be after end date. startDate = 1798779600, endDate = 1798771363
+$SCTX: Invalid input - start date cannot be after end date. startDate = 1798779600, endDate = 1798771363
+$IAM: Invalid input - start date cannot be after end date. startDate = 1798779600, endDate = 1798771363
+$IPO: Invalid input - start date cannot be after end date. startDate = 1798779600, endDate = 1798771363
+$ADRX: Invalid input - start date cannot be after end date. startDate = 1798779600, endDate = 1798771364
+$VOGX: Invalid input - start date cannot be after end date. startDate = 1798779600, endDate = 1798771364
+$SGP: Invalid input - start date cannot be after end date. startDate = 1798779600, endDate = 1798771367
+$WWB: Invalid input - start date cannot be after end date. startDate = 1798779600, endDate = 1798771368
+$APMD: Invalid input - start date cannot be after end date. startDate = 1798779600, endDate = 1798771368
+$ATTO: Invalid input - start date cannot be after end date. startDate = 1798779600, endDate = 1798771368
+$KLRA: Invalid input - start date cannot be after end date. startDate = 1798779600, endDate = 1798771368
+$AKTS: Invalid input - start date cannot be after end date. startDate = 1798779600, endDate = 1798771369
+$BRVE: Invalid input - start date cannot be after end date. startDate = 1798779600, endDate = 1798771369
+$PBLS: Invalid input - start date cannot be after end date. startDate = 1798779600, endDate = 1798771369
+$KARD: Invalid input - start date cannot be after end date. startDate = 1798779600, endDate = 1798771369
+$RTSN: Invalid input - start date cannot be after end date. startDate = 1798779600, endDate = 1798771370
+$ETRA: Invalid input - start date cannot be after end date. startDate = 1798779600, endDate = 1798771370
+$BLSM: Invalid input - start date cannot be after end date. startDate = 1798779600, endDate = 1798771370
+$AGMB: Invalid input - start date cannot be after end date. startDate = 1798779600, endDate = 1798771370
+$GENB: Invalid input - start date cannot be after end date. startDate = 1798779600, endDate = 1798771371
+$LTGO: Invalid input - start date cannot be after end date. startDate = 1798779600, endDate = 1798771371
+$AVLN: Invalid input - start date cannot be after end date. startDate = 1798779600, endDate = 1798771371
+$MANE: Invalid input - start date cannot be after end date. startDate = 1798779600, endDate = 1798771372
+$ASPE: Invalid input - start date cannot be after end date. startDate = 1798779600, endDate = 1798771372
+$ALMR: Invalid input - start date cannot be after end date. startDate = 1798779600, endDate = 1798771372
+$ODTX: Invalid input - start date cannot be after end date. startDate = 1798779600, endDate = 1798771373
+$SPTX: Invalid input - start date cannot be after end date. startDate = 1798779600, endDate = 1798771373
+
+32 Failed downloads:
+['EIKN']: Invalid input - start date cannot be after end date. startDate = 1798779600, endDate = 1798771361
+['BBTX', 'CTY', 'XBI', 'LYCA']: Invalid input - start date cannot be after end date. startDate = 1798779600, endDate = 1798771362
+['COAG', 'SCTX', 'IAM', 'IPO']: Invalid input - start date cannot be after end date. startDate = 1798779600, endDate = 1798771363
+['ADRX', 'VOGX']: Invalid input - start date cannot be after end date. startDate = 1798779600, endDate = 1798771364
+['SGP']: Invalid input - start date cannot be after end date. startDate = 1798779600, endDate = 1798771367
+['WWB', 'APMD', 'ATTO', 'KLRA']: Invalid input - start date cannot be after end date. startDate = 1798779600, endDate = 1798771368
+['AKTS', 'BRVE', 'PBLS', 'KARD']: Invalid input - start date cannot be after end date. startDate = 1798779600, endDate = 1798771369
+['RTSN', 'ETRA', 'BLSM', 'AGMB']: Invalid input - start date cannot be after end date. startDate = 1798779600, endDate = 1798771370
+['GENB', 'LTGO', 'AVLN']: Invalid input - start date cannot be after end date. startDate = 1798779600, endDate = 1798771371
+['MANE', 'ASPE', 'ALMR']: Invalid input - start date cannot be after end date. startDate = 1798779600, endDate = 1798771372
+['ODTX', 'SPTX']: Invalid input - start date cannot be after end date. startDate = 1798779600, endDate = 1798771373
 Nasdaq calendar 2027-01: failed (HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=30))
+Nasdaq calendar 2027-02: failed (HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=30))
   Lycia Therapeutics: matched LYCA (Lycia Therapeutics, Inc.), first trade 2026-10-23
   City Therapeutics: matched CTY (City Therapeutics, Inc.), first trade 2026-10-16
   Iambic Therapeutics: matched IAM (Iambic Therapeutics, Inc.), first trade 2026-10-15
@@ -43,9 +77,15 @@ Nasdaq calendar 2027-01: failed (HTTPSConnectionPool(host='api.nasdaq.com', port
   Apnimed: matched APMD (Apnimed, Inc.), first trade 2026-07-31
   Scribe Therapeutics: matched SCTX (Scribe Therapeutics Inc.), first trade 2026-07-27
   Parabilis Medicines: matched PBLS (Parabilis Medicines, Inc.), first trade 2026-06-10
-  SpyGlass Pharma: matched SGP (SpyGlass Pharma Inc), first trade 2026-02-06
+  SpyGlass Pharma: matched SGP (SpyGlass Pharma, Inc.), first trade 2026-02-06
   Eikon Therapeutics: matched EIKN (Eikon Therapeutics, Inc.), first trade 2026-02-05
   Aktis Oncology: matched AKTS (Aktis Oncology, Inc.), first trade 2026-01-09
 31 IPOs, 30 with tickers: ADRX AGMB AKTS ALMR APMD ASPE ATTO AVLN BBTX BLSM BRVE COAG CTY EIKN ETRA GENB IAM KARD KLRA LTGO LYCA MANE ODTX PBLS RTSN SCTX SGP SPTX VOGX WWB
-Prices through 2026-12-30: 30 priced IPOs with prices (14 above offer), 0 upcoming, 0 filed. Every IPO at offer: 38.83% vs same money in XBI 8.24%, IPO ETF -3.71%.
-No ticker found for: TRexBio
+Traceback (most recent call last):
+  File "/home/runner/work/xbi-tracker/xbi-tracker/ipo_tracker.py", line 399, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/home/runner/work/xbi-tracker/xbi-tracker/ipo_tracker.py", line 391, in main
+    f"Every IPO at offer: {idx_rows[-1]['ipo_return_pct']}% vs same money in XBI {idx_rows[-1]['xbi_return_pct']}%, IPO ETF {idx_rows[-1]['ipo_etf_return_pct']}%.")
+                           ~~~~~~~~^^^^
+IndexError: list index out of range
