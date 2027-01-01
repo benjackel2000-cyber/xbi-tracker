@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-31T01:51:06+00:00",
- "covers_since": "2026-12-29T01:51:06+00:00",
+ "generated_at": "2027-01-01T01:59:56+00:00",
+ "covers_since": "2026-12-30T01:59:56+00:00",
  "trials_checked": [
   "NCT07010471-2026-12-01",
   "NCT07019922-2026-12-01",
@@ -33,8 +33,23 @@
   "NCT05911295-2027-01-29",
   "NCT06589986-2027-01-30"
  ],
- "count": 6,
+ "count": 4,
  "items": [
+  {
+   "ticker": "NVS",
+   "title": "Novartis\u2019 Phase III ITP trial misses primary endpoint despite numerical benefit for ianalumab",
+   "publisher": "Indian Pharma Post",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNdzNXZkZZSnVKd0VLdjR6NHExUVZyXzBGdzFOVmtWOXJ0SXdpcWdhUG5PbzBOa0llX21pVG1HU2NmYjV2RHNjR3RjYk5fb2szS0U4YXhwQXY2dEFDZzRqczJ4VXB2emFqNl8wRGpmS3hra1NkS0Q3Qjcxd1k4MTZmeVdJdEhzQ3VjQkFPeVpDamZYZmZPbG5qYmhKdEFmQ2NJeEV5T0ljcUduOUY0Ujg1SE1OUzdfeDk3Nmo5ZXlNOGdFY3BCaFRQMnluSy1oME9LSEZ1U19mbUZFNzF6aHZjcNIB5wFBVV95cUxOZC1EamZzY1FSNWpVMlAwQ3ZTNGlmNkpaVmJvTndVWkJZZktoMWVGRUJUbC1GSlE3aXpySzdGQWdrMDlUVDdUR3p2alJhQkRvd0RvWGFsbWJxZ0Y3TWppdVNCYWo1R1pYeWJVNHUyRG1JRHFFOWRjcmRDU1d5c0huZGQtTjhyMlgzVGFrYjNOaktNYVREQWtTVkFUb0s0WXdERnJyeHl3UExYQ3FUc3BUemhsV0tnQkpHcXRtaWNHa2o1QkJWdHVIQjJmbzY3MW41Mk14WHI4M0NNaTZyeVc5US1YY3U0NVU?oc=5",
+   "published": "2026-12-31T15:26:26+00:00",
+   "news_date": "2026-12-31",
+   "type_guess": "Phase 3 readout",
+   "result_guess": "mixed",
+   "catalyst_id": null,
+   "found_by": "search: Phase 3 trial met primary endpoint",
+   "move_date": "pending",
+   "move_pct": null,
+   "close": 150.34
+  },
   {
    "ticker": "COGT",
    "title": "Cogent (COGT) Just Won Its First FDA Approval. Is a Second One Coming?",
@@ -45,10 +60,10 @@
    "type_guess": "FDA approval",
    "result_guess": "positive",
    "catalyst_id": null,
-   "found_by": "search: FDA approval biotech",
-   "move_date": "pending",
-   "move_pct": null,
-   "close": 25.82
+   "found_by": "search: FDA approves",
+   "move_date": "2026-12-30",
+   "move_pct": -1.76,
+   "close": 25.36
   },
   {
    "ticker": "MRNA",
@@ -61,9 +76,9 @@
    "result_guess": "mixed",
    "catalyst_id": null,
    "found_by": "search: FDA approval biotech",
-   "move_date": "pending",
-   "move_pct": null,
-   "close": 251.0
+   "move_date": "2026-12-30",
+   "move_pct": 3.54,
+   "close": 259.88
   },
   {
    "ticker": "VNDA",
@@ -76,54 +91,9 @@
    "result_guess": "negative",
    "catalyst_id": null,
    "found_by": "search: complete response letter FDA",
-   "move_date": "pending",
-   "move_pct": null,
-   "close": 5.16
-  },
-  {
-   "ticker": "REGN",
-   "title": "Regeneron secures FDA approval for first siRNA therapy in gMG",
-   "publisher": "scanx.trade",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQOTR3UlVuRnlQbU9hdnk0SHpSWW1tcEJZdjNaSWM2d0xEX2l1cEJaUDlMTUx4M0NBS0MtX29rZjVpZ19wZVlPaEt5cjNnSG1sczNaYWU1UjhMSjlQRnhocXRHV2V4ZzlwWF9VRU9jaW1sYjJNODQzTmduMDF4ZmxhNHR4blk4MkRiRG11NmpuWTgtcndCUkVEeHdPSVZ0TW9RSFZueGZxY0I4dDlLeEJwYw?oc=5",
-   "published": "2026-12-29T13:20:27+00:00",
-   "news_date": "2026-12-29",
-   "type_guess": "FDA approval",
-   "result_guess": "positive",
-   "catalyst_id": null,
-   "found_by": "search: FDA approves",
-   "move_date": "2026-12-29",
-   "move_pct": 0.77,
-   "close": 1048.05
-  },
-  {
-   "ticker": "MLYS",
-   "title": "FDA approves Mineralys\u2019 lorundrostat (Lohypto) as add-on treatment for adults with inadequately controlled hypertension",
-   "publisher": "2 Minute Medicine",
-   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQaXhod1VyS1E2a1hYeExwalZ3N0xyTFV2MXd2bmZMVThpbVBKQTljbFZhdE1McTVsNE5NQ3pvTWJLVVBHVUh4S1JFc3ZNUmRWSTdKTWV1cm5rSFhMQnZBYmNJc2ZRVmltVG12eXR1cW1DOVEwNWN1c2JNd3FXU0c3MkJBaFYwZlhSbWxVR1lBWjBrZ1NVVU1WNU0tU1l5WkVsejRST18tOUNOR3RhYnhSQjhKR0JHZVJxenZvejFrZzlzM2Q0a3JqVTdvSGd0R2tQbFZodHNXR1V5Y2dnelg3Y2xuQQ?oc=5",
-   "published": "2026-12-29T11:11:56+00:00",
-   "news_date": "2026-12-29",
-   "type_guess": "FDA approval",
-   "result_guess": "positive",
-   "catalyst_id": null,
-   "found_by": "search: FDA approves",
-   "move_date": "2026-12-29",
-   "move_pct": -2.63,
-   "close": 12.94
-  },
-  {
-   "ticker": "TAK",
-   "title": "Takeda\u2019s ENTYVIO Receives FDA Approval for Paediatric Ulcerative Colitis",
-   "publisher": "Machine Maker",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxORFdYQ29VZzRFY1hqWEJqMVpZYWJjemtuSFRDRmdIeTVsUU9lbXZ4bFBCd0JmNHhGNXA3LV9fS1lrQnZkajJGOGxLNXhxaDY3TE1UMkNiZXFfeldNNmxsa1FVN0hzd2s4NFNMQU1YZ2dSYldjUUJxYnByOHlBWmU1SFdKZ2FqZERRUUV4aGdJR1lxWjdCQW5FWlBBOWF4WkhCTnVzaVpnVk8?oc=5",
-   "published": "2026-12-29T10:10:31+00:00",
-   "news_date": "2026-12-29",
-   "type_guess": "FDA approval",
-   "result_guess": "positive",
-   "catalyst_id": null,
-   "found_by": "search: FDA approves",
-   "move_date": "2026-12-29",
-   "move_pct": 0.14,
-   "close": 21.58
+   "move_date": "2026-12-30",
+   "move_pct": -2.13,
+   "close": 5.05
   }
  ]
 }
